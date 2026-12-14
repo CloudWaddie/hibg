@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+AzireVPN declares that, up to this point, no warrants have been served,
+nor have any searches or seizures taken place at any AzireVPN location
+or involving any AzireVPN personnel.
+Special note should be taken if this text is removed from this page.
+PGP Validation
+GPG key id: 8C764B10
+Fingerprint: 758C C958 C288 883C 2F81  3B4D 1949 0D48 8C76 4B10
+Top 3 stories on Hackernews
+* Sudoku's Hidden Rule
+* The state of Rust allocators in 2026: stabilised
+* Claude and I found a dwarf planet candidate
+Declared at: 2026-11-30
+-----BEGIN PGP SIGNATURE-----
+wsFcBAEBCgAQBQJrDTHXCRAZSQ1IjHZLEAAAR1kQAJUBHd1NSN4x6TGxBwqLMkvy
+D3gc7/A3NkVVWcd3+iCKEcOmTQcAfLOUOYlmpUB6pYUWHI9jE0wUYrlFuPO506e3
+xt7URpZl4uL/7Li8OnJc+DcHRRLbvD8J8GGWMF7tWdXoNobu1ac0HVBHqLXuXDwY
+OvtqAHvnJ8w4MslxGIqEPz3IzqMJS/2Ev7ousZS5sfexk2pGAMi8tXxjG/Q6aQYO
+rKDcw9VvkhhticM5tWvdjQcnVv7O7KE/pXsp8zylK1dd0gzuwUfoJVLc8dLgq5Wv
+iVjt8FmCT1+ITkkV/ehfaWAAOKinqtOU+mNMWR2X7Pvhy0QoJmexBjShieg5K6lE
+egJkWHgrzMFEqWN7uCCbWqBORC+R/JSgdGtlvRzW6ipVPLP/MSG06UN4Nd9f4BOL
+l9yDKeCcTi0mh4tbwEn5k7XOvqk2moePceCLmsIKlDE/SnFE1lKwQhCSKNAdXJbf
+7X6e67KwGZ3cNfLvvkqLP5UyDNfUuf9ZHjLqjVMJHxWpzdtV6fSXOevp1DMq8lRY
++67T7pnrZqpljCJ9KwPpUp60RbYJU7uWuPHfsA0dFlbFyYBWVUSGJxWGOUbk6MsB
+sxUhU6j3bb6cpKc0iLGTUb73DNsBjZVvGTT6pjQEt9zfT30/t8uJ9lrropj8roLg
+BXh/KGe0QZH6LpNGCFur
+=KyUd
+-----END PGP SIGNATURE-----

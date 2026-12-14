@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "id": "deniable",
+    "name": "Deniable",
+    "category": "Operating systems",
+    "website": "https://www.deniable.io",
+    "canary_url": "https://www.deniable.io/warrant-canary",
+    "schedule": "Monthly",
+    "notes": "The statements are a list of things Deniable says it has not received.",
+    "max_age_days": 38,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 5 statements found word for word.",
+    "source_url": "https://www.deniable.io/warrant-canary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "a National Security Letter",
+        "state": "present"
+      },
+      {
+        "text": "an order under the US Foreign Intelligence Surveillance Act (FISA)",
+        "state": "present"
+      },
+      {
+        "text": "a gag order, or any request that came with a requirement to keep it secret",
+        "state": "present"
+      },
+      {
+        "text": "a request to weaken, backdoor or alter DeniableOS, its encryption or its updates",
+        "state": "present"
+      },
+      {
+        "text": "a warrant from any government for user data",
+        "state": "present"
+      }
+    ],
+    "matched_count": 5,
+    "expected_count": 5,
+    "canary_date": "2026-12-01",
+    "age_days": 13,
+    "signed": true,
+    "text_sha256": "48866bd13a2946c902ee0f98de02ab91ae9052690a3baeac0bc68f1b30a2a129"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-12-01",
+      "missing": []
+    }
+  ]
+}

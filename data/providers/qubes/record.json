@@ -1,0 +1,48 @@
+{
+  "provider": {
+    "id": "qubes",
+    "name": "Qubes OS",
+    "category": "Operating systems",
+    "website": "https://www.qubes-os.org",
+    "canary_url": "https://www.qubes-os.org/security/canary/",
+    "schedule": "Quarterly",
+    "notes": "Each canary is a new file in the Qubes security pack. The newest file is checked. Signatures are published as separate files.",
+    "max_age_days": 110,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 1 statements found word for word.",
+    "source_url": "https://raw.githubusercontent.com/QubesOS/qubes-secpack/main/canaries/canary-049-2026.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "No warrants have ever been served to us with regard to the Qubes OS Project (e.g. to hand out the private signing keys or to introduce backdoors)",
+        "state": "present"
+      }
+    ],
+    "matched_count": 1,
+    "expected_count": 1,
+    "canary_date": "2026-12-03",
+    "age_days": 11,
+    "signed": false,
+    "text_sha256": "2c55262bbd03b77e879c00c834f700cd7e05ed3f7539508d6fe52f9d3d96da80"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 1,
+      "expected_count": 1,
+      "canary_date": "2026-12-03",
+      "missing": []
+    }
+  ]
+}

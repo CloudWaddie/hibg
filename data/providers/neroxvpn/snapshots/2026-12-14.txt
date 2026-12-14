@@ -1,0 +1,109 @@
+Warrant Canary | NeroxVPN
+Skip to content
+Why NeroxVPN
+How it works
+Features
+Privacy
+Pricing
+FAQ
+View plans
+Why NeroxVPN
+How it works
+Features
+Privacy
+Pricing
+FAQ
+Legal
+Warrant Canary
+Some legal orders come with a gag order that stops a company from saying it received them. A warrant canary is a signed statement we update regularly. If it stops being updated, or a line disappears, you'll know something may have changed.
+Signed 30 September 2026
+·
+Next update due by 30 December 2026
+canary.txt
+Download
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+NeroxVPN warrant canary
+Issued by: Nerox Security
+Date: 30 September 2026
+As of the date above, Nerox Security:
+1. has not received any warrant, subpoena or court order requiring
+us to hand over information about NeroxVPN users;
+2. has not received any gag order or national security letter;
+3. has not had any of its servers seized, searched or accessed by
+any authority;
+4. has not been required to change its systems to log, monitor or
+intercept what NeroxVPN users do;
+5. has not been asked to add a backdoor to, or weaken the encryption
+of, any part of NeroxVPN;
+6. has not handed over any information about NeroxVPN users under
+legal compulsion.
+We intend to update this statement every 3 months.
+Next update due by: 30 December 2026
+Proof of date (source - BBC):
+"Move to rejoin EU among options for UK, Burnham tells BBC" | BBC News, 30/09/2026
+-----BEGIN PGP SIGNATURE-----
+iKUEARYKAE0WIQQlDYCSOa8/0wVz8PDlQNzw668qKQUCary2ZxsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwyLDETHHNlY3VyaXR5QG5lcm94Lm5ldAAKCRDlQNzw668q
+KZvuAQDJF1tMcgLLQ+VvZyqJKB8XZTVn9ZOj6uwleQ70urOX2AD8C1NBhjzILzEc
+PW1jYAHsj6+D3qzzDvB95o3FxUiMxw4=
+=96B5
+-----END PGP SIGNATURE-----
+How to read it
+If the statement isn't updated by the date it says, assume it may no longer be true.
+If a numbered line is removed, assume that line may no longer be true.
+If the signature doesn't verify, don't trust the statement.
+Signed
+30 September 2026
+Next update due
+30 December 2026
+Updated
+Every 3 months
+Signed by
+security@nerox.net
+How to check the signature
+Download our
+public key
+and import it with
+gpg --import pgp-key.asc
+.
+Check its fingerprint matches:
+250D 8092 39AF 3FD3 0573 F0F0 E540 DCF0 EBAF 2A29
+Download
+canary.txt
+and run
+gpg --verify canary.txt
+. It should report a good signature from Nerox Security <security@nerox.net>.
+GPG may warn that the key isn't certified with a trusted signature. That's normal for a key you've just imported; the fingerprint check is what confirms it's ours.
+The canary covers the kinds of demands we might not be allowed to talk about. For requests we can talk about, see our
+transparency report
+.
+NeroxVPN
+A zero-logs VPN from Nerox Security, registered in Panama. Currently in private testing.
+Contact
+Report a security issue
+Product
+Why NeroxVPN
+How it works
+All features
+Privacy
+Pricing
+FAQ
+Features
+Zero-logs
+Anonymous access keys
+Nerox Shield
+Kill switch
+Encryption
+Legal
+Privacy Policy
+(draft)
+Terms of Service
+(draft)
+Transparency Report
+(draft)
+Warrant Canary
+Report abuse
+© 2026 Nerox Security ·
+hello@nerox.net
+@neroxsecurity

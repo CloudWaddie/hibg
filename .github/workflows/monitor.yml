@@ -1,0 +1,82 @@
+name: Monitor Warrant Canaries
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: canary-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    name: Check Canaries via FlareSolverr
+    runs-on: ubuntu-latest
+    services:
+      flaresolverr:
+        image: ghcr.io/flaresolverr/flaresolverr:latest
+        ports:
+          - 8191:8191
+        env:
+          LOG_LEVEL: info
+          TZ: UTC
+    outputs:
+      data_changed: ${{ steps.commit.outputs.data_changed }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Wait for FlareSolverr readiness
+        run: |
+          for i in $(seq 1 30); do
+            if curl -sf http://localhost:8191/health >/dev/null 2>&1 || curl -sf http://localhost:8191/ >/dev/null 2>&1; then
+              echo "FlareSolverr is ready."
+              exit 0
+            fi
+            echo "Waiting for FlareSolverr ($i/30)..."
+            sleep 2
+          done
+          echo "FlareSolverr did not become ready in time; monitor will fall back to direct HTTPS."
+
+      - name: Run canary checks
+        env:
+          FLARESOLVERR_URL: http://localhost:8191/v1
+        run: python3 scripts/check_canaries.py
+
+      - name: Commit updated archive data
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            echo "data_changed=false" >> "$GITHUB_OUTPUT"
+          else
+            DATE_UTC=$(date -u +%Y-%m-%d)
+            git commit -m "archive: daily canary check (${DATE_UTC})"
+            git push
+            echo "data_changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy:
+    name: Deploy Updated GitHub Pages
+    needs: check
+    if: always() && needs.check.result == 'success' && needs.check.outputs.data_changed == 'true'
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

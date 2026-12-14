@@ -1,0 +1,229 @@
+{
+  "generated_at": "2026-12-14T00:39:47Z",
+  "counts": {
+    "intact": 18,
+    "overdue": 2
+  },
+  "providers": [
+    {
+      "id": "windscribe",
+      "name": "Windscribe",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": null,
+      "age_days": null,
+      "schedule": "Shown as current every day"
+    },
+    {
+      "id": "ivpn",
+      "name": "IVPN",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-12-01",
+      "age_days": 13,
+      "schedule": "Monthly"
+    },
+    {
+      "id": "azirevpn",
+      "name": "AzireVPN",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-11-30",
+      "age_days": 14,
+      "schedule": "No interval stated"
+    },
+    {
+      "id": "trustzone",
+      "name": "Trust.Zone",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-12-14",
+      "age_days": 0,
+      "schedule": "Daily"
+    },
+    {
+      "id": "cryptostorm",
+      "name": "cryptostorm",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-10-01",
+      "age_days": 74,
+      "schedule": "Quarterly"
+    },
+    {
+      "id": "neroxvpn",
+      "name": "NeroxVPN",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-09-30",
+      "age_days": 75,
+      "schedule": "Every 3 months"
+    },
+    {
+      "id": "pangeavpn",
+      "name": "Pangea VPN",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-12-03",
+      "age_days": 11,
+      "schedule": "Monthly"
+    },
+    {
+      "id": "veepn",
+      "name": "VeePN",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026",
+      "age_days": null,
+      "schedule": "Yearly"
+    },
+    {
+      "id": "slickvpn",
+      "name": "SlickVPN",
+      "category": "VPN",
+      "status": "overdue",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2016-05-06",
+      "age_days": 3874,
+      "schedule": "Every two weeks"
+    },
+    {
+      "id": "r4fo",
+      "name": "r4fo.com",
+      "category": "VPN",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-10-01",
+      "age_days": 74,
+      "schedule": "Quarterly"
+    },
+    {
+      "id": "riseup",
+      "name": "Riseup",
+      "category": "Email",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-11-03",
+      "age_days": 41,
+      "schedule": "Quarterly"
+    },
+    {
+      "id": "tuta",
+      "name": "Tuta",
+      "category": "Email",
+      "status": "intact",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-07-01",
+      "age_days": 166,
+      "schedule": "Every six months"
+    },
+    {
+      "id": "mailfence",
+      "name": "Mailfence",
+      "category": "Email",
+      "status": "overdue",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-04-09",
+      "age_days": 249,
+      "schedule": "Every six months"
+    },
+    {
+      "id": "kagi",
+      "name": "Kagi",
+      "category": "Other",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": null,
+      "age_days": null,
+      "schedule": "No interval stated"
+    },
+    {
+      "id": "rsync",
+      "name": "rsync.net",
+      "category": "Other",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-12-07",
+      "age_days": 7,
+      "schedule": "Weekly"
+    },
+    {
+      "id": "qubes",
+      "name": "Qubes OS",
+      "category": "Operating systems",
+      "status": "intact",
+      "matched_count": 1,
+      "expected_count": 1,
+      "canary_date": "2026-12-03",
+      "age_days": 11,
+      "schedule": "Quarterly"
+    },
+    {
+      "id": "kicksecure",
+      "name": "Kicksecure / Whonix",
+      "category": "Operating systems",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-11-28",
+      "age_days": 16,
+      "schedule": "Every 4 weeks"
+    },
+    {
+      "id": "purism",
+      "name": "Purism",
+      "category": "Hardware",
+      "status": "intact",
+      "matched_count": 1,
+      "expected_count": 1,
+      "canary_date": "2026-10-01",
+      "age_days": 74,
+      "schedule": "Quarterly"
+    },
+    {
+      "id": "softiron",
+      "name": "SoftIron",
+      "category": "Hardware",
+      "status": "intact",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-12-01",
+      "age_days": 13,
+      "schedule": "Quarterly"
+    },
+    {
+      "id": "deniable",
+      "name": "Deniable",
+      "category": "Operating systems",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-12-01",
+      "age_days": 13,
+      "schedule": "Monthly"
+    }
+  ]
+}

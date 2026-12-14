@@ -1,0 +1,83 @@
+Warrant Canary | SlickVPN
+Locations
+VPN Pricing
+Why SlickVPN?
+Protocols
+Blog
+Help & Support
+Protect Me Now
+Transparency
+Canary Statement
+Existing and proposed laws, especially as those related to the US Patriot Act, dictate the authority to issue secret warrants, searches and seizures of data from online users. These laws can cause criminal penalties for revealing the warrant, search or seizure, disallowing disclosure related to these events that would negatively affect both the users of a VPN service and SlickVPN.com. The principals and employees of SlickVPN must comply with such warrants and their provisions for secrecy.
+Due to these circumstances, SlickVPN stands prepared and will make available, on a bi-weekly basis, a “warrant canary” in the form of a cryptographically signed message containing the following:
+A declaration that states, up to the stated point of time, no warrants have been served, nor have any searches or seizures taken place. This will also include a pasted headline from a selected major news source, establishing and as a verification on the true date of issue. Special note should be taken if these messages ever cease being updated or are unchanged for more than fourteen (14) days, or are removed from this page.
+—–BEGIN PGP SIGNED MESSAGE—–
+Hash: SHA1
+As of May 6th, 2016, SlickVPN.com, Slick Networks, Inc., Slick Network, LTD., (“SlickVPN”) has not received any National Security Letters or FISA court orders, and we have not been subject to any gag order(s) by a FISA court, or any other similar court(s) of any government. SlickVPN has never placed any backdoors in our hardware or software and has not received any requests to do so. SlickVPN has never disclosed any user communications to any third party.  No searches or seizures of any kind have ever been performed on SlickVPN assets.
+Recent headlines:
+Star Wars’ most iconic vehicles – http://www.bbc.com/autos/story/20160503-star-wars-most-iconic-vehicles-illustrated
+Coast Guard helps rescue man after 2 months adrift in Pacific – http://www.cnn.com/2016/05/05/politics/pacific-rescue-after-two-months-at-sea/index.html
+—–BEGIN PGP SIGNATURE—–
+Version: GnuPG v2.0.22 (GNU/Linux)
+iQEcBAEBAgAGBQJXLPpFAAoJEAc4rNq6Hq6wLoUH/2Tfk0xQoVu9VRkRqiZ7F0db
+TO0UwcgiJgsQommx/gOldGKtH4Q9PwAwT8PRPAYU8oGjkwg2noad48n+PeGi3MFx
+fvmIRra3dvMqRyD3OnFOjByKR7K6X9KgPDGUJ55JFoWHPxjYqTB9kh4J+c62gule
+sP1JlMcBVFjl6YtWbqW7QpPQf42Et3rBmalXj3aEzCSijDmUyfaBTn7jrTe+ViZl
+G3JOn9JEfGzYtWDFfmhurS/my0u60FQwcl+o0rX76ZSk9+Q+W06zo1od7+44JqLd
+58XaKsMuV5ZAgDuaIqGSn5FLxC3E6RKcmU3xOtO4u323TWp1C3iRBx2LnOnj5CU=
+=SzFM
+—–END PGP SIGNATURE—–
+Verification:
+Warning: this process is pretty technical, it requires familiarity with OpenPGP and the command-line. It assumes you have the program gpg installed.
+Import SlickVPN’s OpenPGP key
+On the terminal, import SlickVPN’s public OpenPGP key from a keyserver:
+The first line will import the key into your keyring, but there is no guarantee that you actually imported the right key. The ” –fingerprint” command allows you to see the fingerprint of the key and actually confirm you imported the correct key. You should see an output that contains the following information:
+There is no particular reason that you should trust this key on its own. Instead, you can verify and authenticate the key by those who have confirmed and verified the key:
+Verify SlickVPN’s Certificate
+Now that you have imported SlickVPN’s public key, you can verify that the fingerprints listed on this page are really from SlickVPN.com.
+Copy and paste the above statement and save it to a text file named:  SlickVPN_Canary_message.asc
+Then run this command in a terminal:
+You should get output that says:
+You should make sure that it says “Good signature” in the output! If this text has been altered, then this information should not be trusted. Unless you have taken explicit steps to build a trust path to the SlickVPN Collective key, you will see a warning message similar to:
+However, you still should see the “Good signature”.
+Compare the fingerprints
+Now that you verified that the above message contains the fingerprints for our certificate, you can compare this value to the value provided by your browser. In most browsers, to find the fingerprint of the certificate your browser sees you can click on the lock icon located in the location bar. This should bring up details about the certificate being used, including the fingerprint.
+If the values match, and you trust the SlickVPN public OpenPGP key, then you can be confident you are really communicating with SlickVPN.com servers.
+Privacy is Freedom. Anonymous, encrypted, unthrottled internet — on every device.
+f
+t
+VPN Links
+Home
+VPN Pricing
+About Us
+What is a VPN?
+Benefits & Features
+HYDRA
+Contact Us
+Information
+Terms and Conditions
+Privacy Policy
+Refund Policy
+Export Control Policy
+Warrant Canary
+Cookie Settings
+Contact Information
+SLICKVPN
+Weston Road PMB #231
+Weston, Florida 33331, USA
+VPN Packages
+Monthly
+$10.00
+Yearly
+$48.00
+6 Months
+$30.00
+© SlickVPN. All Rights Reserved.
+Privacy is Freedom.
+We value your privacy
+We use cookies to run this site and, with your consent, to measure traffic with Google Analytics so we can improve SlickVPN. You can accept all, reject non-essential cookies, or choose which to allow. See our
+Privacy Policy
+.
+Customize
+Reject non-essential
+Accept all

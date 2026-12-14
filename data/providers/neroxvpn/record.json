@@ -1,0 +1,68 @@
+{
+  "provider": {
+    "id": "neroxvpn",
+    "name": "NeroxVPN",
+    "category": "VPN",
+    "website": "https://nerox.net",
+    "canary_url": "https://nerox.net/legal/canary",
+    "schedule": "Every 3 months",
+    "notes": null,
+    "max_age_days": 100,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 6 statements found word for word.",
+    "source_url": "https://nerox.net/legal/canary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Mon, 14 Dec 2026 00:33:20 GMT",
+    "statements": [
+      {
+        "text": "has not received any warrant, subpoena or court order requiring us to hand over information about NeroxVPN users",
+        "state": "present"
+      },
+      {
+        "text": "has not received any gag order or national security letter",
+        "state": "present"
+      },
+      {
+        "text": "has not had any of its servers seized, searched or accessed by any authority",
+        "state": "present"
+      },
+      {
+        "text": "has not been required to change its systems to log, monitor or intercept what NeroxVPN users do",
+        "state": "present"
+      },
+      {
+        "text": "has not been asked to add a backdoor to, or weaken the encryption of, any part of NeroxVPN",
+        "state": "present"
+      },
+      {
+        "text": "has not handed over any information about NeroxVPN users under legal compulsion",
+        "state": "present"
+      }
+    ],
+    "matched_count": 6,
+    "expected_count": 6,
+    "canary_date": "2026-09-30",
+    "age_days": 75,
+    "signed": true,
+    "text_sha256": "ab030225d9e2801329288c5332b22b689aeba9eaf10ec4af50d5355cb8f3ac5a"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-09-30",
+      "missing": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "id": "softiron",
+    "name": "SoftIron",
+    "category": "Hardware",
+    "website": "https://softiron.com",
+    "canary_url": "https://softiron.com/warrant-canary/",
+    "schedule": "Quarterly",
+    "notes": null,
+    "max_age_days": 100,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 2 statements found word for word.",
+    "source_url": "https://softiron.com/warrant-canary/",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "SoftIron has not produced any information in response to a secret subpoena",
+        "state": "present"
+      },
+      {
+        "text": "has not built \"backdoors\" for any government into our products",
+        "state": "present"
+      }
+    ],
+    "matched_count": 2,
+    "expected_count": 2,
+    "canary_date": "2026-12-01",
+    "age_days": 13,
+    "signed": false,
+    "text_sha256": "e7b3dc297471176a45a6954680540c41f01448711dde0be0a028469e98ea0775"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-12-01",
+      "missing": []
+    }
+  ]
+}

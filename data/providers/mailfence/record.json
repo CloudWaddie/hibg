@@ -1,0 +1,56 @@
+{
+  "provider": {
+    "id": "mailfence",
+    "name": "Mailfence",
+    "category": "Email",
+    "website": "https://mailfence.com",
+    "canary_url": "https://blog.mailfence.com/transparency-report-and-warrant-canary/",
+    "schedule": "Every six months",
+    "notes": "The date is the page's own \"Last Updated\" date.",
+    "max_age_days": 200,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "overdue",
+    "reason": "All statements are present, but the canary is older than its stated update interval.",
+    "source_url": "https://blog.mailfence.com/transparency-report-and-warrant-canary/",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "has never received any US National Security Letters or FISA court orders",
+        "state": "present"
+      },
+      {
+        "text": "We also have not been subject to any gag order by a FISA court",
+        "state": "present"
+      },
+      {
+        "text": "we have never placed any backdoors in our hardware or software and have not received any requests to do so",
+        "state": "present"
+      }
+    ],
+    "matched_count": 3,
+    "expected_count": 3,
+    "canary_date": "2026-04-09",
+    "age_days": 249,
+    "signed": false,
+    "text_sha256": "c44d0e309909265e8400c0fc6a81ea5bf62006decf38c987b186927252252044"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "overdue",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-04-09",
+      "missing": []
+    }
+  ]
+}

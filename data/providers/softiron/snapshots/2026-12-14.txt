@@ -1,0 +1,178 @@
+Warrant Canary | SoftIron
+Skip to main content
+Technology
+Modular Backplane
+Peers and Scale
+Mystic Rose
+Topology Transcendence
+Product
+Build Like Cloud
+Deploy Like Cloud
+Scale Like Cloud
+Manage Like Cloud
+Secure Provenance
+Threats
+Transparency
+Trust
+References
+National Security
+Principles
+Hardware Security
+Software Security
+Post-quantum
+Menu
+Technology
+Modular Backplane
+Peers and Scale
+Mystic Rose
+Topology Transcendence
+Product
+Build Like Cloud
+Deploy Like Cloud
+Scale Like Cloud
+Manage Like Cloud
+Secure Provenance
+Threats
+Transparency
+Trust
+References
+National Security
+Principles
+Hardware Security
+Software Security
+Post-quantum
+About Us
+Our Team
+Awards
+Technology Alliance Partners
+Partners
+Register Your Interest
+Log in to the Partner Portal
+Blog
+Documentation
+Resources
+Support
+HyperCloud Support
+Glossary & FAQ
+Contact
+SoftIron on LinkedIn
+SoftIron on Facebook
+SoftIron on X
+SoftIron on YouTube
+Warrant Canary
+Latest
+Dec 1, 2026:
+softiron-warrant-canary-20261201.txt
+SoftIron publishes SHA-256 checksum so you can confirm or verify the integrity of this Warrant Canary. The SHA-256 checksum is:
+16c5113c490f342ae01cfac0f2395e56784306b8d751c629678142c1789b3fff
+SoftIron Warrant Canary, December 1, 2026
+SoftIron has not produced any information in response to a secret subpoena, such as one served under 18 U.S.C. Section 2709(c) of the U.S. Patriot Act, and has not built "backdoors" for any government into our products. All government requests for user data need to come through the front door (i.e., by serving valid legal process upon SoftIron).
+The statement is published quarterly (March 1, June 1, September 1, December 1).
+Archive
+Sep 1, 2026
+softiron-warrant-canary-20260901.txt
+Jun 1, 2026
+softiron-warrant-canary-20260601.txt
+Mar 1, 2026
+softiron-warrant-canary-20260301.txt
+Dec 1, 2025
+softiron-warrant-canary-20251201.txt
+Sep 1, 2025
+softiron-warrant-canary-20250901.txt
+Jun 1, 2025
+softiron-warrant-canary-20250601.txt
+Mar 1, 2025
+softiron-warrant-canary-20250301.txt
+Dec 1, 2024
+softiron-warrant-canary-20241201.txt
+Sep 1, 2024
+softiron-warrant-canary-20240901.txt
+Jun 1, 2024
+softiron-warrant-canary-20240601.txt
+Mar 1, 2024
+softiron-warrant-canary-20240301.txt
+Dec 1, 2023
+softiron-warrant-canary-20231201.txt
+Sep 1, 2023
+softiron-warrant-canary-20230901.txt
+Jun 1, 2023
+softiron-warrant-canary-20230601.txt
+Mar 1, 2023
+softiron-warrant-canary-20230301.txt
+Dec 1, 2022
+softiron-warrant-canary-20221201.txt
+Sep 1, 2022
+softiron-warrant-canary-20220901.txt
+Jun 1, 2022
+softiron-warrant-canary-20220601.txt
+Mar 1, 2022
+softiron-warrant-canary-20220301.txt
+Dec 1, 2021
+softiron-warrant-canary-20211201.txt
+Sep 1, 2021
+softiron-warrant-canary-20210901.txt
+Jun 1, 2021
+softiron-warrant-canary-20210601.txt
+Mar 1, 2021
+softiron-warrant-canary-20210301.txt
+Dec 1, 2020
+softiron-warrant-canary-20201201.txt
+Sep 1, 2020
+softiron-warrant-canary-20200901.txt
+Jun 1, 2020
+softiron-warrant-canary-20200601.txt
+Mar 1, 2020
+softiron-warrant-canary-20200301.txt
+Feb 11, 2020
+softiron-warrant-canary-20200211.txt
+More from SoftIron
+Technology
+Product
+Secure Provenance
+National Security
+About Us
+Legal
+Warrant Canary
+Deal Registration
+Customer Portal
+Cookie Preferences
+Contact Us
+US Office
+548 Market Street
+PMB 98420
+San Francisco, CA 94104
+UK Office
+Level 1, Devonshire House
+One Mayfair Place
+London W1J 8AJ, UK
+info@softiron.com
+SoftIron on LinkedIn
+SoftIron on Facebook
+SoftIron on X
+SoftIron on YouTube
+© 2026 SoftIron Ltd. All rights reserved.
+Back to
+Top
+We use cookies and similar technologies to analyze website traffic, improve website performance, and support website functionality. Strictly necessary cookies are always active. Non-essential cookies are only used with your consent. See our
+Privacy Policy
+for more information.
+Reject non-essential
+Customize
+Accept all cookies
+Cookie Preferences
+We use cookies and similar technologies to analyze website traffic, improve website performance, and support website functionality.
+Strictly necessary cookies are always active.
+You can change your choices at any time.
+See our
+Privacy Policy
+for details.
+Strictly Necessary
+Always on
+Required for the site to function (e.g. remembering your cookie choices). Cannot be disabled.
+Analytics
+Helps us measure traffic and improve the site. No personal information is collected.
+Marketing
+Lets us recognize you across visits so we can tailor content and respond to enquiries.
+Reject non-essential
+Accept all
+Save preferences

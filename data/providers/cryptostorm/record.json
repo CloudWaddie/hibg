@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "id": "cryptostorm",
+    "name": "cryptostorm",
+    "category": "VPN",
+    "website": "https://cryptostorm.is",
+    "canary_url": "https://cryptostorm.is/canary.txt",
+    "schedule": "Quarterly",
+    "notes": null,
+    "max_age_days": 100,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 5 statements found word for word.",
+    "source_url": "https://cryptostorm.is/canary.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Thu, 01 Oct 2026 00:00:03 GMT",
+    "statements": [
+      {
+        "text": "cryptostorm has not received any National Security Letters or FISA court orders",
+        "state": "present"
+      },
+      {
+        "text": "we have not been subject to any gag order(s) by a FISA court, or any other similar court(s) of any government",
+        "state": "present"
+      },
+      {
+        "text": "cryptostorm has never placed any backdoors in our hardware or software and has not received any requests to do so",
+        "state": "present"
+      },
+      {
+        "text": "cryptostorm has never disclosed any user communications to any third party",
+        "state": "present"
+      },
+      {
+        "text": "No searches or seizures of any kind have ever been performed on cryptostorm assets",
+        "state": "present"
+      }
+    ],
+    "matched_count": 5,
+    "expected_count": 5,
+    "canary_date": "2026-10-01",
+    "age_days": 74,
+    "signed": true,
+    "text_sha256": "58bd4cb2810fd6d3683f2c5faea72bb2261cd72e1a22f00ba5e442234c15e274"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-10-01",
+      "missing": []
+    }
+  ]
+}

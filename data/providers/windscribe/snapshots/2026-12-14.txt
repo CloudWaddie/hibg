@@ -1,0 +1,153 @@
+Windscribe Warrant Canary | Windscribe
+Skip to main content
+The Windscribe Fuchsia Friday & Cyber Monday Sale is here! Get Pro for $29/year. Ends Nov 30th
+Features
+Plans
+Download
+Resources
+Log In
+Get Windscribe
+Upgrade
+Windscribe Warrant Canary
+A standing declaration, updated daily, affirming that we have not received orders compelling us to compromise our users' privacy.
+As of the date below, Windscribe has never:
+Been compelled to log user activity or retain data we don't already keep
+Been required to build a backdoor or weaken our service
+Been required to hand over our encryption keys
+Received a gag order preventing us from disclosing any of the above
+This page is updated daily. If updates stop, assume something has changed.
+This canary is valid as of
+December 14, 2026
+Why We Need a Warrant Canary
+Canada is Getting New Privacy-Invasive Laws
+Bill C-22
+is Canada's Lawful Access Act, and it's now one Senate vote from becoming law. It hands the government broad new powers to compel data, mandate access, and bury it all under a gag order. Framed as safety, it quietly normalizes mass surveillance of ordinary people who have done nothing wrong,
+a growing recent trend in many countries
+.
+The language in Bill C-22 is vague enough that any business handling electronic information in Canada, including Windscribe, can be ordered to store connection specific metadata about every Canadian using that service.
+C-22 is one Senate decision away from law
+Status as of Dec 9, 2026
+Introduced in the House
+Mar 12, 2026
+Passed the House
+Jun 18, 2026, debate cut short
+Passed the Senate, amended
+Dec 3, 2026, 58 to 6
+House rejects 3 Senate safeguards
+Dec 9, 2026, no debate. House then adjourned
+Senate accepts or insists
+You are here
+Sits to Dec 18. Insisting pushes it past Jan 25
+Royal assent
+Possible any day up to Dec 18
+Part 1 in force
+180 days after assent. New police powers
+Part 2 in force
+Date cabinet picks. Retention, secret orders
+Other Bills Affecting Your Privacy
+Canada's current government is looking to completely transform the digital landscape for its citizens, and sadly not in a good way. C-22 can force companies to store metadata on everyone using their service, but other laws impacting your online privacy have already passed this year or are just over the horizon.
+Bill C-8
+is already law, and it lets the government cut off anyone's internet access, without even a court order, in the name of "cybersecurity."
+Bill C-9
+passed three days after C-8 in June 2026. It criminalized more speech.
+Bill C-34
+would ban under-16 teens from social media, which would mean
+everyone
+has to prove their age, likely with government ID or a face scan, just to open an app.
+Bill S-209
+would ban kids from adult websites. Noble effort. Take a guess how they'll verify that you're old enough to visit them. That's right - more ID and face scans.
+Bill C-36
+would hand oversight of your data from Canada's independent privacy watchdog to a government-appointed body - chosen by the same government passing these laws.
+Together, all these bills lead to a severe erosion of Canadians' online freedoms and privacy rights.
+Windscribe is Leaving Canada
+As a privacy company headquartered in Canada, we are squarely in the blast radius of these laws. We built Windscribe so that even if we were ordered to hand over identifying logs, we don't actually have any to hand over.
+But "nothing to give" only holds if the law lets it. C-22 could force us to start logging the exact data Windscribe was built never to keep, and make it illegal to tell you. Bill C-34's ID-check regime could also easily expand to cover services like ours down the line. Canada's legal landscape is shifting fast, and we won't trade our users' trust for our jurisdiction's legislation, so
+Windscribe is leaving Canada as its home base.
+Will Windscribe Log Me Under C-22?
+Short answer:
+NO.
+Bill C-22 is about to become law, but forcing us to log would still take a new regulation covering VPNs or a government order aimed at Windscribe specifically. The unfortunate part is that such an order could come any day. If it does happen by force of law, the canary above is how you'll know.
+We fought hard -
+our CEO testified
+in front of senators, we protested along with more than 20 other companies and groups like Apple and Signal, our users sent letters to their representatives - and the government barely budged.
+C-22 and Windscribe cannot co-exist in Canada, so we are moving Windscribe out of this jurisdiction entirely. We made you a promise - no logs - and we intend to keep it.
+Windscribe
+Download
+Changelog
+Pricing
+Buy Merch
+Support
+Features
+Open Source
+Ethics & Philosophy
+Warrant Canary
+Free DNS
+White Label VPN
+VPN Servers
+Resellers & Distributors
+Refer a Friend
+Apps
+VPN for Windows
+VPN for Android
+VPN for Mac
+VPN for Linux
+VPN for Chrome
+VPN for FireTV
+VPN for Firefox
+VPN for Apple TV
+VPN for MS Edge
+VPN for Huawei
+VPN for iPhone
+VPN for Routers
+VPN for Agents
+Windscribe F-Droid
+Company
+About Us
+Privacy
+Terms
+VDP
+Jobs
+Blog
+Info
+Gang
+Switch Language:
+English
+© 2069 Windscribe Limited
+Features
+Plans
+Download
+Resources
+FREE TOOLS
+What's My IP?
+Find your IP address and geolocation fast.
+ISP Checker
+Check your ISP, IP Address and location.
+DNS Leak Test
+Check if you're leaking DNS requests.
+WebRTC Leak Test
+Check if WebRTC is leaking your IP.
+Am I Unique?
+See the fingerprint your browser leaves.
+IP Address Lookup Tool
+See the location and owner of any IP.
+Tracking Link Cleaner
+Strip tracking parameters from any link.
+Is This Site Blocked?
+NEW
+See if a website is blocked in a country.
+Ad Blocker Test
+NEW
+See if your ad blocker is working.
+Global Censorship Map
+NEW
+See censorship and privacy laws by country.
+LEARN
+Help
+Get answers to common questions.
+Talk to Garry
+Get quick help with most issues.
+Blog
+Read our latest news and updates.
+Get Windscribe
+Upgrade
+Log In

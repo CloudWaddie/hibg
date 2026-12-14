@@ -1,0 +1,133 @@
+Transparency Report and Warrant Canary | Mailfence | Blog
+Skip to content
+Home
+Categories
+Mailfence News
+Online Privacy
+Email Security
+Business
+Productivity
+Release notes
+English
+Français
+Deutsch
+Español
+Português, Brasil
+Home
+Categories
+Mailfence News
+Online Privacy
+Email Security
+Business
+Productivity
+Release notes
+English
+Français
+Deutsch
+Español
+Português, Brasil
+Log in
+Sign up
+Transparency Report and Warrant Canary
+Arnaud
+Arnaud
+April 29, 2016
+Last Updated: April 9, 2026
+Table of Contents
+Share this article:
+In light of our attachment to online privacy – we would like to present our
+Transparency report and Warrant canary
+to inform you about legal requests for information of our users.
+Transparency Report
+Between the 1
+st
+of July 2025 and 31
+st
+of December 2025, Mailfence has:
+received requests for user identification in
+21 cases
+.
+provided user identification because of a valid Belgium court order in
+9 case
+.
+Last updated: January 2026 (this information will be updated every half year)
+Next update: July 2026
+To be counted as a request for information, the request must come through a legal channel. We do not count unofficial requests which are always rejected. The only legally binding requests are from Belgian courts that we are legally obligated to comply with.
+Warrant Canary
+Although a gag order is legally not possible in Belgium, we still publish a warrant canary. Mailfence being a Belgian company, cannot receive and has never received any US National Security Letters or FISA court orders. We also have not been subject to any gag order by a FISA court. Finally, we have never placed any backdoors in our hardware or software and have not received any requests to do so.
+Previous Transparency Reports
+Between the launch of Mailfence and the 30
+th
+of June 2025, Mailfence has:
+received requests for user identification in
+228 cases
+.
+provided user identification because of a valid Belgium court order in
+105 cases
+.
+If you have any questions regarding
+Mailfence.com
+, who Mailfence is, or would like to share your feedback, feel free to send us an email at support@mailfence.com.
+Reclaim your email privacy.
+Create your free and secure email today.
+Sign Up
+Arnaud
+Arnaud is the co-founder and CEO of Mailfence. He's been a serial entrepreneur and startup investor since 1994 and launched several pioneering internet companies such as Rendez-vous, IP Netvertising or NetMonitor. He is regarded as the internet advertising pioneer of Belgium. You can follow Arnaud on this blog.
+Recommended for you
+How to Delete Your Instagram Account Permanently in 2026
+In 2022, Ireland’s data protection regulator fined Instagram €405 million over how it handled teenagers’ data. If you’re ready to leave, here’s how to delete
+Read More »
+Mailfence Privacy Digest November 2026, N°19
+November 2026 brought a cascade rather than a handful of headline breaches: a 17-hour supply-chain attack on 178 organisations, an 81-million-address leak in Japan, a
+Read More »
+Sustainability in the Digital Age: Mailfence’s Approach
+Digital services are part of everyday life, but their environmental impact is easy to overlook. At Mailfence, we focus on practical ways to reduce our
+Read More »
+Stay in touch with us
+Reddit
+Linkedin
+Privacy
+Private Email
+Privacy Policy
+Threat Model
+Security
+Secure Email
+Encryption
+Two-Factor Authentication
+About
+Terms of Use
+Transparency Report
+Company
+Press
+Contact
+Mailfence Status
+More Info
+Support
+Documentation
+FAQ
+GDPR
+Pricing
+Mailfence for Business
+Privacy
+Private Email
+Privacy Policy
+Threat Model
+Security
+Secure Email
+Encryption
+Two-Factor Authentication
+About
+Terms of Use
+Transparency Report
+Company
+Press
+Contact
+Mailfence Status
+More Info
+Support
+Documentation
+FAQ
+GDPR
+Pricing
+Mailfence for Business
+© 2026 Mailfence™. All rights reserved.

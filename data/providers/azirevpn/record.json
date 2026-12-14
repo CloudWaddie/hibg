@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "id": "azirevpn",
+    "name": "AzireVPN",
+    "category": "VPN",
+    "website": "https://www.azirevpn.com",
+    "canary_url": "https://api.azirevpn.com/v3/warrantcanary",
+    "schedule": "No interval stated",
+    "notes": "AzireVPN does not state an update interval. This monitor flags the canary after 45 days.",
+    "max_age_days": 45,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 2 statements found word for word.",
+    "source_url": "https://api.azirevpn.com/v3/warrantcanary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Mon, 30 Nov 2026 08:21:53 GMT",
+    "statements": [
+      {
+        "text": "no warrants have been served",
+        "state": "present"
+      },
+      {
+        "text": "nor have any searches or seizures taken place at any AzireVPN location or involving any AzireVPN personnel",
+        "state": "present"
+      }
+    ],
+    "matched_count": 2,
+    "expected_count": 2,
+    "canary_date": "2026-11-30",
+    "age_days": 14,
+    "signed": true,
+    "text_sha256": "96c4b364b8e64c8d495e9cf883fec3cf4b4094a7741fc3c3a72fdfee85e22187"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-11-30",
+      "missing": []
+    }
+  ]
+}

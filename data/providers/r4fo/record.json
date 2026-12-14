@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "id": "r4fo",
+    "name": "r4fo.com",
+    "category": "VPN",
+    "website": "https://r4fo.com",
+    "canary_url": "https://r4fo.com/canary.txt",
+    "schedule": "Quarterly",
+    "notes": null,
+    "max_age_days": 100,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 5 statements found word for word.",
+    "source_url": "https://r4fo.com/canary.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Thu, 01 Oct 2026 18:35:04 GMT",
+    "statements": [
+      {
+        "text": "I have not been served any warrants",
+        "state": "present"
+      },
+      {
+        "text": "No searches or seizures of any kind have ever been performed on my assets",
+        "state": "present"
+      },
+      {
+        "text": "I have not received any requests to implement a backdoor",
+        "state": "present"
+      },
+      {
+        "text": "I have never disclosed user data to any third party in response to a legal or government demand",
+        "state": "present"
+      },
+      {
+        "text": "I have never been forced to start logging traffic",
+        "state": "present"
+      }
+    ],
+    "matched_count": 5,
+    "expected_count": 5,
+    "canary_date": "2026-10-01",
+    "age_days": 74,
+    "signed": true,
+    "text_sha256": "988a57aa625f7550e8b3c620b734f4e1c4a90bfb28ebbf00f257a970958c3b38"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-10-01",
+      "missing": []
+    }
+  ]
+}

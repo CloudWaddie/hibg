@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "id": "rsync",
+    "name": "rsync.net",
+    "category": "Other",
+    "website": "https://www.rsync.net",
+    "canary_url": "https://www.rsync.net/resources/notices/canary.txt",
+    "schedule": "Weekly",
+    "notes": "The canary lists warrants, subpoenas, searches and seizures per location. \"(none)\" means none are listed.",
+    "max_age_days": 10,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 4 statements found word for word.",
+    "source_url": "https://www.rsync.net/resources/notices/canary.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Tue, 08 Dec 2026 00:37:34 GMT",
+    "statements": [
+      {
+        "text": "Silicon Valley: (none)",
+        "state": "present"
+      },
+      {
+        "text": "Denver: (none)",
+        "state": "present"
+      },
+      {
+        "text": "Zurich: (none)",
+        "state": "present"
+      },
+      {
+        "text": "Hong Kong: (none)",
+        "state": "present"
+      }
+    ],
+    "matched_count": 4,
+    "expected_count": 4,
+    "canary_date": "2026-12-07",
+    "age_days": 7,
+    "signed": true,
+    "text_sha256": "a8567d1ee190e9f3cffd45b5c760974caac57981496ae6d792adfbca14008dfc"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-12-07",
+      "missing": []
+    }
+  ]
+}

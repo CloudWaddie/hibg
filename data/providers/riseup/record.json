@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "id": "riseup",
+    "name": "Riseup",
+    "category": "Email",
+    "website": "https://riseup.net",
+    "canary_url": "https://riseup.net/en/canary",
+    "schedule": "Quarterly",
+    "notes": "The statement has no date in its text, so the date is read from the PGP signature.",
+    "max_age_days": 100,
+    "date_source": "pgp_signature"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 4 statements found word for word.",
+    "source_url": "https://riseup.net/en/canary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Tue, 03 Nov 2026 22:09:47 GMT",
+    "statements": [
+      {
+        "text": "all our infrastructure is in our control",
+        "state": "present"
+      },
+      {
+        "text": "we have not been compromised or suffered a data breach",
+        "state": "present"
+      },
+      {
+        "text": "we have not disclosed any private encryption keys",
+        "state": "present"
+      },
+      {
+        "text": "we have not been forced to modify our system to allow access or information leakage to a third party",
+        "state": "present"
+      }
+    ],
+    "matched_count": 4,
+    "expected_count": 4,
+    "canary_date": "2026-11-03",
+    "age_days": 41,
+    "signed": true,
+    "text_sha256": "e7f3c4a1162550e86e1dff48ab9b78776b60ea14e6f0b47befee0bcd7760d2db"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-11-03",
+      "missing": []
+    }
+  ]
+}

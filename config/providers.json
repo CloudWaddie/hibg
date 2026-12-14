@@ -1,0 +1,370 @@
+{
+  "schema_version": 2,
+  "providers": [
+    {
+      "id": "windscribe",
+      "name": "Windscribe",
+      "category": "VPN",
+      "website": "https://windscribe.com",
+      "canary_url": "https://windscribe.com/canary",
+      "schedule": "Shown as current every day",
+      "statements": [
+        "Been compelled to log user activity or retain data we don't already keep",
+        "Been required to build a backdoor or weaken our service",
+        "Been required to hand over our encryption keys",
+        "Received a gag order preventing us from disclosing any of the above"
+      ],
+      "notes": "The date shown on the page is set by the visitor's browser clock, so it is not tracked here.",
+      "use_flaresolverr": true
+    },
+    {
+      "id": "ivpn",
+      "name": "IVPN",
+      "category": "VPN",
+      "website": "https://www.ivpn.net",
+      "canary_url": "https://www.ivpn.net/resources/canary.txt",
+      "schedule": "Monthly",
+      "statements": [
+        "no warrants have ever been served to IVPN or IVPN employees",
+        "No searches or seizures of any kind have ever been performed on IVPN assets",
+        "IVPN has not received any requests to implement a backdoor",
+        "IVPN has never disclosed any user communications to any third party"
+      ],
+      "date": {
+        "regex": "As of (\\d{4}-\\d{2}-\\d{2}) no warrants",
+        "max_age_days": 45
+      }
+    },
+    {
+      "id": "azirevpn",
+      "name": "AzireVPN",
+      "category": "VPN",
+      "website": "https://www.azirevpn.com",
+      "canary_url": "https://api.azirevpn.com/v3/warrantcanary",
+      "schedule": "No interval stated",
+      "statements": [
+        "no warrants have been served",
+        "nor have any searches or seizures taken place at any AzireVPN location or involving any AzireVPN personnel"
+      ],
+      "date": {
+        "regex": "Declared at: (\\d{4}-\\d{2}-\\d{2})",
+        "max_age_days": 45
+      },
+      "notes": "AzireVPN does not state an update interval. This monitor flags the canary after 45 days."
+    },
+    {
+      "id": "trustzone",
+      "name": "Trust.Zone",
+      "category": "VPN",
+      "website": "https://trust.zone",
+      "canary_url": "https://trust.zone/canary",
+      "schedule": "Daily",
+      "statements": [
+        "Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers",
+        "No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers",
+        "No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees"
+      ],
+      "date": {
+        "regex": "Current date: (\\d+\\w* \\w+ \\d{4})",
+        "max_age_days": 3
+      }
+    },
+    {
+      "id": "cryptostorm",
+      "name": "cryptostorm",
+      "category": "VPN",
+      "website": "https://cryptostorm.is",
+      "canary_url": "https://cryptostorm.is/canary.txt",
+      "schedule": "Quarterly",
+      "statements": [
+        "cryptostorm has not received any National Security Letters or FISA court orders",
+        "we have not been subject to any gag order(s) by a FISA court, or any other similar court(s) of any government",
+        "cryptostorm has never placed any backdoors in our hardware or software and has not received any requests to do so",
+        "cryptostorm has never disclosed any user communications to any third party",
+        "No searches or seizures of any kind have ever been performed on cryptostorm assets"
+      ],
+      "date": {
+        "regex": "As of (\\w+ \\d+ \\d{4}), cryptostorm",
+        "max_age_days": 100
+      }
+    },
+    {
+      "id": "neroxvpn",
+      "name": "NeroxVPN",
+      "category": "VPN",
+      "website": "https://nerox.net",
+      "canary_url": "https://nerox.net/legal/canary",
+      "schedule": "Every 3 months",
+      "statements": [
+        "has not received any warrant, subpoena or court order requiring us to hand over information about NeroxVPN users",
+        "has not received any gag order or national security letter",
+        "has not had any of its servers seized, searched or accessed by any authority",
+        "has not been required to change its systems to log, monitor or intercept what NeroxVPN users do",
+        "has not been asked to add a backdoor to, or weaken the encryption of, any part of NeroxVPN",
+        "has not handed over any information about NeroxVPN users under legal compulsion"
+      ],
+      "date": {
+        "regex": "NeroxVPN warrant canary Issued by: Nerox Security Date: (\\d+ \\w+ \\d{4})",
+        "max_age_days": 100
+      }
+    },
+    {
+      "id": "pangeavpn",
+      "name": "Pangea VPN",
+      "category": "VPN",
+      "website": "https://pangeavpn.org",
+      "canary_url": "https://pangeavpn.org/canary",
+      "schedule": "Monthly",
+      "statements": [
+        "has received no warrants, subpoenas, court orders, or other legal demands for user data",
+        "has received no National Security Letters or equivalent",
+        "is subject to no gag order or non-disclosure obligation arising from any such demand",
+        "has received no demand to modify its systems to weaken security, to introduce a backdoor, or to begin logging user activity",
+        "has suffered no search or seizure of its servers"
+      ],
+      "date": {
+        "regex": "Statement date: (\\d{4}-\\d{2}-\\d{2})",
+        "max_age_days": 45
+      }
+    },
+    {
+      "id": "veepn",
+      "name": "VeePN",
+      "category": "VPN",
+      "website": "https://veepn.com",
+      "canary_url": "https://veepn.com/warrant-canary/",
+      "schedule": "Yearly",
+      "statements": [
+        "We have NOT received any National Security letters",
+        "We have NOT received any gag orders",
+        "We have NOT received any warrants from any government organization"
+      ],
+      "date": {
+        "regex": "As of (\\d{4}) we state the following",
+        "precision": "year",
+        "max_age_days": 366
+      },
+      "notes": "The statement carries a year only."
+    },
+    {
+      "id": "slickvpn",
+      "name": "SlickVPN",
+      "category": "VPN",
+      "website": "https://www.slickvpn.com",
+      "canary_url": "https://www.slickvpn.com/warrant-canary/",
+      "schedule": "Every two weeks",
+      "statements": [
+        "has not received any National Security Letters or FISA court orders",
+        "we have not been subject to any gag order(s) by a FISA court, or any other similar court(s) of any government",
+        "SlickVPN has never placed any backdoors in our hardware or software and has not received any requests to do so",
+        "SlickVPN has never disclosed any user communications to any third party",
+        "No searches or seizures of any kind have ever been performed on SlickVPN assets"
+      ],
+      "date": {
+        "regex": "As of (\\w+ \\d+\\w*, \\d{4}), SlickVPN",
+        "max_age_days": 14
+      },
+      "use_flaresolverr": true
+    },
+    {
+      "id": "r4fo",
+      "name": "r4fo.com",
+      "category": "VPN",
+      "website": "https://r4fo.com",
+      "canary_url": "https://r4fo.com/canary.txt",
+      "schedule": "Quarterly",
+      "statements": [
+        "I have not been served any warrants",
+        "No searches or seizures of any kind have ever been performed on my assets",
+        "I have not received any requests to implement a backdoor",
+        "I have never disclosed user data to any third party in response to a legal or government demand",
+        "I have never been forced to start logging traffic"
+      ],
+      "date": {
+        "regex": "As of (\\w+ \\d+\\w* \\d{4}), I have not",
+        "max_age_days": 100
+      }
+    },
+    {
+      "id": "riseup",
+      "name": "Riseup",
+      "category": "Email",
+      "website": "https://riseup.net",
+      "canary_url": "https://riseup.net/en/canary",
+      "schedule": "Quarterly",
+      "statements": [
+        "all our infrastructure is in our control",
+        "we have not been compromised or suffered a data breach",
+        "we have not disclosed any private encryption keys",
+        "we have not been forced to modify our system to allow access or information leakage to a third party"
+      ],
+      "date": {
+        "source": "pgp_signature",
+        "max_age_days": 100
+      },
+      "notes": "The statement has no date in its text, so the date is read from the PGP signature."
+    },
+    {
+      "id": "tuta",
+      "name": "Tuta",
+      "category": "Email",
+      "website": "https://tuta.com",
+      "canary_url": "https://tuta.com/blog/transparency-report",
+      "schedule": "Every six months",
+      "statements": [
+        "has never received any National Security Letters or FISA court orders",
+        "we have not been subject to any gag order by a FISA court",
+        "We have never placed any backdoors to our encryption and have not received any requests to do so"
+      ],
+      "date": {
+        "regex": "Updated on: (\\d{4}-\\d{2}-\\d{2})",
+        "max_age_days": 200
+      },
+      "notes": "The date is the page's own \"Updated on\" date."
+    },
+    {
+      "id": "mailfence",
+      "name": "Mailfence",
+      "category": "Email",
+      "website": "https://mailfence.com",
+      "canary_url": "https://blog.mailfence.com/transparency-report-and-warrant-canary/",
+      "schedule": "Every six months",
+      "statements": [
+        "has never received any US National Security Letters or FISA court orders",
+        "We also have not been subject to any gag order by a FISA court",
+        "we have never placed any backdoors in our hardware or software and have not received any requests to do so"
+      ],
+      "date": {
+        "regex": "Last Updated: (\\w+ \\d+, \\d{4})",
+        "max_age_days": 200
+      },
+      "notes": "The date is the page's own \"Last Updated\" date."
+    },
+    {
+      "id": "kagi",
+      "name": "Kagi",
+      "category": "Other",
+      "website": "https://kagi.com",
+      "canary_url": "https://kagi.com/privacy",
+      "schedule": "No interval stated",
+      "statements": [
+        "Private information of our customers has never been disclosed or seized",
+        "0 National Security letters",
+        "0 Gag orders",
+        "0 Warrants from any government organization"
+      ],
+      "notes": "The canary is a section of the privacy policy and carries no date."
+    },
+    {
+      "id": "rsync",
+      "name": "rsync.net",
+      "category": "Other",
+      "website": "https://www.rsync.net",
+      "canary_url": "https://www.rsync.net/resources/notices/canary.txt",
+      "schedule": "Weekly",
+      "statements": [
+        "Silicon Valley: (none)",
+        "Denver: (none)",
+        "Zurich: (none)",
+        "Hong Kong: (none)"
+      ],
+      "date": {
+        "regex": "Hash: \\w+ (\\d{4}-\\d{2}-\\d{2}) As of the above date",
+        "max_age_days": 10
+      },
+      "notes": "The canary lists warrants, subpoenas, searches and seizures per location. \"(none)\" means none are listed."
+    },
+    {
+      "id": "qubes",
+      "name": "Qubes OS",
+      "category": "Operating systems",
+      "website": "https://www.qubes-os.org",
+      "canary_url": "https://www.qubes-os.org/security/canary/",
+      "schedule": "Quarterly",
+      "statements": [
+        "No warrants have ever been served to us with regard to the Qubes OS Project (e.g. to hand out the private signing keys or to introduce backdoors)"
+      ],
+      "date": {
+        "regex": "date of issue of this canary is (\\w+ \\d+, \\d{4})",
+        "max_age_days": 110
+      },
+      "notes": "Each canary is a new file in the Qubes security pack. The newest file is checked. Signatures are published as separate files.",
+      "latest_from": {
+        "index_url": "https://www.qubes-os.org/security/canary/",
+        "pattern": "canary-\\d{3}-\\d{4}\\.txt",
+        "url_template": "https://raw.githubusercontent.com/QubesOS/qubes-secpack/main/canaries/{match}"
+      }
+    },
+    {
+      "id": "kicksecure",
+      "name": "Kicksecure / Whonix",
+      "category": "Operating systems",
+      "website": "https://www.kicksecure.com",
+      "canary_url": "https://download.whonix.org/developer-meta-files/canary/canary.txt",
+      "schedule": "Every 4 weeks",
+      "statements": [
+        "has never added any backdoor to any artifact",
+        "has never turned over any signing key",
+        "has never knowingly signed any artifact containing any backdoor",
+        "has never weakened, compromised, or subverted any of its cryptography"
+      ],
+      "date": {
+        "regex": "\\$ date -R -u \\w+, (\\d+ \\w+ \\d{4})",
+        "max_age_days": 35
+      },
+      "notes": "The date is taken from the file's proof-of-freshness section. The signature is published as a separate file."
+    },
+    {
+      "id": "purism",
+      "name": "Purism",
+      "category": "Hardware",
+      "website": "https://puri.sm",
+      "canary_url": "https://puri.sm/warrant-canary/",
+      "schedule": "Quarterly",
+      "statements": [
+        "Purism has not been served with a secret government subpoena in any of its hardware, its software, or its services"
+      ],
+      "date": {
+        "regex": "Warrant Canary, (\\w+ \\d+\\w* \\d{4})",
+        "max_age_days": 100
+      },
+      "notes": "The page links to four signed files (hardware, software, services, cellular). This monitor reads the page, not the files."
+    },
+    {
+      "id": "softiron",
+      "name": "SoftIron",
+      "category": "Hardware",
+      "website": "https://softiron.com",
+      "canary_url": "https://softiron.com/warrant-canary/",
+      "schedule": "Quarterly",
+      "statements": [
+        "SoftIron has not produced any information in response to a secret subpoena",
+        "has not built \"backdoors\" for any government into our products"
+      ],
+      "date": {
+        "regex": "SoftIron Warrant Canary, (\\w+ \\d+, \\d{4})",
+        "max_age_days": 100
+      }
+    },
+    {
+      "id": "deniable",
+      "name": "Deniable",
+      "category": "Operating systems",
+      "website": "https://www.deniable.io",
+      "canary_url": "https://www.deniable.io/warrant-canary",
+      "schedule": "Monthly",
+      "statements": [
+        "a National Security Letter",
+        "an order under the US Foreign Intelligence Surveillance Act (FISA)",
+        "a gag order, or any request that came with a requirement to keep it secret",
+        "a request to weaken, backdoor or alter DeniableOS, its encryption or its updates",
+        "a warrant from any government for user data"
+      ],
+      "date": {
+        "regex": "Issued: (\\d{4}-\\d{2}-\\d{2})",
+        "max_age_days": 38
+      },
+      "notes": "The statements are a list of things Deniable says it has not received."
+    }
+  ]
+}

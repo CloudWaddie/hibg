@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Have I Been Gagged?</title>
+    <meta name="description" content="Daily checks of public warrant canaries." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="bar">
+      <div class="wrap bar__in">
+        <a class="mark" href="#/">Have I Been Gagged?</a>
+        <span class="bar__meta" id="last-checked"></span>
+      </div>
+    </header>
+
+    <main id="root" aria-live="polite"></main>
+
+    <footer class="wrap foot">
+      <p>A changed, overdue or unreachable canary is not proof of a legal order.</p>
+      <p>Checked daily at 06:00 UTC. <a href="./data/summary.json">Raw data</a></p>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

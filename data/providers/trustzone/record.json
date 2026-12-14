@@ -1,0 +1,56 @@
+{
+  "provider": {
+    "id": "trustzone",
+    "name": "Trust.Zone",
+    "category": "VPN",
+    "website": "https://trust.zone",
+    "canary_url": "https://trust.zone/canary",
+    "schedule": "Daily",
+    "notes": null,
+    "max_age_days": 3,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 3 statements found word for word.",
+    "source_url": "https://trust.zone/canary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers",
+        "state": "present"
+      },
+      {
+        "text": "No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers",
+        "state": "present"
+      },
+      {
+        "text": "No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees",
+        "state": "present"
+      }
+    ],
+    "matched_count": 3,
+    "expected_count": 3,
+    "canary_date": "2026-12-14",
+    "age_days": 0,
+    "signed": true,
+    "text_sha256": "b98b344538ffe6d2c7b7c1edc56dfdba67ed429daf0e907f4a7b1109e0630d08"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "intact",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-12-14",
+      "missing": []
+    }
+  ]
+}

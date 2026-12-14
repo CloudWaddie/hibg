@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "id": "slickvpn",
+    "name": "SlickVPN",
+    "category": "VPN",
+    "website": "https://www.slickvpn.com",
+    "canary_url": "https://www.slickvpn.com/warrant-canary/",
+    "schedule": "Every two weeks",
+    "notes": null,
+    "max_age_days": 14,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T00:39:47Z",
+    "date": "2026-12-14",
+    "status": "overdue",
+    "reason": "All statements are present, but the canary is older than its stated update interval.",
+    "source_url": "https://www.slickvpn.com/warrant-canary/",
+    "http_status": 200,
+    "fetch_method": "flaresolverr",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "has not received any National Security Letters or FISA court orders",
+        "state": "present"
+      },
+      {
+        "text": "we have not been subject to any gag order(s) by a FISA court, or any other similar court(s) of any government",
+        "state": "present"
+      },
+      {
+        "text": "SlickVPN has never placed any backdoors in our hardware or software and has not received any requests to do so",
+        "state": "present"
+      },
+      {
+        "text": "SlickVPN has never disclosed any user communications to any third party",
+        "state": "present"
+      },
+      {
+        "text": "No searches or seizures of any kind have ever been performed on SlickVPN assets",
+        "state": "present"
+      }
+    ],
+    "matched_count": 5,
+    "expected_count": 5,
+    "canary_date": "2016-05-06",
+    "age_days": 3874,
+    "signed": true,
+    "text_sha256": "9624619422cf7fc832e79bd2c227d140d262031461a0321f9d9383dc0f5e7c74"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T00:39:47Z",
+      "status": "overdue",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2016-05-06",
+      "missing": []
+    }
+  ]
+}

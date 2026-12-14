@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 14th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Canada's former Prime Minister Paul Martin dies aged 88
+14 December 2026, 12:37 am
+https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&amp;at_campaign=rss
+Defensive shambles and missed chances - Man Utd survival in serious doubt
+13 December 2026, 11:23 pm
+https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&amp;at_campaign=rss
+'Inconsistent but electric' - why future looks bright for Emery's new Villa
+13 December 2026, 11:19 pm
+https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&amp;at_campaign=rss
+England's Fitzpatrick and Woad win Grant Thornton Invitational
+13 December 2026, 10:33 pm
+https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&amp;at_campaign=rss
+Merit in BBC being funded by everyone but council tax idea not 'great', director general says
+13 December 2026, 10:00 pm
+https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&amp;at_campaign=rss
+Burnham will call out Putin if he joins G20 via video
+13 December 2026, 9:36 pm
+https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&amp;at_campaign=rss
+Aston Martin ditch sponsor that supplies Israeli army
+13 December 2026, 9:14 pm
+https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&amp;at_campaign=rss
+Burnham rejects claims his Man City dealings look 'dodgy'
+13 December 2026, 9:00 pm
+https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&amp;at_campaign=rss
+Serbia explosion death toll rises to 14 as thousands still displaced
+13 December 2026, 8:59 pm
+https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss
+A plea that moved the PM - Goodburn wins Helen Rollason award
+13 December 2026, 8:18 pm
+https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrHzrTAAoJEKWo6XgIFUpvZkYH/iBx+6hpOV9i+iVhV8cU7sOs
+tWHrJT44RgzUZ/HfGKgrnbMwq4kmUNE3pKMPQnBSh7p4aAd3XLyHoVGxZa+oD0fK
+WDvG1IVe9003I9ZgtzHH2AkCiMMH/SimHa/tiFn/e3+Q8VClaUxkj6QTFfzkPXpu
+3Q6wwuIqNAEQCm0ECpaNiWcLzq3ihxbGoHII0HEE0afi+mIjjboe+74w63bugZ9P
+9YvgQyDvVMqEClKX5xPH/diMd/ZsxGdwq+WiYe0viD2AsO6o34gXpHL4vP7NYeCT
+PDzrAqJmHcbnHkjkm9M1x8PzNMH3hglMdVxdtKZ7xBnR7hdF/zUVAxz4y0iPd9I=
+=DjuH
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
