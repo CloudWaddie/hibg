@@ -2,7 +2,8 @@ name: Monitor Warrant Canaries
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - # Trust.Zone and Windscribe roll their date at 00:00 UTC; rsync.net publishes around 00:40 UTC.
+    - cron: "0 1 * * *"
   workflow_dispatch:
 
 permissions:

@@ -6,13 +6,10 @@
   --line: #e6e8ec;
   --fill: #f1f2f4;
 
-  --intact: #1a7f4b;
-  --changed: #b25e09;
-  --unreachable: #c2362b;
-  --night: #0e1014;
-  --night-2: #9aa1ad;
-  --night-line: #23262e;
-  --overdue: #b25e09;
+  --intact: #15803d;
+  --overdue: #c8281e;
+  --changed: #c2620a;
+  --unreachable: #6b7280;
   --status: var(--intact);
 }
 
@@ -54,10 +51,21 @@ a:hover {
   padding: 0 24px;
 }
 
-/* Top bar */
-.bar {
-  background: var(--night);
-  color: #fff;
+/* Top: navbar plus, on the homepage, the banner. Same white as the page. */
+.top {
+  --hi: var(--intact);
+}
+
+.top[data-status="overdue"] {
+  --hi: var(--overdue);
+}
+
+.top[data-status="changed"] {
+  --hi: var(--changed);
+}
+
+.top[data-status="unreachable"] {
+  --hi: var(--unreachable);
 }
 
 .bar__in {
@@ -87,37 +95,42 @@ a:hover {
   border-radius: 999px;
   font-size: 14px;
   font-weight: 500;
-  color: var(--night-2);
+  color: var(--ink-2);
   text-decoration: none;
   transition: color 0.12s, background-color 0.12s;
 }
 
 .bar__nav a:hover {
-  background: #1c1f26;
-  color: #fff;
+  background: var(--fill);
+  color: var(--ink);
 }
 
 .bar__nav a:focus-visible,
 .mark:focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--ink);
   outline-offset: 2px;
+}
+
+/* Status colour, shared by every element that carries data-status. */
+[data-status="intact"] {
+  --c: var(--intact);
+}
+
+[data-status="overdue"] {
+  --c: var(--overdue);
+}
+
+[data-status="changed"] {
+  --c: var(--changed);
+}
+
+[data-status="unreachable"] {
+  --c: var(--unreachable);
 }
 
 /* Hero */
 .hero {
-  --hi: #34c77b;
-  padding: 56px 0 56px;
-  background: var(--night);
-  color: #fff;
-}
-
-.hero[data-status="overdue"],
-.hero[data-status="changed"] {
-  --hi: #f5a13a;
-}
-
-.hero[data-status="unreachable"] {
-  --hi: #f2685c;
+  padding: 48px 0 8px;
 }
 
 .eyebrow {
@@ -130,7 +143,7 @@ a:hover {
   font-weight: 500;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--night-2);
+  color: var(--ink-2);
 }
 
 .checked {
@@ -144,7 +157,7 @@ a:hover {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #34c77b;
+  background: var(--intact);
 }
 
 .hero h1 {
@@ -162,7 +175,7 @@ a:hover {
 }
 
 .hero .lede {
-  color: var(--night-2);
+  color: var(--ink-2);
 }
 
 .meter {
@@ -173,7 +186,6 @@ a:hover {
 }
 
 .meter a {
-  --c: #34c77b;
   flex: 1;
   border-radius: 3px;
   background: var(--c);
@@ -181,15 +193,6 @@ a:hover {
   animation: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
   animation-delay: calc(var(--i) * 28ms);
   transition: opacity 0.12s;
-}
-
-.meter a[data-status="overdue"],
-.meter a[data-status="changed"] {
-  --c: #f5a13a;
-}
-
-.meter a[data-status="unreachable"] {
-  --c: #f2685c;
 }
 
 .meter:hover a {
@@ -203,7 +206,7 @@ a:hover {
 }
 
 .meter a:focus-visible {
-  box-shadow: 0 0 0 2px var(--night), 0 0 0 4px #fff;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--ink);
 }
 
 @keyframes rise {
@@ -226,19 +229,6 @@ a:hover {
   margin: 28px 0 0;
 }
 
-.stats div {
-  --c: #34c77b;
-}
-
-.stats div[data-status="overdue"],
-.stats div[data-status="changed"] {
-  --c: #f5a13a;
-}
-
-.stats div[data-status="unreachable"] {
-  --c: #f2685c;
-}
-
 .stats dd {
   margin: 0;
   font-size: 40px;
@@ -251,11 +241,11 @@ a:hover {
 .stats dt {
   margin-top: 2px;
   font-size: 14px;
-  color: var(--night-2);
+  color: var(--ink-2);
 }
 
 .stats div[data-zero="true"] dd {
-  color: #4a505c;
+  color: #c9cdd4;
 }
 
 /* Provider */
@@ -272,7 +262,8 @@ a:hover {
 }
 
 .back {
-  display: inline-block;
+  display: block;
+  width: fit-content;
   margin-bottom: 40px;
   font-size: 14px;
   color: var(--ink-2);
@@ -283,31 +274,19 @@ a:hover {
   color: var(--ink);
 }
 
-.provider[data-status="changed"],
-.provider[data-status="overdue"] {
-  --status: var(--changed);
-}
-
-.provider[data-status="unreachable"] {
-  --status: var(--unreachable);
+.provider[data-status] {
+  --status: var(--c);
 }
 
 .state {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin: 0 0 16px;
+  width: fit-content;
+  margin: 0 0 18px;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: var(--status);
+  color: #fff;
   font-size: 14px;
   font-weight: 600;
-  color: var(--status);
-}
-
-.state::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: currentColor;
 }
 
 .provider h1 {
@@ -417,17 +396,8 @@ section {
   height: 100%;
 }
 
-.days i[data-status="intact"] {
-  background: var(--intact);
-}
-
-.days i[data-status="changed"],
-.days i[data-status="overdue"] {
-  background: var(--changed);
-}
-
-.days i[data-status="unreachable"] {
-  background: var(--unreachable);
+.days i[data-status] {
+  background: var(--c);
 }
 
 .days-axis {
@@ -509,21 +479,9 @@ section {
   text-align: right;
 }
 
-.history [data-status] {
-  font-weight: 500;
-}
-
-.history [data-status="intact"] {
-  color: var(--intact);
-}
-
-.history [data-status="changed"],
-.history [data-status="overdue"] {
-  color: var(--changed);
-}
-
-.history [data-status="unreachable"] {
-  color: var(--unreachable);
+.history td[data-status] {
+  color: var(--c);
+  font-weight: 600;
 }
 
 .diff {
@@ -571,52 +529,24 @@ section {
   color: var(--ink-2);
 }
 
-.alerts .badge {
-  grid-column: 2;
-  grid-row: 1 / span 2;
-}
-
-.alerts a:hover strong {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  text-decoration-thickness: 1px;
-}
-
 .badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  font-size: 14px;
-  font-weight: 500;
+  display: inline-block;
+  min-width: 92px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: var(--c);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
   white-space: nowrap;
-  color: var(--c);
-}
-
-.badge::before {
-  content: "";
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: currentColor;
-}
-
-.badge[data-status="intact"] {
-  --c: var(--intact);
-}
-
-.badge[data-status="changed"],
-.badge[data-status="overdue"] {
-  --c: var(--changed);
-}
-
-.badge[data-status="unreachable"] {
-  --c: var(--unreachable);
 }
 
 .alerts .badge {
-  padding: 6px 12px 6px 10px;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--c) 10%, white);
+  min-width: 108px;
+  padding: 8px 16px;
+  font-size: 15px;
 }
 
 .all-clear {

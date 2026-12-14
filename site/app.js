@@ -16,6 +16,8 @@
   const TAG = { present: "Present", missing: "Not found", unknown: "Not checked" };
 
   const root = document.getElementById("root");
+  const heroEl = document.getElementById("hero");
+  const topEl = heroEl.parentElement;
   const records = new Map();
   let summary = null;
   let activeTab = "All";
@@ -117,8 +119,8 @@
       .map((st) => `<div data-status="${st}" data-zero="${count(st) === 0}"><dd>${count(st)}</dd><dt>${LABEL[st]}</dt></div>`)
       .join("");
 
-    return `
-      <div class="hero" data-status="${worst}">
+    const hero = `
+      <div class="hero">
         <div class="wrap">
           <p class="eyebrow"><span>Warrant canary monitor</span>${checkedHtml()}</p>
           <h1>${title}</h1>
@@ -126,8 +128,9 @@
           <div class="meter">${segments}</div>
           <dl class="stats">${stats}</dl>
         </div>
-      </div>
+      </div>`;
 
+    return [worst, hero, `
       <div class="wrap home">
         <section>
           <div class="sec-head">
@@ -144,7 +147,7 @@
             <tbody>${rows}</tbody>
           </table>
         </section>
-      </div>`;
+      </div>`];
   }
 
   /* ------------------------------------------------------------ provider */
@@ -271,19 +274,33 @@
 
   /* -------------------------------------------------------------- router */
 
+  function paintHome(withHero) {
+    const [worst, hero, body] = homeHtml();
+    topEl.dataset.status = worst;
+    if (withHero) heroEl.innerHTML = hero;
+    root.innerHTML = body;
+  }
+
+  function clearHero() {
+    heroEl.innerHTML = "";
+    delete topEl.dataset.status;
+  }
+
   async function render() {
     const id = decodeURIComponent(location.hash.replace(/^#\/?/, ""));
     const known = id && summary.providers.find((p) => p.id === id);
     if (!known) {
       document.title = "Have I Been Gagged?";
-      root.innerHTML = homeHtml();
+      paintHome(true);
       return;
     }
     try {
       if (!records.has(id)) records.set(id, await getJson(`./data/providers/${id}/record.json`));
       document.title = `${known.name} · Have I Been Gagged?`;
+      clearHero();
       root.innerHTML = providerHtml(records.get(id));
     } catch (err) {
+      clearHero();
       root.innerHTML = `<p class="wrap empty">The record for ${esc(known.name)} could not be loaded (${esc(err.message)}).</p>`;
     }
     window.scrollTo(0, 0);
@@ -304,7 +321,7 @@
       if (!tab) return;
       activeTab = tab.dataset.tab;
       const y = window.scrollY;
-      root.innerHTML = homeHtml();
+      paintHome(false);
       window.scrollTo(0, y);
       root.querySelector(`[data-tab="${CSS.escape(activeTab)}"]`).focus();
     });
