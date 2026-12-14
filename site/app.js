@@ -13,6 +13,17 @@
     unknown:
       '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-dasharray="2.4 2.6" aria-hidden="true"><circle cx="10" cy="10" r="8.2"/></svg>',
   };
+  // Solid disc with a white glyph, one per status.
+  const disc = (glyph) =>
+    `<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="8" fill="currentColor"/><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${glyph}</g></svg>`;
+  const STATUS_ICON = {
+    intact: disc('<path d="M4.7 8.3l2.2 2.2 4.4-4.8"/>'),
+    overdue: disc('<path d="M8 4.5V8l2.4 1.6"/>'),
+    changed: disc('<path d="M8 4.4v4.2M8 11.4v.1"/>'),
+    unreachable: disc('<path d="M5 8h6"/>'),
+  };
+  const badge = (status) => `<span class="badge" data-status="${esc(status)}">${STATUS_ICON[status] || ""}${LABEL[status]}</span>`;
+
   const TAG = { present: "Present", missing: "Not found", unknown: "Not checked" };
 
   const root = document.getElementById("root");
@@ -78,7 +89,7 @@
           .map(
             (p) => `<li><a href="#/${esc(p.id)}">
               <strong>${esc(p.name)}</strong>
-              <span class="badge" data-status="${esc(p.status)}">${LABEL[p.status]}</span>
+              ${badge(p.status)}
               <span class="why">${esc(why(p, p.schedule))}</span>
             </a></li>`
           )
@@ -101,7 +112,7 @@
       .map(
         (p) => `<tr>
           <td><a href="#/${esc(p.id)}">${esc(p.name)}</a></td>
-          <td><span class="badge" data-status="${esc(p.status)}">${LABEL[p.status]}</span></td>
+          <td>${badge(p.status)}</td>
           <td>${p.matched_count} of ${p.expected_count}</td>
           <td>${p.canary_date ? esc(canaryDay(p.canary_date)) : '<span class="dim">No date</span>'}</td>
           <td>${esc(p.schedule || "")}</td>
@@ -244,7 +255,7 @@
     return `
       <article class="wrap provider" data-status="${esc(latest.status)}">
         <a class="back" href="#/">← All canaries</a>
-        <p class="state">${LABEL[latest.status]}</p>
+        <p class="state">${badge(latest.status)}</p>
         <h1>${esc(title)}</h1>
         <p class="lede">${esc(lede)}</p>
 
