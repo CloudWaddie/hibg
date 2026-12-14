@@ -15,7 +15,10 @@
     <header class="bar">
       <div class="wrap bar__in">
         <a class="mark" href="#/">Have I Been Gagged?</a>
-        <span class="bar__meta" id="last-checked"></span>
+        <nav class="bar__nav" aria-label="Site">
+          <a href="./data/summary.json">Raw data</a>
+          <a href="https://github.com/CloudWaddie/hibg" target="_blank" rel="noopener noreferrer">Source</a>
+        </nav>
       </div>
     </header>
 
@@ -23,7 +26,7 @@
 
     <footer class="wrap foot">
       <p>A changed, overdue or unreachable canary is not proof of a legal order.</p>
-      <p>Checked daily at 06:00 UTC. <a href="./data/summary.json">Raw data</a></p>
+      <p>Checked daily at 06:00 UTC. <span id="last-checked"></span></p>
     </footer>
 
     <script src="./app.js" defer></script>

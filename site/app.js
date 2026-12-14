@@ -57,6 +57,11 @@
 
   /* ---------------------------------------------------------------- home */
 
+  function checkedHtml() {
+    const d = parse(summary.generated_at);
+    return d ? `<span class="checked">Checked ${dateTime(d)}</span>` : "";
+  }
+
   function homeHtml() {
     const all = summary.providers;
     const failing = all.filter((p) => p.status !== "intact").sort((a, b) => SEVERITY[a.status] - SEVERITY[b.status]);
@@ -115,7 +120,7 @@
     return `
       <div class="hero" data-status="${worst}">
         <div class="wrap">
-          <p class="eyebrow">Warrant canary monitor</p>
+          <p class="eyebrow"><span>Warrant canary monitor</span>${checkedHtml()}</p>
           <h1>${title}</h1>
           <p class="lede">Each canary is checked once a day for its statements and, where it carries one, its date.</p>
           <div class="meter">${segments}</div>
@@ -292,7 +297,7 @@
       return;
     }
     const checked = parse(summary.generated_at);
-    if (checked) document.getElementById("last-checked").innerHTML = `<span>Last checked </span>${dateTime(checked)}`;
+    if (checked) document.getElementById("last-checked").textContent = `Last checked ${dateTime(checked)}.`;
 
     root.addEventListener("click", (ev) => {
       const tab = ev.target.closest("[data-tab]");
