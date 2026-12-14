@@ -5,13 +5,13 @@
     "category": "Operating systems",
     "website": "https://www.kicksecure.com",
     "canary_url": "https://download.whonix.org/developer-meta-files/canary/canary.txt",
-    "schedule": "Every 4 weeks",
+    "schedule": "Every four weeks",
     "notes": "The date is taken from the file's proof-of-freshness section. The signature is published as a separate file.",
     "max_age_days": 35,
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:05:02Z",
+    "checked_at": "2026-12-14T01:21:41Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
@@ -51,7 +51,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:05:02Z",
+      "checked_at": "2026-12-14T01:21:41Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

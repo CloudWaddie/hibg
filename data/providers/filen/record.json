@@ -11,7 +11,7 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:05:02Z",
+    "checked_at": "2026-12-14T01:21:41Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
@@ -22,27 +22,33 @@
     "statements": [
       {
         "text": "NO national security letters",
-        "state": "present"
+        "state": "present",
+        "under": "We have received"
       },
       {
         "text": "NO warrants in regards to the Filen Cloud Storage service",
-        "state": "present"
+        "state": "present",
+        "under": "We have received"
       },
       {
         "text": "NO domestic or foreign court orders",
-        "state": "present"
+        "state": "present",
+        "under": "We have received"
       },
       {
         "text": "NO requests to backdoor our service or compromise our customer's privacy in any way",
-        "state": "present"
+        "state": "present",
+        "under": "We have received"
       },
       {
         "text": "NO gag orders which would prevent us from stating that we have received legal process seeking our users' information",
-        "state": "present"
+        "state": "present",
+        "under": "We have received"
       },
       {
         "text": "NO requests to release customer metadata",
-        "state": "present"
+        "state": "present",
+        "under": "We have received"
       }
     ],
     "matched_count": 6,
@@ -59,7 +65,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:05:02Z",
+      "checked_at": "2026-12-14T01:21:41Z",
       "status": "intact",
       "matched_count": 6,
       "expected_count": 6,

@@ -5,13 +5,13 @@
     "category": "VPN",
     "website": "https://nerox.net",
     "canary_url": "https://nerox.net/legal/canary",
-    "schedule": "Every 3 months",
+    "schedule": "Quarterly",
     "notes": null,
     "max_age_days": 100,
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:05:02Z",
+    "checked_at": "2026-12-14T01:21:41Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
@@ -59,7 +59,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:05:02Z",
+      "checked_at": "2026-12-14T01:21:41Z",
       "status": "intact",
       "matched_count": 6,
       "expected_count": 6,

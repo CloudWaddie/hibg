@@ -11,7 +11,7 @@
     "date_source": null
   },
   "latest": {
-    "checked_at": "2026-12-14T01:05:02Z",
+    "checked_at": "2026-12-14T01:21:41Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
@@ -26,15 +26,18 @@
       },
       {
         "text": "0 National Security letters",
-        "state": "present"
+        "state": "present",
+        "under": "Kagi has received:"
       },
       {
         "text": "0 Gag orders",
-        "state": "present"
+        "state": "present",
+        "under": "Kagi has received:"
       },
       {
         "text": "0 Warrants from any government organization",
-        "state": "present"
+        "state": "present",
+        "under": "Kagi has received:"
       }
     ],
     "matched_count": 4,
@@ -51,7 +54,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:05:02Z",
+      "checked_at": "2026-12-14T01:21:41Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

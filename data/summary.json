@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:05:02Z",
+  "generated_at": "2026-12-14T01:21:41Z",
   "counts": {
     "intact": 26,
     "lapsed": 1,
@@ -17,7 +17,7 @@
       "age_days": null,
       "due_date": null,
       "days_overdue": null,
-      "schedule": "Shown as current every day"
+      "schedule": "Auto-dated daily"
     },
     {
       "id": "ivpn",
@@ -82,7 +82,7 @@
       "age_days": 75,
       "due_date": "2026-12-31",
       "days_overdue": 0,
-      "schedule": "Every 3 months"
+      "schedule": "Quarterly"
     },
     {
       "id": "pangeavpn",
@@ -225,7 +225,7 @@
       "age_days": 16,
       "due_date": "2026-12-26",
       "days_overdue": 0,
-      "schedule": "Every 4 weeks"
+      "schedule": "Every four weeks"
     },
     {
       "id": "purism",
@@ -275,9 +275,9 @@
       "expected_count": 7,
       "canary_date": "2026-12-04",
       "age_days": 10,
-      "due_date": "2026-12-07",
-      "days_overdue": 7,
-      "schedule": "Every 72 hours"
+      "due_date": "2026-12-08",
+      "days_overdue": 6,
+      "schedule": "Every four days at most"
     },
     {
       "id": "goymail",
@@ -381,7 +381,7 @@
       "age_days": 32,
       "due_date": "2027-02-10",
       "days_overdue": 0,
-      "schedule": "Every 90 days"
+      "schedule": "Quarterly"
     },
     {
       "id": "invisaid",

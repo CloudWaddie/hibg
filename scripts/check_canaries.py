@@ -230,7 +230,17 @@ def resolve_url(provider: dict[str, Any], solver: str | None) -> tuple[str, str 
 # ----------------------------------------------------------------- evaluate
 
 def evaluate(provider: dict[str, Any], solver: str | None, now: datetime) -> tuple[dict[str, Any], str]:
-    expected = [normalize(s) for s in provider["statements"]]
+    # A statement is a string, or {"text", "under"} when it is a list item under a lead-in clause.
+    entries = [s if isinstance(s, dict) else {"text": s} for s in provider["statements"]]
+    expected = [normalize(e["text"]) for e in entries]
+    under = {normalize(e["text"]): e["under"] for e in entries if e.get("under")}
+
+    def statement(text: str, state: str) -> dict[str, Any]:
+        out = {"text": text, "state": state}
+        if text in under:
+            out["under"] = under[text]
+        return out
+
     result: dict[str, Any] = {
         "checked_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "date": now.strftime("%Y-%m-%d"),
@@ -240,7 +250,7 @@ def evaluate(provider: dict[str, Any], solver: str | None, now: datetime) -> tup
         "http_status": 0,
         "fetch_method": None,
         "last_modified": None,
-        "statements": [{"text": s, "state": "unknown"} for s in expected],
+        "statements": [statement(s, "unknown") for s in expected],
         "matched_count": 0,
         "expected_count": len(expected),
         "canary_date": None,
@@ -268,9 +278,7 @@ def evaluate(provider: dict[str, Any], solver: str | None, now: datetime) -> tup
     flat = normalize(lines)
 
     found = [s for s in expected if s in flat]
-    result["statements"] = [
-        {"text": s, "state": "present" if s in found else "missing"} for s in expected
-    ]
+    result["statements"] = [statement(s, "present" if s in found else "missing") for s in expected]
     result["matched_count"] = len(found)
     result["signed"] = bool(re.search(r"BEGIN PGP (SIGNED MESSAGE|SIGNATURE)", flat))
     result["text_sha256"] = sha256("\n".join(found)) if found else None

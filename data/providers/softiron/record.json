@@ -11,13 +11,13 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:05:02Z",
+    "checked_at": "2026-12-14T01:21:41Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 2 statements found word for word.",
     "source_url": "https://softiron.com/warrant-canary/",
     "http_status": 200,
-    "fetch_method": "direct",
+    "fetch_method": "flaresolverr",
     "last_modified": null,
     "statements": [
       {
@@ -43,7 +43,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:05:02Z",
+      "checked_at": "2026-12-14T01:21:41Z",
       "status": "intact",
       "matched_count": 2,
       "expected_count": 2,

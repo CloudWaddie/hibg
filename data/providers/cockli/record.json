@@ -5,13 +5,13 @@
     "category": "Email",
     "website": "https://cock.li",
     "canary_url": "https://cock.li/canary.asc.txt",
-    "schedule": "Every 72 hours",
-    "notes": "The canary says it should never go more than 96 hours without an update.",
+    "schedule": "Every four days at most",
+    "notes": "The canary is refreshed about every 72 hours and says it should never go more than 96 hours without an update.",
     "max_age_days": 4,
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:05:02Z",
+    "checked_at": "2026-12-14T01:21:41Z",
     "date": "2026-12-14",
     "status": "overdue",
     "reason": "All statements are present, but the canary is older than its stated update interval.",
@@ -26,19 +26,23 @@
       },
       {
         "text": "A gag order preventing the disclosure of a broad order for user metadata",
-        "state": "present"
+        "state": "present",
+        "under": "cock.li has not received:"
       },
       {
         "text": "A gag order preventing the disclosure of a broad order for user data",
-        "state": "present"
+        "state": "present",
+        "under": "cock.li has not received:"
       },
       {
         "text": "A gag order preventing the disclosure of a targeted order for user data",
-        "state": "present"
+        "state": "present",
+        "under": "cock.li has not received:"
       },
       {
         "text": "A gag order preventing the disclosure of a targeted order for user metadata",
-        "state": "present"
+        "state": "present",
+        "under": "cock.li has not received:"
       },
       {
         "text": "Cock.li has never received a legal order enforceable in its jurisdiction for user data.",
@@ -53,8 +57,8 @@
     "expected_count": 7,
     "canary_date": "2026-12-04",
     "age_days": 10,
-    "due_date": "2026-12-07",
-    "days_overdue": 7,
+    "due_date": "2026-12-08",
+    "days_overdue": 6,
     "signed": true,
     "text_sha256": "90accf15c12e7f732c42d6130cff7241b78b01dbd7c81e4e041ae6bf5444b074"
   },
@@ -63,7 +67,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:05:02Z",
+      "checked_at": "2026-12-14T01:21:41Z",
       "status": "overdue",
       "matched_count": 7,
       "expected_count": 7,

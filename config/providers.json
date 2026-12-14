@@ -7,14 +7,26 @@
       "category": "VPN",
       "website": "https://windscribe.com",
       "canary_url": "https://windscribe.com/canary",
-      "schedule": "Shown as current every day",
+      "schedule": "Auto-dated daily",
       "statements": [
-        "Been compelled to log user activity or retain data we don't already keep",
-        "Been required to build a backdoor or weaken our service",
-        "Been required to hand over our encryption keys",
-        "Received a gag order preventing us from disclosing any of the above"
+        {
+          "text": "Been compelled to log user activity or retain data we don't already keep",
+          "under": "Windscribe has never:"
+        },
+        {
+          "text": "Been required to build a backdoor or weaken our service",
+          "under": "Windscribe has never:"
+        },
+        {
+          "text": "Been required to hand over our encryption keys",
+          "under": "Windscribe has never:"
+        },
+        {
+          "text": "Received a gag order preventing us from disclosing any of the above",
+          "under": "Windscribe has never:"
+        }
       ],
-      "notes": "The date shown on the page is set by the visitor's browser clock, so it is not tracked here.",
+      "notes": "The date shown on the page is set by the visitor's browser clock, so it cannot be verified and is not tracked here.",
       "use_flaresolverr": true
     },
     {
@@ -97,7 +109,7 @@
       "category": "VPN",
       "website": "https://nerox.net",
       "canary_url": "https://nerox.net/legal/canary",
-      "schedule": "Every 3 months",
+      "schedule": "Quarterly",
       "statements": [
         "has not received any warrant, subpoena or court order requiring us to hand over information about NeroxVPN users",
         "has not received any gag order or national security letter",
@@ -259,9 +271,18 @@
       "schedule": "No interval stated",
       "statements": [
         "Private information of our customers has never been disclosed or seized",
-        "0 National Security letters",
-        "0 Gag orders",
-        "0 Warrants from any government organization"
+        {
+          "text": "0 National Security letters",
+          "under": "Kagi has received:"
+        },
+        {
+          "text": "0 Gag orders",
+          "under": "Kagi has received:"
+        },
+        {
+          "text": "0 Warrants from any government organization",
+          "under": "Kagi has received:"
+        }
       ],
       "notes": "The canary is a section of the privacy policy and carries no date."
     },
@@ -273,10 +294,22 @@
       "canary_url": "https://www.rsync.net/resources/notices/canary.txt",
       "schedule": "Weekly",
       "statements": [
-        "Silicon Valley: (none)",
-        "Denver: (none)",
-        "Zurich: (none)",
-        "Hong Kong: (none)"
+        {
+          "text": "Silicon Valley: (none)",
+          "under": "Warrants, subpoenas, searches and seizures at"
+        },
+        {
+          "text": "Denver: (none)",
+          "under": "Warrants, subpoenas, searches and seizures at"
+        },
+        {
+          "text": "Zurich: (none)",
+          "under": "Warrants, subpoenas, searches and seizures at"
+        },
+        {
+          "text": "Hong Kong: (none)",
+          "under": "Warrants, subpoenas, searches and seizures at"
+        }
       ],
       "date": {
         "regex": "Hash: \\w+ (\\d{4}-\\d{2}-\\d{2}) As of the above date",
@@ -313,7 +346,7 @@
       "category": "Operating systems",
       "website": "https://www.kicksecure.com",
       "canary_url": "https://download.whonix.org/developer-meta-files/canary/canary.txt",
-      "schedule": "Every 4 weeks",
+      "schedule": "Every four weeks",
       "statements": [
         "has never added any backdoor to any artifact",
         "has never turned over any signing key",
@@ -369,11 +402,26 @@
       "canary_url": "https://www.deniable.io/warrant-canary",
       "schedule": "Monthly",
       "statements": [
-        "a National Security Letter",
-        "an order under the US Foreign Intelligence Surveillance Act (FISA)",
-        "a gag order, or any request that came with a requirement to keep it secret",
-        "a request to weaken, backdoor or alter DeniableOS, its encryption or its updates",
-        "a warrant from any government for user data"
+        {
+          "text": "a National Security Letter",
+          "under": "Deniable LLC has not received:"
+        },
+        {
+          "text": "an order under the US Foreign Intelligence Surveillance Act (FISA)",
+          "under": "Deniable LLC has not received:"
+        },
+        {
+          "text": "a gag order, or any request that came with a requirement to keep it secret",
+          "under": "Deniable LLC has not received:"
+        },
+        {
+          "text": "a request to weaken, backdoor or alter DeniableOS, its encryption or its updates",
+          "under": "Deniable LLC has not received:"
+        },
+        {
+          "text": "a warrant from any government for user data",
+          "under": "Deniable LLC has not received:"
+        }
       ],
       "date": {
         "regex": "Issued: (\\d{4}-\\d{2}-\\d{2})",
@@ -388,22 +436,34 @@
       "category": "Email",
       "website": "https://cock.li",
       "canary_url": "https://cock.li/canary.asc.txt",
-      "schedule": "Every 72 hours",
+      "schedule": "Every four days at most",
       "statements": [
         "Cock.li is not under duress of any government or organization.",
-        "A gag order preventing the disclosure of a broad order for user metadata",
-        "A gag order preventing the disclosure of a broad order for user data",
-        "A gag order preventing the disclosure of a targeted order for user data",
-        "A gag order preventing the disclosure of a targeted order for user metadata",
+        {
+          "text": "A gag order preventing the disclosure of a broad order for user metadata",
+          "under": "cock.li has not received:"
+        },
+        {
+          "text": "A gag order preventing the disclosure of a broad order for user data",
+          "under": "cock.li has not received:"
+        },
+        {
+          "text": "A gag order preventing the disclosure of a targeted order for user data",
+          "under": "cock.li has not received:"
+        },
+        {
+          "text": "A gag order preventing the disclosure of a targeted order for user metadata",
+          "under": "cock.li has not received:"
+        },
         "Cock.li has never received a legal order enforceable in its jurisdiction for user data.",
         "Cock.li has never received a gag order preventing disclosure of any broad order."
       ],
       "date": {
         "regex": "The current datetime: (\\d+ \\w+ \\d{4})",
-        "interval_days": 3,
+        "interval_days": 4,
         "max_age_days": 4
       },
-      "notes": "The canary says it should never go more than 96 hours without an update."
+      "notes": "The canary is refreshed about every 72 hours and says it should never go more than 96 hours without an update."
     },
     {
       "id": "goymail",
@@ -499,12 +559,30 @@
       "canary_url": "https://filen.io/warrant-canary",
       "schedule": "Weekly",
       "statements": [
-        "NO national security letters",
-        "NO warrants in regards to the Filen Cloud Storage service",
-        "NO domestic or foreign court orders",
-        "NO requests to backdoor our service or compromise our customer's privacy in any way",
-        "NO gag orders which would prevent us from stating that we have received legal process seeking our users' information",
-        "NO requests to release customer metadata"
+        {
+          "text": "NO national security letters",
+          "under": "We have received"
+        },
+        {
+          "text": "NO warrants in regards to the Filen Cloud Storage service",
+          "under": "We have received"
+        },
+        {
+          "text": "NO domestic or foreign court orders",
+          "under": "We have received"
+        },
+        {
+          "text": "NO requests to backdoor our service or compromise our customer's privacy in any way",
+          "under": "We have received"
+        },
+        {
+          "text": "NO gag orders which would prevent us from stating that we have received legal process seeking our users' information",
+          "under": "We have received"
+        },
+        {
+          "text": "NO requests to release customer metadata",
+          "under": "We have received"
+        }
       ],
       "date": {
         "regex": "As of \\w+ (\\w+ \\d+ \\d{4}) we have received",
@@ -556,7 +634,7 @@
       "category": "Other",
       "website": "https://ashigaru.rs",
       "canary_url": "https://ashigaru.rs/warrant-canary",
-      "schedule": "Every 90 days",
+      "schedule": "Quarterly",
       "statements": [
         "The Ashigaru Open Source Project has received and complied with 0 (zero) requests for information of any kind by any third parties including but not limited to government agencies."
       ],

@@ -5,13 +5,13 @@
     "category": "VPN",
     "website": "https://windscribe.com",
     "canary_url": "https://windscribe.com/canary",
-    "schedule": "Shown as current every day",
-    "notes": "The date shown on the page is set by the visitor's browser clock, so it is not tracked here.",
+    "schedule": "Auto-dated daily",
+    "notes": "The date shown on the page is set by the visitor's browser clock, so it cannot be verified and is not tracked here.",
     "max_age_days": null,
     "date_source": null
   },
   "latest": {
-    "checked_at": "2026-12-14T01:05:02Z",
+    "checked_at": "2026-12-14T01:21:41Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
@@ -22,19 +22,23 @@
     "statements": [
       {
         "text": "Been compelled to log user activity or retain data we don't already keep",
-        "state": "present"
+        "state": "present",
+        "under": "Windscribe has never:"
       },
       {
         "text": "Been required to build a backdoor or weaken our service",
-        "state": "present"
+        "state": "present",
+        "under": "Windscribe has never:"
       },
       {
         "text": "Been required to hand over our encryption keys",
-        "state": "present"
+        "state": "present",
+        "under": "Windscribe has never:"
       },
       {
         "text": "Received a gag order preventing us from disclosing any of the above",
-        "state": "present"
+        "state": "present",
+        "under": "Windscribe has never:"
       }
     ],
     "matched_count": 4,
@@ -51,7 +55,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:05:02Z",
+      "checked_at": "2026-12-14T01:21:41Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

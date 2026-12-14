@@ -4,6 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Have I Been Gagged?</title>
+    <meta name="color-scheme" content="light dark" />
     <meta name="description" content="Daily checks of public warrant canaries." />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -12,24 +13,25 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
+    <a class="skip" href="#root">Skip to content</a>
     <div class="top">
     <header class="bar">
       <div class="wrap bar__in">
         <a class="mark" href="#/">Have I Been Gagged?</a>
         <nav class="bar__nav" aria-label="Site">
           <a href="./data/summary.json">Raw data</a>
-          <a href="https://github.com/CloudWaddie/hibg" target="_blank" rel="noopener noreferrer">Source</a>
+          <a href="https://github.com/CloudWaddie/hibg" target="_blank" rel="noopener noreferrer">GitHub</a>
         </nav>
       </div>
     </header>
     <div id="hero"></div>
     </div>
 
-    <main id="root" aria-live="polite"></main>
+    <main id="root" tabindex="-1"></main>
 
     <footer class="wrap foot">
       <p>A changed, overdue, lapsed or unreachable canary is not proof of a legal order.</p>
-      <p>Checked daily at 01:00 UTC. <span id="last-checked"></span></p>
+      <p>Checked daily at 01:00 UTC.</p>
     </footer>
 
     <script src="./app.js" defer></script>
