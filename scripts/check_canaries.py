@@ -49,7 +49,7 @@ CHALLENGE_MARKERS = (
     "attention required! | cloudflare",
 )
 
-DATE_FORMATS = ("%Y-%m-%d", "%B %d %Y", "%b %d %Y", "%d %B %Y", "%d %b %Y", "%Y")
+DATE_FORMATS = ("%Y-%m-%d", "%d-%m-%Y", "%B %d %Y", "%b %d %Y", "%d %B %Y", "%d %b %Y", "%Y")
 
 
 # --------------------------------------------------------------------- text

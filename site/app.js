@@ -4,7 +4,7 @@
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const LABEL = { intact: "Intact", changed: "Changed", overdue: "Overdue", unreachable: "Unreachable" };
   const SEVERITY = { changed: 0, unreachable: 1, overdue: 2, intact: 3 };
-  const CATEGORY_ORDER = ["VPN", "Email", "Operating systems", "Hardware", "Other"];
+  const CATEGORY_ORDER = ["VPN", "Email", "Operating systems", "Hardware", "Hosting", "Other"];
   const ICONS = {
     present:
       '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="8.2"/><path d="M6.4 10.3l2.4 2.4 4.8-5.2"/></svg>',
