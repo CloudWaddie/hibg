@@ -72,7 +72,7 @@
 
   function checkedHtml() {
     const d = parse(summary.generated_at);
-    return d ? `<span class="checked">Checked ${dateTime(d)}</span>` : "";
+    return d ? `<p class="checked">Last checked ${dateTime(d)}</p>` : "";
   }
 
   function homeHtml() {
@@ -133,9 +133,9 @@
     const hero = `
       <div class="hero">
         <div class="wrap">
-          <p class="eyebrow"><span>Warrant canary monitor</span>${checkedHtml()}</p>
           <h1>${title}</h1>
           <p class="lede">Each canary is checked once a day for its statements and, where it carries one, its date.</p>
+          ${checkedHtml()}
           <div class="meter">${segments}</div>
           <dl class="stats">${stats}</dl>
         </div>
