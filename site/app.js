@@ -134,7 +134,6 @@
       <div class="hero">
         <div class="wrap">
           <h1>${title}</h1>
-          <p class="lede">Each canary is checked once a day for its statements and, where it carries one, its date.</p>
           ${checkedHtml()}
           <div class="meter">${segments}</div>
           <dl class="stats">${stats}</dl>
