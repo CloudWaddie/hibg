@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:21:41Z",
+    "checked_at": "2026-12-14T15:25:36Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 5 statements found word for word.",
     "source_url": "https://pangeavpn.org/canary",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Sat, 12 Dec 2026 16:07:28 GMT",
+    "last_modified": "Mon, 14 Dec 2026 01:44:50 GMT",
     "statements": [
       {
         "text": "has received no warrants, subpoenas, court orders, or other legal demands for user data",
@@ -55,7 +55,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:21:41Z",
+      "checked_at": "2026-12-14T15:25:36Z",
       "status": "intact",
       "matched_count": 5,
       "expected_count": 5,

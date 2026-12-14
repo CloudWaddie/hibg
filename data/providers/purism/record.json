@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:21:41Z",
+    "checked_at": "2026-12-14T15:25:36Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 1 statements found word for word.",
     "source_url": "https://puri.sm/warrant-canary/",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Sun, 13 Dec 2026 10:38:56 GMT",
+    "last_modified": "Mon, 14 Dec 2026 07:24:58 GMT",
     "statements": [
       {
         "text": "Purism has not been served with a secret government subpoena in any of its hardware, its software, or its services",
@@ -39,7 +39,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:21:41Z",
+      "checked_at": "2026-12-14T15:25:36Z",
       "status": "intact",
       "matched_count": 1,
       "expected_count": 1,

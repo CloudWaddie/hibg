@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:21:41Z",
+    "checked_at": "2026-12-14T15:25:36Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 3 statements found word for word.",
     "source_url": "https://tuta.com/blog/transparency-report",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Fri, 11 Dec 2026 14:44:04 GMT",
+    "last_modified": "Mon, 14 Dec 2026 15:14:01 GMT",
     "statements": [
       {
         "text": "has never received any National Security Letters or FISA court orders",
@@ -47,7 +47,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:21:41Z",
+      "checked_at": "2026-12-14T15:25:36Z",
       "status": "intact",
       "matched_count": 3,
       "expected_count": 3,

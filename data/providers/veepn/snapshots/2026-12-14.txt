@@ -33,6 +33,7 @@ Security Bundle
 Antivirus
 Breach Alert
 Alternative ID
+Private Number
 Data Removal
 Features
 VPN Servers

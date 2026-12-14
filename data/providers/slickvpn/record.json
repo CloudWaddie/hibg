@@ -11,7 +11,7 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:21:41Z",
+    "checked_at": "2026-12-14T15:25:36Z",
     "date": "2026-12-14",
     "status": "lapsed",
     "reason": "All statements are present, but the canary is more than a year past its stated update interval.",
@@ -55,7 +55,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:21:41Z",
+      "checked_at": "2026-12-14T15:25:36Z",
       "status": "lapsed",
       "matched_count": 5,
       "expected_count": 5,
