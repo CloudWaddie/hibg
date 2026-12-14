@@ -11,6 +11,9 @@ The below content is an excerpt from http://bbc.co.uk to verify today's date.
 Canada's former Prime Minister Paul Martin dies aged 88
 14 December 2026, 12:37 am
 https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&amp;at_campaign=rss
+'There's no stigma in asking': How to split the cost of Christmas dinner without falling out
+14 December 2026, 12:01 am
+https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&amp;at_campaign=rss
 Defensive shambles and missed chances - Man Utd survival in serious doubt
 13 December 2026, 11:23 pm
 https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&amp;at_campaign=rss
@@ -35,18 +38,15 @@ https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&amp;at_campaign=
 Serbia explosion death toll rises to 14 as thousands still displaced
 13 December 2026, 8:59 pm
 https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss
-A plea that moved the PM - Goodburn wins Helen Rollason award
-13 December 2026, 8:18 pm
-https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&amp;at_campaign=rss
 -----BEGIN PGP SIGNATURE-----
 Version: GnuPG v2.0.14 (GNU/Linux)
-iQEcBAEBAgAGBQJrHzrTAAoJEKWo6XgIFUpvZkYH/iBx+6hpOV9i+iVhV8cU7sOs
-tWHrJT44RgzUZ/HfGKgrnbMwq4kmUNE3pKMPQnBSh7p4aAd3XLyHoVGxZa+oD0fK
-WDvG1IVe9003I9ZgtzHH2AkCiMMH/SimHa/tiFn/e3+Q8VClaUxkj6QTFfzkPXpu
-3Q6wwuIqNAEQCm0ECpaNiWcLzq3ihxbGoHII0HEE0afi+mIjjboe+74w63bugZ9P
-9YvgQyDvVMqEClKX5xPH/diMd/ZsxGdwq+WiYe0viD2AsO6o34gXpHL4vP7NYeCT
-PDzrAqJmHcbnHkjkm9M1x8PzNMH3hglMdVxdtKZ7xBnR7hdF/zUVAxz4y0iPd9I=
-=DjuH
+iQEcBAEBAgAGBQJrHz7AAAoJEKWo6XgIFUpvqDcIAKlV7Cos4sg7iy7zGFbl5B2g
+or38KioynnX7kH/BQ+Dgxf0BZPaajC4/Gg4wbXYy5wDA/xNyQkzJ09rhqoxn5Bux
+yEKKdxyfHvwt84rCbaE6NbqMU5O9vJHlqnB+3PKBDZsmM46bUnvFDWZiRbnD3ygf
+0CGI7J7bd5ooLnfj9Z3xiYage0UuEnGFxH8w1JrB1LP+XdUO8s2/tP4lnFxo/1XQ
+rX5PmRhKiEl5bU7ul5iwDmaRgRAIonAnRtbIhkajItQzcCHky5wfud0DyaRUdKb/
+NNjDEOlnqm37/nBJhaT7LT1Zl+Twrk4IQzckCuDUY1My9QCd16Oe9nUgu4o/VtA=
+=Nd75
 -----END PGP SIGNATURE-----
 Trust.Zone public key:
 https://trust.zone/canary_pubkey.txt

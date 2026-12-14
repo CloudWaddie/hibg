@@ -11,7 +11,7 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T00:39:47Z",
+    "checked_at": "2026-12-14T00:56:33Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 5 statements found word for word.",
@@ -53,7 +53,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T00:39:47Z",
+      "checked_at": "2026-12-14T00:56:33Z",
       "status": "intact",
       "matched_count": 5,
       "expected_count": 5,

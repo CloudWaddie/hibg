@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T00:39:47Z",
+    "checked_at": "2026-12-14T00:56:33Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
     "source_url": "https://nerox.net/legal/canary",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Mon, 14 Dec 2026 00:33:20 GMT",
+    "last_modified": "Wed, 09 Dec 2026 09:36:17 GMT",
     "statements": [
       {
         "text": "has not received any warrant, subpoena or court order requiring us to hand over information about NeroxVPN users",
@@ -57,7 +57,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T00:39:47Z",
+      "checked_at": "2026-12-14T00:56:33Z",
       "status": "intact",
       "matched_count": 6,
       "expected_count": 6,
