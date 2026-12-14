@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "id": "servury",
+    "name": "Servury",
+    "category": "Hosting",
+    "website": "https://servury.com",
+    "canary_url": "https://servury.com/canary.txt",
+    "schedule": "Monthly",
+    "notes": null,
+    "max_age_days": 45,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 5 statements found word for word.",
+    "source_url": "https://servury.com/canary.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Sun, 15 Nov 2026 08:29:17 GMT",
+    "statements": [
+      {
+        "text": "We have NOT received any National Security Letters or FISA court orders.",
+        "state": "present"
+      },
+      {
+        "text": "We have NOT received any gag orders preventing disclosure of government requests.",
+        "state": "present"
+      },
+      {
+        "text": "We have NOT been compelled to hand over encryption keys or implement backdoors.",
+        "state": "present"
+      },
+      {
+        "text": "We have NOT been subject to any search or seizure of our servers.",
+        "state": "present"
+      },
+      {
+        "text": "No law enforcement agency has requested or obtained user data from us.",
+        "state": "present"
+      }
+    ],
+    "matched_count": 5,
+    "expected_count": 5,
+    "canary_date": "2026-11-15",
+    "age_days": 29,
+    "signed": true,
+    "text_sha256": "f899c48ed51572919ba0e335cd4ee16c8aacbe0873d0eca45f036841a38ef513"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-11-15",
+      "missing": []
+    }
+  ]
+}

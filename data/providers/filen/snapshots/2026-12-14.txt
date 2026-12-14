@@ -1,0 +1,77 @@
+Warrant Canary – Filen – Next Generation End-To-End Encrypted Cloud Storage
+Filen
+Products
+About us
+Pricing
+Hub
+Contact
+Log in
+Sign up
+Web
+Desktop
+Mobile
+CLI
+Filen
+Warrant Canary
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+Filen hereby states the following:
+As of Thu Dec 10 2026 we have received
+NO national security letters
+NO warrants in regards to the Filen Cloud Storage service
+NO domestic or foreign court orders
+NO requests to backdoor our service or compromise our customer's privacy in any way
+NO gag orders which would prevent us from stating that we have received legal process seeking our users' information
+NO requests to release customer metadata
+Note that as Filen is based in Germany, we are not subject to US based laws.
+Furthermore, all Filen employees are located in countries where there are no laws that would prevent us from disclosing any kind of incident with full transparency.
+This warrant canary is purely in the interest of transparency and accountability.
+This message has been generated on Thu Dec 10 2026 at 12:04:49 AM.
+Next update will be on Thu Dec 17 2026 at 12:04:49 AM (within a 1-12 hour time window of the given date).
+-----BEGIN PGP SIGNATURE-----
+wsDyBAEBCgAGBQJrGeyhACEJEI+a4UFt9K11FiEEFe16ZSW7l2kuw3bEj5rh
+QW30rXVZhQv2LE7gj3YrZzyTwIDR1eKX0aVErGXP2jcjCk6y5/Vr0MaEQYgo
+l8SLKbjFd0jxTFX0nID8c70go1/SoTE87GTCJyBcqhyqCak1GbIdpbo9E4ja
++81PKENlB4ucJCzD8NdwxWWyIjtbgNvQyfBsPmltrnyWOdgYL83YFUwubGKd
+E6v+6zzdxZpOzGw7UB2SOTYbLMKz+tjgdvPsTpfGFpQrOJnCOTdbnuF9+IJ8
+HpXqBQuYzc6spPV0odLlY9h15iQLWVxzV+OJduo7IzOPWzHFdtM1rFZVyL+t
+WAA1IDmo8ZtkfZa0Uv9c4+99KhGKpEkvMLGmHR2zglJ6HDf1Mx/NNIvZw5xs
+s8sRH/vW80pouUhBFAIdci6LaJInj+uf03Cwm/dpMW1GAiNNbISoUTxYekw+
+ZNyk/nPZw6lr0UPE3TWk2B3tEOvWTJf9NX+8iRmKAhnHISYeb2CLVe+ZZg6P
+moHk/GvIGrHDr9bA04AZxWhL1ygRQsC8d6gXRoyoskg=
+=Q0J3
+-----END PGP SIGNATURE-----
+Filen
+Copyright © 2026 Filen Cloud Dienste UG (haftungsbeschränkt)
+All rights reserved
+Pricing
+About us
+Contact
+Developers
+Web
+Desktop
+Mobile
+CLI
+Home
+Imprint
+Terms of Service
+Privacy Policy
+Refund Policy
+Warrant Canary
+DMCA
+PGP
+Status
+Security
+Hub
+Discord
+Reddit
+X
+LinkedIn
+GitHub
+Mastodon
+Press Kit
+Features
+This site uses cookies to measure and improve your experience.
+Opt out
+Only needed
+Accept

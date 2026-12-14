@@ -1,0 +1,176 @@
+Warrant Canary · MonaVPS
+Skip to content
+Daily backups included
+Unmetered traffic and free migration on every plan.
+See what’s included
+System status
+Mona
+VPS
+.
+Hosting
+Cloud VPS
+Private servers from $6.50/month.
+Offshore hosting
+DMCA ignored. Seven global locations.
+No-KYC VPS
+Sign up without ID documents.
+The infrastructure
+Ryzen, NVMe and 10 Gbps connectivity.
+Operating systems
+Choose a Linux image or use your own.
+Why MonaVPS
+Included features and renewal prices.
+Pricing
+Network
+Privacy
+Resources
+Frequently asked questions
+Plans, payments and server setup.
+System status
+Check uptime in each region.
+Support
+Log in
+Deploy a server
+Cloud VPS & pricing
+Offshore hosting
+No-KYC hosting
+Why MonaVPS
+Features
+Operating systems
+Our network
+Privacy & security
+System status
+Support
+FAQ
+Log in
+TRANSPARENCY / MONTHLY STATEMENT
+Warrant Canary
+Silence can be difficult to interpret. MonaVPS publishes this recurring declaration so readers have a defined set of claims to preserve, compare and question over time.
+Our declaration
+As at the issue shown here, MonaVPS affirms the following position.
+01
+No national security letters
+We are in receipt of no National Security Letter (NSL).
+02
+No gag orders
+We are subject to no received gag order or instruction banning disclosure.
+03
+No government warrants
+No warrant from a governmental organization has been received by us.
+04
+No secret disclosure
+We have made no disclosure of customer information to a third party under a secret order.
+05
+No backdoors
+We have introduced no backdoor or interception or lawful-access mechanism into our infrastructure.
+06
+No credentials handed over
+We have delivered no key, certificate or credential in MonaVPS control to a third party.
+MONTHLY PUBLICATION
+Issue date
+1 December 2026
+Next update
+1 January 2027
+Download the declaration
+Read the absence as carefully as the text
+Where disclosure of a legal demand is prohibited, a provider may use a recurring affirmative declaration instead. Failure to renew that declaration can alert its readers without directly reporting the demand. This depends on a trustworthy publication process; independent checks remain necessary.
+Recognize a lapse in the record
+Regard an issue missing for over 10 days after its expected monthly date as meaningful. After 40 days, the old issue is stale and the infrastructure should be approached with caution. A date updated by software does not show that the facts were reconsidered.
+Preserve the words, not just the date
+Keep successive copies and any signatures that were genuinely supplied with them. Review the dates and compare each claim and the document structure. An altered assertion deserves scrutiny. A third-party historical record, for example the Wayback Machine, can add a separate timestamped reference.
+Questions about this statement
+Does continued publication settle every concern?
++
+It does not. Legal rules may permit an attempt to compel renewal. Weigh this statement against privacy policies, encryption practices and other independently verifiable facts.
+Which jurisdiction applies?
++
+The applicable law depends on the operator, the service and the location involved. The United States' NSL framework does not describe every country. A list of hosting locations does not by itself establish protection from a confidential order.
+Mona
+VPS
+.
+Offshore VPS hosting with full root access.
+All systems operational
+Infrastructure
+Cloud VPS
+Features
+Operating systems
+Global network
+Why MonaVPS
+Free migration
+Uptime guarantee
+System status
+Resources & support
+Support
+Control panel
+FAQ
+Best offshore hosting providers
+Privacy & company
+About MonaVPS
+VPS facts
+Privacy & security
+Transparency
+Warrant canary
+Data policy
+No-KYC hosting
+No-logs policy
+© 2026 MonaVPS.
+Terms
+Acceptable use
+Refunds
+English · USD
+Configure your VPS
+Plan
+Veil
+Shade
+Eclipse
+Obsidian
+Billing period
+Monthly
+3 months
+6 months (save 15%)
+Yearly (save 30%)
+Server location
+Amsterdam, Netherlands
+Zurich, Switzerland
+Reykjavík, Iceland
+Bucharest, Romania
+Panama City, Panama
+Kuala Lumpur, Malaysia
+Singapore, Singapore
+Operating system
+Ubuntu 24.04 LTS
+Debian 13
+AlmaLinux 9
+Rocky Linux 9
+Arch Linux (latest)
+Alpine Linux 3.22
+Custom ISO
+Attach your ISO in the server console after deployment.
+Server name
+Use up to 63 letters, numbers or hyphens.
+SSH key access is selected.
+Use a root password
+Add an SSH public key
+Optional
+SSH public key
+Use the OpenSSH public key format. Keep your private key on your device.
+Plan
+Location
+Operating system
+Server name
+Server access
+Included in your plan
+Daily encrypted backups with 7 restore points and
+manual snapshots
+Unmetered traffic on a shared 10 Gbps port, IPv4, IPv6 and DDoS protection
+Full root access and free migration help
+No ID documents required. We keep no logs of VPS activity or traffic.
+DMCA ignored in all seven offshore locations.
+No setup fee. Fixed renewal price. Cancel anytime and get credit for unused service.
+Review our
+terms of service
+.
+USD
+Back
+Review configuration
+Continue to payment

@@ -1,0 +1,56 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+Warrant Canary
+Version 1795730299
+Invisaid Limited
+7230 B60D 2A55 093D 0CC3 970C 00D6 27EC 607D 112F
+https://www.invisaid.com/invisaid.asc
+/$$$$$$ /$$   /$$
+|_  $$_/| $$$ | $$
+| $$  | $$$$| $$
+| $$  | $$ $$ $$
+| $$  | $$  $$$$
+| $$  | $$\  $$$
+/$$$$$$| $$ \  $$
+|______/|__/  \__/
+/$$$$$$   /$$$$$$  /$$$$$$$
+/$$__  $$ /$$__  $$| $$__  $$
+| $$  \__/| $$  \ $$| $$  \ $$
+| $$ /$$$$| $$  | $$| $$  | $$
+| $$|_  $$| $$  | $$| $$  | $$
+| $$  \ $$| $$  | $$| $$  | $$
+|  $$$$$$/|  $$$$$$/| $$$$$$$/
+\______/  \______/ |_______/
+/$$      /$$ /$$$$$$$$
+| $$  /$ | $$| $$_____/
+| $$ /$$$| $$| $$
+| $$/$$ $$ $$| $$$$$
+| $$$$_  $$$$| $$__/
+| $$$/ \  $$$| $$
+| $$/   \  $$| $$$$$$$$
+|__/     \__/|________/
+/$$$$$$$$ /$$$$$$$  /$$   /$$  /$$$$$$  /$$$$$$$$
+|__  $$__/| $$__  $$| $$  | $$ /$$__  $$|__  $$__/
+| $$   | $$  \ $$| $$  | $$| $$  \__/   | $$
+| $$   | $$$$$$$/| $$  | $$|  $$$$$$    | $$
+| $$   | $$__  $$| $$  | $$ \____  $$   | $$
+| $$   | $$  \ $$| $$  | $$ /$$  \ $$   | $$
+| $$   | $$  | $$|  $$$$$$/|  $$$$$$/   | $$
+|__/   |__/  |__/ \______/  \______/    |__/
+As of November 26, 2026:
+a. No warrants have ever been served to Invisaid Limited.
+b. No searches or seizures of any kind have been performed.
+c. Invisaid Limited has no direct or indirect knowledge of
+any backdoors or potential backdoors.
+d. Invisaid Limited has not received any requests to
+implement a backdoor.
+e. Invisaid Limited has not disclosed any data to
+third parties.
+-----BEGIN PGP SIGNATURE-----
+wrsEARYKAG0FgmsIq3sJEADWJ+xgfREvRRQAAAAAABwAIHNhbHRAbm90YXRp
+b25zLm9wZW5wZ3Bqcy5vcmftd5bUdgIhLcOCPGzOmIdv0DfDYpoE8/T+cZTo
+LbNjWRYhBHIwtg0qVQk9DMOXDADWJ+xgfREvAAAHFQEApb4mmJb3i+Oll6H+
+FWvTLaQ4nCBiN47Sa9uLKLWBQRcA/0j7Ighhez6xpGplFKAaaC87837UKXF7
+4vCTjQxBFnIC
+=e2Tt
+-----END PGP SIGNATURE-----

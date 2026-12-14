@@ -1,0 +1,52 @@
+{
+  "provider": {
+    "id": "writeas",
+    "name": "Write.as",
+    "category": "Other",
+    "website": "https://write.as",
+    "canary_url": "https://write.as/canary.txt",
+    "schedule": "Quarterly",
+    "notes": null,
+    "max_age_days": 100,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "overdue",
+    "reason": "All statements are present, but the canary is older than its stated update interval.",
+    "source_url": "https://write.as/canary.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Thu, 04 Jun 2026 23:07:01 GMT",
+    "statements": [
+      {
+        "text": "No warrants have ever been served to Write.as, or Write.as principals or employees.",
+        "state": "present"
+      },
+      {
+        "text": "No searches or seizures of any kind have ever been performed on Write.as assets.",
+        "state": "present"
+      }
+    ],
+    "matched_count": 2,
+    "expected_count": 2,
+    "canary_date": "2026-06-04",
+    "age_days": 193,
+    "signed": true,
+    "text_sha256": "db5331b7372e83c758ede5cfb27fc04f446d3ccea1e174a9d0a0f0cad386751d"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "overdue",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-06-04",
+      "missing": []
+    }
+  ]
+}

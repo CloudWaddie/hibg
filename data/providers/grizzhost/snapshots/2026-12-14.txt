@@ -1,0 +1,134 @@
+Warrant Canary & Transparency Statement — GrizzHost
+Skip to content
+24/7 ticket support
+System status
+Absolute anonymity. No logs. DMCA ignored.
+EN
+/
+USD $
+Get started
+Client area
+Menu
+VPS Cloud
+RDP
+Dedicated
+Network
+Company
+⌄
+Anonymity
+Benchmarks
+Pay in crypto
+Security
+Our partners
+About GrizzHost
+System status
+Support
+Client area
+Get started
+RU
+Client area
+Get started
+Transparency
+Warrant canary
+A dated statement covering secret legal orders, customer data disclosures and compelled access to GrizzHost infrastructure. Editions are dated on the 16th of each month.
+Read the statement
+Download the text
+Current statement
+Within the review window
+Issued
+16 Nov 2026
+Next scheduled review
+16 Dec 2026
+40-day window ends
+26 Dec 2026
+Signed with OpenPGP
+PGP signature
+Public key
+Statement
+What the declaration covers
+The statement is published as dated text so you can save it and compare it with later editions.
+Read the legal requests policy
+National Security Letters
+GrizzHost has received no U.S. National Security Letters.
+Gag orders
+GrizzHost has received no gag order or directive requiring secrecy.
+Government warrants
+GrizzHost has received no warrant from a government authority.
+Customer disclosures
+GrizzHost has disclosed no customer data to a third party under a secret order.
+Infrastructure access
+GrizzHost has installed no backdoors, interception systems or compelled-access mechanisms.
+Keys and credentials
+GrizzHost has handed no key, certificate or credential under its control to a third party.
+Verification
+Check each edition
+Each signature belongs to a specific edition. Use the dated text and its matching signature to verify it.
+Check the dates
+The monthly schedule starts on the 16th. A signed issue more than 40 days old is considered stale.
+Save and compare the text
+Keep a dated copy and compare it with later issues. Check for changes to the statements as well as the dates.
+Verify the signature
+Download the text, detached signature and public key. Compare the key fingerprint below with your trusted copy, then verify the signature against the downloaded text.
+AF5D 998E 51BC E40E 445B E9CB C3B9 09F8 C5EF AA3F
+Questions about the statement?
+Contact support
+European VPS, private RDP and dedicated servers.
+Operated by
+GrizzHost Infrastructure B.V.
+System status
+Tor Mirror
+slke3zjgrlyquergedcc3xpucplvg3fuvxm2pgs2hkjtbhv2otkls4ad.onion
+Infrastructure
+VPS Cloud
+Private RDP
+Dedicated servers
+Hosting facts
+Server finder
+Locations
+Benchmarks
+GrizzHost
+About GrizzHost
+Partners
+Pay in crypto
+Security
+Support
+Documentation
+Offshore hosting guide
+Policies
+Privacy charter
+Terms of service
+Acceptable use
+Uptime SLA
+Refund policy
+Crypto payment policy
+Privacy policy
+Cookie policy
+Legal requests
+Warrant Canary
+Legal centre
+Pay in crypto
+BTC
+ETH
+USDC
+SOL
+USDT
+LTC
+XMR
+© 2026 GrizzHost
+Token accounts require no name, email address or identity check at signup. No traffic logs.
+English
+/
+USD $
+/
+grizzhost.com
+×
+ONE QUICK CHECK
+Are you sure?
+Go back
+Confirm
+Search GrizzHost
+×
+Search plans, locations and guides
+↑ ↓ to navigate · Enter to open
+Esc to close
+↑

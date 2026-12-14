@@ -1,0 +1,68 @@
+{
+  "provider": {
+    "id": "filen",
+    "name": "Filen",
+    "category": "Other",
+    "website": "https://filen.io",
+    "canary_url": "https://filen.io/warrant-canary",
+    "schedule": "Weekly",
+    "notes": null,
+    "max_age_days": 10,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 6 statements found word for word.",
+    "source_url": "https://filen.io/warrant-canary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "NO national security letters",
+        "state": "present"
+      },
+      {
+        "text": "NO warrants in regards to the Filen Cloud Storage service",
+        "state": "present"
+      },
+      {
+        "text": "NO domestic or foreign court orders",
+        "state": "present"
+      },
+      {
+        "text": "NO requests to backdoor our service or compromise our customer's privacy in any way",
+        "state": "present"
+      },
+      {
+        "text": "NO gag orders which would prevent us from stating that we have received legal process seeking our users' information",
+        "state": "present"
+      },
+      {
+        "text": "NO requests to release customer metadata",
+        "state": "present"
+      }
+    ],
+    "matched_count": 6,
+    "expected_count": 6,
+    "canary_date": "2026-12-10",
+    "age_days": 4,
+    "signed": true,
+    "text_sha256": "95013555355197a99766bc99dee938d6aa5c751374f23e548c26e0a978dffcb6"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-12-10",
+      "missing": []
+    }
+  ]
+}

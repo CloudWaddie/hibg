@@ -1,0 +1,68 @@
+{
+  "provider": {
+    "id": "grizzhost",
+    "name": "GrizzHost",
+    "category": "Hosting",
+    "website": "https://grizzhost.com",
+    "canary_url": "https://grizzhost.com/canary",
+    "schedule": "Monthly",
+    "notes": "GrizzHost states that an issue more than 40 days old is stale.",
+    "max_age_days": 40,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 6 statements found word for word.",
+    "source_url": "https://grizzhost.com/canary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "GrizzHost has received no U.S. National Security Letters.",
+        "state": "present"
+      },
+      {
+        "text": "GrizzHost has received no gag order or directive requiring secrecy.",
+        "state": "present"
+      },
+      {
+        "text": "GrizzHost has received no warrant from a government authority.",
+        "state": "present"
+      },
+      {
+        "text": "GrizzHost has disclosed no customer data to a third party under a secret order.",
+        "state": "present"
+      },
+      {
+        "text": "GrizzHost has installed no backdoors, interception systems or compelled-access mechanisms.",
+        "state": "present"
+      },
+      {
+        "text": "GrizzHost has handed no key, certificate or credential under its control to a third party.",
+        "state": "present"
+      }
+    ],
+    "matched_count": 6,
+    "expected_count": 6,
+    "canary_date": "2026-11-16",
+    "age_days": 28,
+    "signed": false,
+    "text_sha256": "0aa39a171c6becb295557d711354a841d9c8de048ab26f489811092fb254a850"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-11-16",
+      "missing": []
+    }
+  ]
+}

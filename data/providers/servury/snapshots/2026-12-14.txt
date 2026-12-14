@@ -1,0 +1,22 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+As of 2026-11-15:
+1. We have NOT received any National Security Letters or FISA court orders.
+2. We have NOT received any gag orders preventing disclosure of government requests.
+3. We have NOT been compelled to hand over encryption keys or implement backdoors.
+4. We have NOT been subject to any search or seizure of our servers.
+5. No law enforcement agency has requested or obtained user data from us.
+6. We have NOT received any order under Canadian law, including Bill C-22
+(the Lawful Access Act), to log our users, retain their metadata, or
+build access to their data.
+We will not fold to Bill C-22. If Canadian law ever orders us to log our
+users or build a backdoor, we will move Servury out of Canada rather than
+comply.
+This statement is updated and re-signed monthly.
+Proof of freshness: Bitcoin block 975926, mined 2026-11-15 08:15:11 UTC, hash 0000000000000000000108e1b275747e445abe72baa7307481a13d63ebcc6242
+-----BEGIN PGP SIGNATURE-----
+iHUEARYKAB0WIQTZ2RNZY9BCBtE2LT4ynyob08Uq5wUCavltUgAKCRAynyob08Uq
+5zaTAQCUYkp95U3r1zdLiri2iaPm8Hs5F+iG05Lkeki2tQz1XgEA+I1SEofHx8RM
+K2WVus/zwrzSZkMFkTy4v9GrVhCVnQc=
+=2z1+
+-----END PGP SIGNATURE-----

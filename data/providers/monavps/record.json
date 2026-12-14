@@ -1,0 +1,68 @@
+{
+  "provider": {
+    "id": "monavps",
+    "name": "MonaVPS",
+    "category": "Hosting",
+    "website": "https://monavps.com",
+    "canary_url": "https://monavps.com/warrant-canary",
+    "schedule": "Monthly",
+    "notes": "MonaVPS states that an issue more than 40 days old is stale.",
+    "max_age_days": 40,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 6 statements found word for word.",
+    "source_url": "https://monavps.com/warrant-canary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "We are in receipt of no National Security Letter (NSL).",
+        "state": "present"
+      },
+      {
+        "text": "We are subject to no received gag order or instruction banning disclosure.",
+        "state": "present"
+      },
+      {
+        "text": "No warrant from a governmental organization has been received by us.",
+        "state": "present"
+      },
+      {
+        "text": "We have made no disclosure of customer information to a third party under a secret order.",
+        "state": "present"
+      },
+      {
+        "text": "We have introduced no backdoor or interception or lawful-access mechanism into our infrastructure.",
+        "state": "present"
+      },
+      {
+        "text": "We have delivered no key, certificate or credential in MonaVPS control to a third party.",
+        "state": "present"
+      }
+    ],
+    "matched_count": 6,
+    "expected_count": 6,
+    "canary_date": "2026-12-01",
+    "age_days": 13,
+    "signed": false,
+    "text_sha256": "c13a7f27803fc12538e4db5837b835d799ba36dd9b8c20ecf8b1a6da93243065"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-12-01",
+      "missing": []
+    }
+  ]
+}

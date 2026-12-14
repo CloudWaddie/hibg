@@ -1,0 +1,48 @@
+{
+  "provider": {
+    "id": "ashigaru",
+    "name": "Ashigaru",
+    "category": "Other",
+    "website": "https://ashigaru.rs",
+    "canary_url": "https://ashigaru.rs/warrant-canary",
+    "schedule": "Every 90 days",
+    "notes": null,
+    "max_age_days": 100,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 1 statements found word for word.",
+    "source_url": "https://ashigaru.rs/warrant-canary",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "The Ashigaru Open Source Project has received and complied with 0 (zero) requests for information of any kind by any third parties including but not limited to government agencies.",
+        "state": "present"
+      }
+    ],
+    "matched_count": 1,
+    "expected_count": 1,
+    "canary_date": "2026-11-12",
+    "age_days": 32,
+    "signed": true,
+    "text_sha256": "d75ce74d1910770e09b5980d5acc2d32f34f77185af6fa2b0056200713b174f0"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "intact",
+      "matched_count": 1,
+      "expected_count": 1,
+      "canary_date": "2026-11-12",
+      "missing": []
+    }
+  ]
+}

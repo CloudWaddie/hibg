@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+GoyMail Warrant Canary
+======================
+Published: 05-06-2026 - DD-MM-YYYY
+Next update due: 05-01-2027 - DD-MM-YYYY
+Proof of Freshness
+- ------------------
+Bitcoin block:  <948051> (00000000000000000001b4c938d699cd4f2f03a62eec1f6a06c8a5f07585b51f)
+Monero block:   <3667525> (b51e69073a7e1d976809f198fd0efcc961a862a4cf1defbf0fb48a01c2c06fb8)
+As of the date above:
+1. We have NOT received any National Security Letters, FISA orders, or equivalent
+secret intelligence or surveillance orders from any jurisdiction.
+2. We have NOT been required to place any backdoors, weaknesses, or covert access
+mechanisms into our systems by any government or authority.
+3. We have NOT been subject to any gag orders, secrecy notices, or non-disclosure
+obligations that prevent us from informing users of legal demands.
+4. We have NOT handed over user data, metadata, encryption keys, or access
+credentials to any government, intelligence agency, or third party.
+5. We have NOT been compelled to modify, sabotage, or undermine the security or
+privacy of our service by any authority, court, or law enforcement body.
+6. No sealed, secret, or classified court orders - from any country - have been
+served to GoyMail or its operators.
+This canary covers demands from all jurisdictions including but not limited to:
+the United States, the United Kingdom, the European Union and its member states,
+Canada, Australia, New Zealand (Five Eyes), and any other government authority.
+This canary will be updated on a regular schedule.
+Failure to update is itself a signal.
+-----BEGIN PGP SIGNATURE-----
+iQIzBAEBCgAdFiEEc/zHKv+8mHTf9KAtSOIVrYcCsQoFAmn6IzAACgkQSOIVrYcC
+sQp1VA//WAfDiBSg1FxuSELfqi0nsNg6Fd/oi74hOTpLynl+QffbsMFDulIYUCpm
+H2jVasK2/hlLxaL92dSWf3yok36DGsA8HYtbLpi3YSi7BD7ll/QuuocFrPe2mWHG
+PZmfrIUI9SaTq78y8KxyK8stpMtUkSIdOxEUdo6iYrwJvXiL7Q2Nx5QvG1InOWvD
+MZ3UK89mAsRiqivmRZzMmFGREgCTqljleu2Qr29LIgmV74+XWkzvX+oYzQfIcnMt
+jJJCr6xa5b9C/P0UV7DrW1JdhfqoIQ3Y6xogtUgtu89pKZYN2iS/B3Ms0awexppE
+aSB34WrfCq9okp71WUqovH3O4zCsguYoekS9cMkl8K0lYpHo3DjIUE3wrAZqodCU
+9uSoluCOHOU2TbOh6XuEtWyXAyywHA0/DqtlPh97jfvWNl7Ea6eqiKjR2ifGwQ7M
+ahwlKXIcLXu2jYR31gjn9ARwlMrZ84k8ZURQWq75RTCw6FN+QfV/NohO5Dv4yYAE
+ZqCNPExO0PZpU8uDEiw0OTesNiuc4Krrw7e3MkXYFd7OO2jb7uZMnRfciRv5aoK+
+kBEGZJ2y0V/YoSS1tn5YtvhMsa4rh8ctlGlZeU1rZ/d0fErKanpTbIxmQO1C3ySt
+/4A+7F/Mft1nE8V5jdaiOMQ3fq0F6DrXg8PXboDdBo5OGQEi7Js=
+=i4+W
+-----END PGP SIGNATURE-----

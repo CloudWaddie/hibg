@@ -1,0 +1,68 @@
+{
+  "provider": {
+    "id": "goymail",
+    "name": "GoyMail",
+    "category": "Email",
+    "website": "https://intrude.rs",
+    "canary_url": "https://intrude.rs/canary.txt",
+    "schedule": "Next update date stated in each canary",
+    "notes": "The current canary gives its own next update date, about seven months after publication. This monitor flags it after 220 days.",
+    "max_age_days": 220,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 6 statements found word for word.",
+    "source_url": "https://intrude.rs/canary.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Tue, 05 May 2026 17:04:54 GMT",
+    "statements": [
+      {
+        "text": "We have NOT received any National Security Letters, FISA orders, or equivalent secret intelligence or surveillance orders from any jurisdiction.",
+        "state": "present"
+      },
+      {
+        "text": "We have NOT been required to place any backdoors, weaknesses, or covert access mechanisms into our systems by any government or authority.",
+        "state": "present"
+      },
+      {
+        "text": "We have NOT been subject to any gag orders, secrecy notices, or non-disclosure obligations that prevent us from informing users of legal demands.",
+        "state": "present"
+      },
+      {
+        "text": "We have NOT handed over user data, metadata, encryption keys, or access credentials to any government, intelligence agency, or third party.",
+        "state": "present"
+      },
+      {
+        "text": "We have NOT been compelled to modify, sabotage, or undermine the security or privacy of our service by any authority, court, or law enforcement body.",
+        "state": "present"
+      },
+      {
+        "text": "No sealed, secret, or classified court orders - from any country - have been served to GoyMail or its operators.",
+        "state": "present"
+      }
+    ],
+    "matched_count": 6,
+    "expected_count": 6,
+    "canary_date": "2026-06-05",
+    "age_days": 192,
+    "signed": true,
+    "text_sha256": "881c0d4255c09e6085d6753fbbc968452f2aa584694fb7598b04e86d411aab3f"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-06-05",
+      "missing": []
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T00:56:33Z",
+  "generated_at": "2026-12-14T01:02:29Z",
   "counts": {
-    "intact": 18,
-    "overdue": 2
+    "intact": 26,
+    "overdue": 4
   },
   "providers": [
     {
@@ -224,6 +224,116 @@
       "canary_date": "2026-12-01",
       "age_days": 13,
       "schedule": "Monthly"
+    },
+    {
+      "id": "cockli",
+      "name": "cock.li",
+      "category": "Email",
+      "status": "overdue",
+      "matched_count": 7,
+      "expected_count": 7,
+      "canary_date": "2026-12-04",
+      "age_days": 10,
+      "schedule": "Every 72 hours"
+    },
+    {
+      "id": "goymail",
+      "name": "GoyMail",
+      "category": "Email",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-06-05",
+      "age_days": 192,
+      "schedule": "Next update date stated in each canary"
+    },
+    {
+      "id": "servury",
+      "name": "Servury",
+      "category": "Hosting",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-11-15",
+      "age_days": 29,
+      "schedule": "Monthly"
+    },
+    {
+      "id": "grizzhost",
+      "name": "GrizzHost",
+      "category": "Hosting",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-11-16",
+      "age_days": 28,
+      "schedule": "Monthly"
+    },
+    {
+      "id": "monavps",
+      "name": "MonaVPS",
+      "category": "Hosting",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-12-01",
+      "age_days": 13,
+      "schedule": "Monthly"
+    },
+    {
+      "id": "filen",
+      "name": "Filen",
+      "category": "Other",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-12-10",
+      "age_days": 4,
+      "schedule": "Weekly"
+    },
+    {
+      "id": "joplin",
+      "name": "Joplin",
+      "category": "Other",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-10-19",
+      "age_days": 56,
+      "schedule": "Every two months"
+    },
+    {
+      "id": "writeas",
+      "name": "Write.as",
+      "category": "Other",
+      "status": "overdue",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-06-04",
+      "age_days": 193,
+      "schedule": "Quarterly"
+    },
+    {
+      "id": "ashigaru",
+      "name": "Ashigaru",
+      "category": "Other",
+      "status": "intact",
+      "matched_count": 1,
+      "expected_count": 1,
+      "canary_date": "2026-11-12",
+      "age_days": 32,
+      "schedule": "Every 90 days"
+    },
+    {
+      "id": "invisaid",
+      "name": "Invisaid",
+      "category": "Other",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-11-26",
+      "age_days": 18,
+      "schedule": "No interval stated"
     }
   ]
 }

@@ -40,13 +40,13 @@ Serbia explosion death toll rises to 14 as thousands still displaced
 https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss
 -----BEGIN PGP SIGNATURE-----
 Version: GnuPG v2.0.14 (GNU/Linux)
-iQEcBAEBAgAGBQJrHz7AAAoJEKWo6XgIFUpvqDcIAKlV7Cos4sg7iy7zGFbl5B2g
-or38KioynnX7kH/BQ+Dgxf0BZPaajC4/Gg4wbXYy5wDA/xNyQkzJ09rhqoxn5Bux
-yEKKdxyfHvwt84rCbaE6NbqMU5O9vJHlqnB+3PKBDZsmM46bUnvFDWZiRbnD3ygf
-0CGI7J7bd5ooLnfj9Z3xiYage0UuEnGFxH8w1JrB1LP+XdUO8s2/tP4lnFxo/1XQ
-rX5PmRhKiEl5bU7ul5iwDmaRgRAIonAnRtbIhkajItQzcCHky5wfud0DyaRUdKb/
-NNjDEOlnqm37/nBJhaT7LT1Zl+Twrk4IQzckCuDUY1My9QCd16Oe9nUgu4o/VtA=
-=Nd75
+iQEcBAEBAgAGBQJrH0AkAAoJEKWo6XgIFUpveDAH/1sIZQyJoWjoFaJDipimsi+/
+kzn3V8rlupIidOVjPmnrqf6/eDnOa6qc4mY2z4LTlKgaDhm6xb05Hgkr7UoOSAi4
+JOGdaca8P3bjRMR638ZEYrEwrISMSF3SpPMHfmjoHlS5VlnM0DXsQGfZ1JT+TY5O
++BeTIT9SyqxR9lcspOmRiRd5REn4HMLLlDeQdsto149/YJcN85Ms+yo6hWGYxidP
+EJtJqeUKlBnOTNNsi4ly/ptgCPPPHrsluHZJ9ZmJx39QQ2vQfljIymWBhPeQ7iVz
+WN7DPtwgq3/j4lQBwhvwnlYCRJFIaZ+x8NgE+SQVwWKkS4MlgvftivYKcaFvYsg=
+=J0O5
 -----END PGP SIGNATURE-----
 Trust.Zone public key:
 https://trust.zone/canary_pubkey.txt

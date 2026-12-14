@@ -1,0 +1,64 @@
+{
+  "provider": {
+    "id": "joplin",
+    "name": "Joplin",
+    "category": "Other",
+    "website": "https://joplinapp.org",
+    "canary_url": "https://raw.githubusercontent.com/laurent22/joplin/dev/readme/canary.txt",
+    "schedule": "Every two months",
+    "notes": "Joplin treats the canary as expired about 15 days after its valid-until date, which is 76 days after the statement date.",
+    "max_age_days": 76,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 5 statements found word for word.",
+    "source_url": "https://raw.githubusercontent.com/laurent22/joplin/dev/readme/canary.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": null,
+    "statements": [
+      {
+        "text": "No National Security Letters have been received by the project or its maintainer.",
+        "state": "present"
+      },
+      {
+        "text": "No orders under the USA PATRIOT Act or the Foreign Intelligence Surveillance Act have been received by the project or its maintainer.",
+        "state": "present"
+      },
+      {
+        "text": "No government request accompanied by a gag order has been received by the project or its maintainer.",
+        "state": "present"
+      },
+      {
+        "text": "No government agency or law enforcement body has required the introduction of backdoors into Joplin software, infrastructure, or services.",
+        "state": "present"
+      },
+      {
+        "text": "No government agency or law enforcement body has compelled the project or its maintainer to provide access to user data, servers, or infrastructure associated with Joplin.",
+        "state": "present"
+      }
+    ],
+    "matched_count": 5,
+    "expected_count": 5,
+    "canary_date": "2026-10-19",
+    "age_days": 56,
+    "signed": true,
+    "text_sha256": "0e47193020c114f9848d21824399153f663802b65b3ca7b691c7d6c4efb0112b"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-10-19",
+      "missing": []
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "provider": {
+    "id": "invisaid",
+    "name": "Invisaid",
+    "category": "Other",
+    "website": "https://www.invisaid.com",
+    "canary_url": "https://invisaid.com/canary.txt",
+    "schedule": "No interval stated",
+    "notes": "Invisaid does not state an update interval. This monitor flags the canary after 100 days.",
+    "max_age_days": 100,
+    "date_source": "page_text"
+  },
+  "latest": {
+    "checked_at": "2026-12-14T01:02:29Z",
+    "date": "2026-12-14",
+    "status": "intact",
+    "reason": "All 4 statements found word for word.",
+    "source_url": "https://invisaid.com/canary.txt",
+    "http_status": 200,
+    "fetch_method": "direct",
+    "last_modified": "Thu, 26 Nov 2026 21:59:50 GMT",
+    "statements": [
+      {
+        "text": "No warrants have ever been served to Invisaid Limited.",
+        "state": "present"
+      },
+      {
+        "text": "No searches or seizures of any kind have been performed.",
+        "state": "present"
+      },
+      {
+        "text": "Invisaid Limited has not received any requests to implement a backdoor.",
+        "state": "present"
+      },
+      {
+        "text": "Invisaid Limited has not disclosed any data to third parties.",
+        "state": "present"
+      }
+    ],
+    "matched_count": 4,
+    "expected_count": 4,
+    "canary_date": "2026-11-26",
+    "age_days": 18,
+    "signed": true,
+    "text_sha256": "473444616dfc8865de1284f245b5f756374d4c4da6a3bcd48a4db7669822a0a9"
+  },
+  "first_checked": "2026-12-14",
+  "total_checks": 1,
+  "history": [
+    {
+      "date": "2026-12-14",
+      "checked_at": "2026-12-14T01:02:29Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-11-26",
+      "missing": []
+    }
+  ]
+}

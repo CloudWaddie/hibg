@@ -1,0 +1,90 @@
+Warrant Canary
+Skip to main content
+svg]:inline px-3 py-1.5 inline-flex items-center font-semibold text-sm leading-6 whitespace-nowrap rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+About
+svg]:inline px-3 py-1.5 inline-flex items-center font-semibold text-sm leading-6 whitespace-nowrap rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+News
+svg]:inline px-3 py-1.5 inline-flex items-center font-semibold text-sm leading-6 whitespace-nowrap rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Docs
+svg]:inline px-3 py-1.5 inline-flex items-center font-semibold text-sm leading-6 whitespace-nowrap rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Contact
+svg]:inline px-3 py-1.5 inline-flex items-center font-semibold text-sm leading-6 whitespace-nowrap rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Download
+svg]:inline relative flex items-center px-3 py-1.5 font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+About
+svg]:inline relative flex items-center px-3 py-1.5 font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+News
+svg]:inline relative flex items-center px-3 py-1.5 font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Docs
+svg]:inline relative flex items-center px-3 py-1.5 font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Contact
+svg]:inline relative flex items-center px-3 py-1.5 font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Download
+Quick search...
+⌘K
+/
+svg]:inline px-3 py-1.5 w-full flex items-center font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+About
+svg]:inline px-3 py-1.5 w-full flex items-center font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+News
+svg]:inline px-3 py-1.5 w-full flex items-center font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Docs
+svg]:inline px-3 py-1.5 w-full flex items-center font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Contact
+svg]:inline px-3 py-1.5 w-full flex items-center font-semibold text-sm leading-6 rounded-lg hover:bg-gray-100 [&.current]:bg-gray-100 [&.current-parent]:bg-gray-100 dark:hover:bg-gray-700 dark:[&.current]:bg-gray-700 dark:[&.current-parent]:bg-gray-700">
+Download
+Warrant Canary
+Warrant Canary
+Declaration
+The message can be copied and pasted into the Keybase Verify tool linked below to check the validity of the signature against the Ashigaru Dev PGP key.
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+The Ashigaru Open Source Project has received and complied with 0
+(zero) requests for information of any kind by any third parties
+including but not limited to government agencies.
+The notice will be renewed in 90 days time.
+If this notice fails to be renewed by then, you should assume the worst.
+Today is 2026-11-12
+Latest Bitcoin block and block hash:
+- 975561
+- 0000000000000000000020c5d3c46b8994609283207ccee181fc55d39ac75840
+-----BEGIN PGP SIGNATURE-----
+iQIzBAEBCgAdFiEERF+AeZb3BYa3Fce4oTgGsfoqZ2sFAmr1ynAACgkQoTgGsfoq
+Z2vu/g//VJDI94ijM7kDBSCD1eLH+oYNeQCaY2iexM6T2BI+iHIG7rarJHQIsRSu
+ouln35ZPUD6ilbS47jlfPh+VfB+VBPH7ANByJx8v8FdozbWJphr1IVkD3cUZkTyw
+REThugQxzj/IRjYc9hf6iaSrUcXvowBz6ixNcOr0pPsruvSTFWg0123aTwKU5C58
+i5Kgh6ES8QfjFQH/g24h4hGYTJOzMUNEjyt7LlTwEVKBmHr6F8L2uyEWAlc1auTy
+6LdJW1DUNSV4YmzcHcTUbNV8jkcueBmlLTfoBHr+mccpQIZ6s2jcZbEjtE4kB7l7
+ZRQwy4oB7Psp/3g3Ob8Uus/x8DYsOz8K8PSsBgcEg9Oo3dykyYZnfceHzSLAAOHe
+xz7Il5xrl3628h4XK2SgNZdTJaIwDFdtSVijl9mQVpfYSqm1s93lZEOpp+F8nHFk
+MPKRd01SL3SBupNcTgb8vabX1RwAbQez6l7BgYU6NTF8lviJB2gIV60daAzfbOE8
+5tOMKwR3r7/Fv24uNOK/cpjXKc0GjAuVMSSXisVIU5BJakAVEDF3+VXGE1+qNwtx
+Dui9jpAs7UMk6SHv20QqCBYTPI8twIaEpqvgmmsqQ//O/qfY3hruxUfTbsuBywX3
+UOt5KktRHD73LUhb41dr6/IXsbQ0drqnTAL65kgvUpWo/TSV6Cw=
+=/cjj
+-----END PGP SIGNATURE-----
+Verify on Keybase
+svg]:inline inline-flex items-center hover:opacity-80">
+In The Media
+svg]:inline inline-flex items-center hover:opacity-80">
+Donate
+svg]:inline inline-flex items-center hover:opacity-80">
+Brand Assets
+svg]:inline inline-flex items-center hover:opacity-80">
+Proof of Ownership
+svg]:inline inline-flex items-center hover:opacity-80">
+Warrant Canary
+svg]:inline inline-flex items-center hover:opacity-80">
+Legal
+svg]:inline inline-flex items-center hover:opacity-80">
+Privacy Policy
+svg]:inline inline-flex items-center hover:opacity-80">
+PayNym Directory
+svg]:inline inline-flex items-center hover:opacity-80">
+Code Repository (Tor only)
+svg]:inline inline-flex items-center hover:opacity-80">
+Ashigaru PGP Key
+Ashigaru
+© 2026
+•
+Tor .onion URL
