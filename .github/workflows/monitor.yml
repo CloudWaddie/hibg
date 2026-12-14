@@ -74,7 +74,12 @@ jobs:
           else
             DATE_UTC=$(date -u +%Y-%m-%d)
             git commit -m "archive: daily canary check (${DATE_UTC})"
-            git push
+            # main may have moved while the checks ran; replay the data commit on top and retry.
+            for attempt in 1 2 3 4 5; do
+              if git push; then break; fi
+              if [ "$attempt" = 5 ]; then exit 1; fi
+              git pull --rebase --depth 50 -X theirs origin "$GITHUB_REF_NAME"
+            done
             echo "data_changed=true" >> "$GITHUB_OUTPUT"
           fi
 
