@@ -5,13 +5,13 @@
     "category": "Email",
     "website": "https://intrude.rs",
     "canary_url": "https://intrude.rs/canary.txt",
-    "schedule": "Next update date stated in each canary",
+    "schedule": "About every seven months",
     "notes": "The current canary gives its own next update date, about seven months after publication. This monitor flags it after 220 days.",
     "max_age_days": 220,
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:02:29Z",
+    "checked_at": "2026-12-14T01:05:02Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
@@ -49,6 +49,8 @@
     "expected_count": 6,
     "canary_date": "2026-06-05",
     "age_days": 192,
+    "due_date": "2027-01-05",
+    "days_overdue": 0,
     "signed": true,
     "text_sha256": "881c0d4255c09e6085d6753fbbc968452f2aa584694fb7598b04e86d411aab3f"
   },
@@ -57,7 +59,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:02:29Z",
+      "checked_at": "2026-12-14T01:05:02Z",
       "status": "intact",
       "matched_count": 6,
       "expected_count": 6,

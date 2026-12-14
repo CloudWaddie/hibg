@@ -11,7 +11,7 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:02:29Z",
+    "checked_at": "2026-12-14T01:05:02Z",
     "date": "2026-12-14",
     "status": "intact",
     "reason": "All 2 statements found word for word.",
@@ -33,6 +33,8 @@
     "expected_count": 2,
     "canary_date": "2026-12-01",
     "age_days": 13,
+    "due_date": "2027-03-03",
+    "days_overdue": 0,
     "signed": false,
     "text_sha256": "e7b3dc297471176a45a6954680540c41f01448711dde0be0a028469e98ea0775"
   },
@@ -41,7 +43,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:02:29Z",
+      "checked_at": "2026-12-14T01:05:02Z",
       "status": "intact",
       "matched_count": 2,
       "expected_count": 2,

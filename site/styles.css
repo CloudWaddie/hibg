@@ -10,6 +10,7 @@
   --overdue: #c8281e;
   --changed: #c2620a;
   --unreachable: #6b7280;
+  --lapsed: #9aa1ad;
   --status: var(--intact);
 }
 
@@ -128,6 +129,10 @@ a:hover {
   --c: var(--unreachable);
 }
 
+[data-status="lapsed"] {
+  --c: var(--lapsed);
+}
+
 /* Hero */
 .hero {
   padding: 48px 0 8px;
@@ -214,7 +219,7 @@ a:hover {
 
 .stats {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 16px;
   margin: 28px 0 0;
 }

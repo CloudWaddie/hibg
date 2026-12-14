@@ -11,7 +11,7 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T01:02:29Z",
+    "checked_at": "2026-12-14T01:05:02Z",
     "date": "2026-12-14",
     "status": "overdue",
     "reason": "All statements are present, but the canary is older than its stated update interval.",
@@ -53,6 +53,8 @@
     "expected_count": 7,
     "canary_date": "2026-12-04",
     "age_days": 10,
+    "due_date": "2026-12-07",
+    "days_overdue": 7,
     "signed": true,
     "text_sha256": "90accf15c12e7f732c42d6130cff7241b78b01dbd7c81e4e041ae6bf5444b074"
   },
@@ -61,7 +63,7 @@
   "history": [
     {
       "date": "2026-12-14",
-      "checked_at": "2026-12-14T01:02:29Z",
+      "checked_at": "2026-12-14T01:05:02Z",
       "status": "overdue",
       "matched_count": 7,
       "expected_count": 7,

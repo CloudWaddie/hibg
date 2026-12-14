@@ -23,7 +23,7 @@ import sys
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -31,6 +31,8 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT_DIR / "config" / "providers.json"
 DATA_DIR = ROOT_DIR / "data"
 MAX_HISTORY_ENTRIES = 365
+# An overdue canary this far past its due date is reported as lapsed instead.
+LAPSED_AFTER_DAYS = 365
 
 HEADERS = {
     "User-Agent": (
@@ -243,6 +245,8 @@ def evaluate(provider: dict[str, Any], solver: str | None, now: datetime) -> tup
         "expected_count": len(expected),
         "canary_date": None,
         "age_days": None,
+        "due_date": None,
+        "days_overdue": None,
         "signed": None,
         "text_sha256": None,
     }
@@ -289,8 +293,16 @@ def evaluate(provider: dict[str, Any], solver: str | None, now: datetime) -> tup
                 result["canary_date"] = str(canary_date.year)
                 result["age_days"] = None
                 overdue = canary_date.year < now.year
+                due = date(canary_date.year + 1, 1, 1)
+                lapsed = canary_date.year < now.year - 1
             else:
                 overdue = result["age_days"] > rule["max_age_days"]
+                due = canary_date + timedelta(days=rule.get("interval_days", rule["max_age_days"]))
+                lapsed = result["age_days"] > rule["max_age_days"] + LAPSED_AFTER_DAYS
+
+            # When the next canary was expected, going by the provider's own schedule.
+            result["due_date"] = due.isoformat()
+            result["days_overdue"] = max(0, (now.date() - due).days)
 
     missing = len(expected) - len(found)
     if missing:
@@ -299,6 +311,9 @@ def evaluate(provider: dict[str, Any], solver: str | None, now: datetime) -> tup
     elif date_problem:
         result["status"] = "changed"
         result["reason"] = date_problem
+    elif rule and lapsed:
+        result["status"] = "lapsed"
+        result["reason"] = "All statements are present, but the canary is more than a year past its stated update interval."
     elif rule and overdue:
         result["status"] = "overdue"
         result["reason"] = "All statements are present, but the canary is older than its stated update interval."
@@ -388,6 +403,8 @@ def run(solver: str | None, only: list[str] | None) -> int:
             "expected_count": result["expected_count"],
             "canary_date": result["canary_date"],
             "age_days": result["age_days"],
+            "due_date": result["due_date"],
+            "days_overdue": result["days_overdue"],
             "schedule": provider.get("schedule"),
         })
         print(f"{provider['id']:<14} {result['status']:<12} {result['matched_count']}/{result['expected_count']}"

@@ -32,6 +32,7 @@
       ],
       "date": {
         "regex": "As of (\\d{4}-\\d{2}-\\d{2}) no warrants",
+        "interval_days": 31,
         "max_age_days": 45
       }
     },
@@ -66,6 +67,7 @@
       ],
       "date": {
         "regex": "Current date: (\\d+\\w* \\w+ \\d{4})",
+        "interval_days": 1,
         "max_age_days": 3
       }
     },
@@ -85,6 +87,7 @@
       ],
       "date": {
         "regex": "As of (\\w+ \\d+ \\d{4}), cryptostorm",
+        "interval_days": 92,
         "max_age_days": 100
       }
     },
@@ -105,6 +108,7 @@
       ],
       "date": {
         "regex": "NeroxVPN warrant canary Issued by: Nerox Security Date: (\\d+ \\w+ \\d{4})",
+        "interval_days": 92,
         "max_age_days": 100
       }
     },
@@ -124,6 +128,7 @@
       ],
       "date": {
         "regex": "Statement date: (\\d{4}-\\d{2}-\\d{2})",
+        "interval_days": 31,
         "max_age_days": 45
       }
     },
@@ -162,6 +167,7 @@
       ],
       "date": {
         "regex": "As of (\\w+ \\d+\\w*, \\d{4}), SlickVPN",
+        "interval_days": 14,
         "max_age_days": 14
       },
       "use_flaresolverr": true
@@ -182,6 +188,7 @@
       ],
       "date": {
         "regex": "As of (\\w+ \\d+\\w* \\d{4}), I have not",
+        "interval_days": 92,
         "max_age_days": 100
       }
     },
@@ -200,6 +207,7 @@
       ],
       "date": {
         "source": "pgp_signature",
+        "interval_days": 92,
         "max_age_days": 100
       },
       "notes": "The statement has no date in its text, so the date is read from the PGP signature."
@@ -218,6 +226,7 @@
       ],
       "date": {
         "regex": "Updated on: (\\d{4}-\\d{2}-\\d{2})",
+        "interval_days": 183,
         "max_age_days": 200
       },
       "notes": "The date is the page's own \"Updated on\" date."
@@ -236,6 +245,7 @@
       ],
       "date": {
         "regex": "Last Updated: (\\w+ \\d+, \\d{4})",
+        "interval_days": 183,
         "max_age_days": 200
       },
       "notes": "The date is the page's own \"Last Updated\" date."
@@ -270,6 +280,7 @@
       ],
       "date": {
         "regex": "Hash: \\w+ (\\d{4}-\\d{2}-\\d{2}) As of the above date",
+        "interval_days": 7,
         "max_age_days": 10
       },
       "notes": "The canary lists warrants, subpoenas, searches and seizures per location. \"(none)\" means none are listed."
@@ -286,6 +297,7 @@
       ],
       "date": {
         "regex": "date of issue of this canary is (\\w+ \\d+, \\d{4})",
+        "interval_days": 92,
         "max_age_days": 110
       },
       "notes": "Each canary is a new file in the Qubes security pack. The newest file is checked. Signatures are published as separate files.",
@@ -310,6 +322,7 @@
       ],
       "date": {
         "regex": "\\$ date -R -u \\w+, (\\d+ \\w+ \\d{4})",
+        "interval_days": 28,
         "max_age_days": 35
       },
       "notes": "The date is taken from the file's proof-of-freshness section. The signature is published as a separate file."
@@ -326,6 +339,7 @@
       ],
       "date": {
         "regex": "Warrant Canary, (\\w+ \\d+\\w* \\d{4})",
+        "interval_days": 92,
         "max_age_days": 100
       },
       "notes": "The page links to four signed files (hardware, software, services, cellular). This monitor reads the page, not the files."
@@ -343,6 +357,7 @@
       ],
       "date": {
         "regex": "SoftIron Warrant Canary, (\\w+ \\d+, \\d{4})",
+        "interval_days": 92,
         "max_age_days": 100
       }
     },
@@ -362,6 +377,7 @@
       ],
       "date": {
         "regex": "Issued: (\\d{4}-\\d{2}-\\d{2})",
+        "interval_days": 31,
         "max_age_days": 38
       },
       "notes": "The statements are a list of things Deniable says it has not received."
@@ -384,6 +400,7 @@
       ],
       "date": {
         "regex": "The current datetime: (\\d+ \\w+ \\d{4})",
+        "interval_days": 3,
         "max_age_days": 4
       },
       "notes": "The canary says it should never go more than 96 hours without an update."
@@ -394,7 +411,7 @@
       "category": "Email",
       "website": "https://intrude.rs",
       "canary_url": "https://intrude.rs/canary.txt",
-      "schedule": "Next update date stated in each canary",
+      "schedule": "About every seven months",
       "statements": [
         "We have NOT received any National Security Letters, FISA orders, or equivalent secret intelligence or surveillance orders from any jurisdiction.",
         "We have NOT been required to place any backdoors, weaknesses, or covert access mechanisms into our systems by any government or authority.",
@@ -405,6 +422,7 @@
       ],
       "date": {
         "regex": "Published: (\\d{2}-\\d{2}-\\d{4})",
+        "interval_days": 214,
         "max_age_days": 220
       },
       "notes": "The current canary gives its own next update date, about seven months after publication. This monitor flags it after 220 days."
@@ -425,6 +443,7 @@
       ],
       "date": {
         "regex": "As of (\\d{4}-\\d{2}-\\d{2}):",
+        "interval_days": 31,
         "max_age_days": 45
       }
     },
@@ -445,6 +464,7 @@
       ],
       "date": {
         "regex": "Issued (\\d+ \\w+ \\d{4})",
+        "interval_days": 31,
         "max_age_days": 40
       },
       "notes": "GrizzHost states that an issue more than 40 days old is stale."
@@ -466,6 +486,7 @@
       ],
       "date": {
         "regex": "Issue date (\\d+ \\w+ \\d{4})",
+        "interval_days": 31,
         "max_age_days": 40
       },
       "notes": "MonaVPS states that an issue more than 40 days old is stale."
@@ -487,6 +508,7 @@
       ],
       "date": {
         "regex": "As of \\w+ (\\w+ \\d+ \\d{4}) we have received",
+        "interval_days": 7,
         "max_age_days": 10
       }
     },
@@ -506,6 +528,7 @@
       ],
       "date": {
         "regex": "Statement date: (\\d+ \\w+ \\d{4})",
+        "interval_days": 61,
         "max_age_days": 76
       },
       "notes": "Joplin treats the canary as expired about 15 days after its valid-until date, which is 76 days after the statement date."
@@ -523,6 +546,7 @@
       ],
       "date": {
         "regex": "quarterly basis\\. (\\d{4}-\\d{2}-\\d{2})",
+        "interval_days": 92,
         "max_age_days": 100
       }
     },
@@ -538,6 +562,7 @@
       ],
       "date": {
         "regex": "Today is (\\d{4}-\\d{2}-\\d{2})",
+        "interval_days": 90,
         "max_age_days": 100
       }
     },

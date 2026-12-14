@@ -2,8 +2,10 @@
   "use strict";
 
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const LABEL = { intact: "Intact", changed: "Changed", overdue: "Overdue", unreachable: "Unreachable" };
-  const SEVERITY = { changed: 0, unreachable: 1, overdue: 2, intact: 3 };
+  const LABEL = { intact: "Intact", changed: "Changed", overdue: "Overdue", unreachable: "Unreachable", lapsed: "Lapsed" };
+  const SEVERITY = { changed: 0, unreachable: 1, overdue: 2, lapsed: 3, intact: 4 };
+  // Lapsed canaries stopped updating long ago, so they are listed but not raised as needing attention.
+  const QUIET = new Set(["intact", "lapsed"]);
   const CATEGORY_ORDER = ["VPN", "Email", "Operating systems", "Hardware", "Hosting", "Other"];
   const ICONS = {
     present:
@@ -21,6 +23,7 @@
     overdue: disc('<path d="M8 4.5V8l2.4 1.6"/>'),
     changed: disc('<path d="M8 4.4v4.2M8 11.4v.1"/>'),
     unreachable: disc('<path d="M5 8h6"/>'),
+    lapsed: disc('<path d="M6.3 5.2v5.6M9.7 5.2v5.6"/>'),
   };
   const badge = (status) => `<span class="badge" data-status="${esc(status)}">${STATUS_ICON[status] || ""}${LABEL[status]}</span>`;
 
@@ -56,9 +59,10 @@
 
   // One plain sentence on why a canary is not intact.
   function why(r, schedule) {
-    if (r.status === "overdue") {
-      const when = r.age_days != null ? `Dated ${canaryDay(r.canary_date)}, ${ago(r.age_days)}.` : `Dated ${r.canary_date}.`;
-      return `${when} Stated schedule: ${lower(schedule || "not stated")}.`;
+    if (r.status === "overdue" || r.status === "lapsed") {
+      const n = r.days_overdue;
+      const late = n != null && r.due_date ? `${n.toLocaleString("en-GB")} ${n === 1 ? "day" : "days"} overdue. Renewal was expected by ${canaryDay(r.due_date)}.` : "";
+      return `${late} Last dated ${canaryDay(r.canary_date)}.`.trim();
     }
     if (r.status === "changed") {
       const gone = r.expected_count - r.matched_count;
@@ -77,12 +81,14 @@
 
   function homeHtml() {
     const all = summary.providers;
-    const failing = all.filter((p) => p.status !== "intact").sort((a, b) => SEVERITY[a.status] - SEVERITY[b.status]);
+    const failing = all.filter((p) => !QUIET.has(p.status)).sort((a, b) => SEVERITY[a.status] - SEVERITY[b.status]);
     const n = all.length;
     const worst = failing.length ? failing[0].status : "intact";
     const title = failing.length
       ? `<em>${failing.length}</em> of ${n} canaries ${failing.length === 1 ? "needs" : "need"} attention.`
-      : `<em>All ${n}</em> canaries are intact.`;
+      : all.every((p) => p.status === "intact")
+        ? `<em>All ${n}</em> canaries are intact.`
+        : `<em>No</em> canaries need attention.`;
 
     const alerts = failing.length
       ? `<ul class="alerts">${failing
@@ -94,7 +100,7 @@
             </a></li>`
           )
           .join("")}</ul>`
-      : `<p class="all-clear">Every canary passed its last check.</p>`;
+      : `<p class="all-clear">No canary needs attention after its last check.</p>`;
 
     const cats = CATEGORY_ORDER.filter((c) => all.some((p) => p.category === c));
     all.forEach((p) => cats.includes(p.category) || cats.push(p.category));
@@ -120,7 +126,7 @@
       )
       .join("");
 
-    const order = ["intact", "overdue", "changed", "unreachable"];
+    const order = ["intact", "overdue", "changed", "unreachable", "lapsed"];
     const count = (st) => all.filter((p) => p.status === st).length;
     const segments = order
       .flatMap((st) => all.filter((p) => p.status === st))
@@ -169,6 +175,7 @@
       return [`${name}’s canary is intact.`, `${all} on the page, word for word, at the last check.`];
     }
     if (r.status === "overdue") return [`${name}’s canary is overdue.`, `The statements are unchanged. ${why(r, schedule)}`];
+    if (r.status === "lapsed") return [`${name}’s canary has lapsed.`, `The statements are unchanged, but it is more than a year past due. ${why(r, schedule)}`];
     if (r.status === "changed") return [`${name}’s canary has changed.`, why(r, schedule)];
     return [`${name}’s canary could not be reached.`, "The page did not load at the last check, so the statements could not be read."];
   }
@@ -218,6 +225,7 @@
       ["Source", `<a href="${esc(source)}" target="_blank" rel="noopener noreferrer">${esc(source.replace(/^https?:\/\/(www\.)?/, ""))}</a>`],
       dated && ["Canary dated", dated],
       provider.schedule && ["Stated schedule", esc(provider.schedule)],
+      latest.due_date && ["Next expected", esc(canaryDay(latest.due_date)) + (latest.days_overdue ? ` <span class="dim">(${latest.days_overdue.toLocaleString("en-GB")} ${latest.days_overdue === 1 ? "day" : "days"} overdue)</span>` : "")],
       signature && ["Signature", signature],
       modified && ["Page last modified", esc(day(modified))],
       provider.notes && ["Note", esc(provider.notes)],

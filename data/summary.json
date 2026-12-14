@@ -1,8 +1,9 @@
 {
-  "generated_at": "2026-12-14T01:02:29Z",
+  "generated_at": "2026-12-14T01:05:02Z",
   "counts": {
     "intact": 26,
-    "overdue": 4
+    "lapsed": 1,
+    "overdue": 3
   },
   "providers": [
     {
@@ -14,6 +15,8 @@
       "expected_count": 4,
       "canary_date": null,
       "age_days": null,
+      "due_date": null,
+      "days_overdue": null,
       "schedule": "Shown as current every day"
     },
     {
@@ -25,6 +28,8 @@
       "expected_count": 4,
       "canary_date": "2026-12-01",
       "age_days": 13,
+      "due_date": "2027-01-01",
+      "days_overdue": 0,
       "schedule": "Monthly"
     },
     {
@@ -36,6 +41,8 @@
       "expected_count": 2,
       "canary_date": "2026-11-30",
       "age_days": 14,
+      "due_date": "2027-01-14",
+      "days_overdue": 0,
       "schedule": "No interval stated"
     },
     {
@@ -47,6 +54,8 @@
       "expected_count": 3,
       "canary_date": "2026-12-14",
       "age_days": 0,
+      "due_date": "2026-12-15",
+      "days_overdue": 0,
       "schedule": "Daily"
     },
     {
@@ -58,6 +67,8 @@
       "expected_count": 5,
       "canary_date": "2026-10-01",
       "age_days": 74,
+      "due_date": "2027-01-01",
+      "days_overdue": 0,
       "schedule": "Quarterly"
     },
     {
@@ -69,6 +80,8 @@
       "expected_count": 6,
       "canary_date": "2026-09-30",
       "age_days": 75,
+      "due_date": "2026-12-31",
+      "days_overdue": 0,
       "schedule": "Every 3 months"
     },
     {
@@ -80,6 +93,8 @@
       "expected_count": 5,
       "canary_date": "2026-12-03",
       "age_days": 11,
+      "due_date": "2027-01-03",
+      "days_overdue": 0,
       "schedule": "Monthly"
     },
     {
@@ -91,17 +106,21 @@
       "expected_count": 3,
       "canary_date": "2026",
       "age_days": null,
+      "due_date": "2027-01-01",
+      "days_overdue": 0,
       "schedule": "Yearly"
     },
     {
       "id": "slickvpn",
       "name": "SlickVPN",
       "category": "VPN",
-      "status": "overdue",
+      "status": "lapsed",
       "matched_count": 5,
       "expected_count": 5,
       "canary_date": "2016-05-06",
       "age_days": 3874,
+      "due_date": "2016-05-20",
+      "days_overdue": 3860,
       "schedule": "Every two weeks"
     },
     {
@@ -113,6 +132,8 @@
       "expected_count": 5,
       "canary_date": "2026-10-01",
       "age_days": 74,
+      "due_date": "2027-01-01",
+      "days_overdue": 0,
       "schedule": "Quarterly"
     },
     {
@@ -124,6 +145,8 @@
       "expected_count": 4,
       "canary_date": "2026-11-03",
       "age_days": 41,
+      "due_date": "2027-02-03",
+      "days_overdue": 0,
       "schedule": "Quarterly"
     },
     {
@@ -135,6 +158,8 @@
       "expected_count": 3,
       "canary_date": "2026-07-01",
       "age_days": 166,
+      "due_date": "2026-12-31",
+      "days_overdue": 0,
       "schedule": "Every six months"
     },
     {
@@ -146,6 +171,8 @@
       "expected_count": 3,
       "canary_date": "2026-04-09",
       "age_days": 249,
+      "due_date": "2026-10-09",
+      "days_overdue": 66,
       "schedule": "Every six months"
     },
     {
@@ -157,6 +184,8 @@
       "expected_count": 4,
       "canary_date": null,
       "age_days": null,
+      "due_date": null,
+      "days_overdue": null,
       "schedule": "No interval stated"
     },
     {
@@ -168,6 +197,8 @@
       "expected_count": 4,
       "canary_date": "2026-12-07",
       "age_days": 7,
+      "due_date": "2026-12-14",
+      "days_overdue": 0,
       "schedule": "Weekly"
     },
     {
@@ -179,6 +210,8 @@
       "expected_count": 1,
       "canary_date": "2026-12-03",
       "age_days": 11,
+      "due_date": "2027-03-05",
+      "days_overdue": 0,
       "schedule": "Quarterly"
     },
     {
@@ -190,6 +223,8 @@
       "expected_count": 4,
       "canary_date": "2026-11-28",
       "age_days": 16,
+      "due_date": "2026-12-26",
+      "days_overdue": 0,
       "schedule": "Every 4 weeks"
     },
     {
@@ -201,6 +236,8 @@
       "expected_count": 1,
       "canary_date": "2026-10-01",
       "age_days": 74,
+      "due_date": "2027-01-01",
+      "days_overdue": 0,
       "schedule": "Quarterly"
     },
     {
@@ -212,6 +249,8 @@
       "expected_count": 2,
       "canary_date": "2026-12-01",
       "age_days": 13,
+      "due_date": "2027-03-03",
+      "days_overdue": 0,
       "schedule": "Quarterly"
     },
     {
@@ -223,6 +262,8 @@
       "expected_count": 5,
       "canary_date": "2026-12-01",
       "age_days": 13,
+      "due_date": "2027-01-01",
+      "days_overdue": 0,
       "schedule": "Monthly"
     },
     {
@@ -234,6 +275,8 @@
       "expected_count": 7,
       "canary_date": "2026-12-04",
       "age_days": 10,
+      "due_date": "2026-12-07",
+      "days_overdue": 7,
       "schedule": "Every 72 hours"
     },
     {
@@ -245,7 +288,9 @@
       "expected_count": 6,
       "canary_date": "2026-06-05",
       "age_days": 192,
-      "schedule": "Next update date stated in each canary"
+      "due_date": "2027-01-05",
+      "days_overdue": 0,
+      "schedule": "About every seven months"
     },
     {
       "id": "servury",
@@ -256,6 +301,8 @@
       "expected_count": 5,
       "canary_date": "2026-11-15",
       "age_days": 29,
+      "due_date": "2026-12-16",
+      "days_overdue": 0,
       "schedule": "Monthly"
     },
     {
@@ -267,6 +314,8 @@
       "expected_count": 6,
       "canary_date": "2026-11-16",
       "age_days": 28,
+      "due_date": "2026-12-17",
+      "days_overdue": 0,
       "schedule": "Monthly"
     },
     {
@@ -278,6 +327,8 @@
       "expected_count": 6,
       "canary_date": "2026-12-01",
       "age_days": 13,
+      "due_date": "2027-01-01",
+      "days_overdue": 0,
       "schedule": "Monthly"
     },
     {
@@ -289,6 +340,8 @@
       "expected_count": 6,
       "canary_date": "2026-12-10",
       "age_days": 4,
+      "due_date": "2026-12-17",
+      "days_overdue": 0,
       "schedule": "Weekly"
     },
     {
@@ -300,6 +353,8 @@
       "expected_count": 5,
       "canary_date": "2026-10-19",
       "age_days": 56,
+      "due_date": "2026-12-19",
+      "days_overdue": 0,
       "schedule": "Every two months"
     },
     {
@@ -311,6 +366,8 @@
       "expected_count": 2,
       "canary_date": "2026-06-04",
       "age_days": 193,
+      "due_date": "2026-09-04",
+      "days_overdue": 101,
       "schedule": "Quarterly"
     },
     {
@@ -322,6 +379,8 @@
       "expected_count": 1,
       "canary_date": "2026-11-12",
       "age_days": 32,
+      "due_date": "2027-02-10",
+      "days_overdue": 0,
       "schedule": "Every 90 days"
     },
     {
@@ -333,6 +392,8 @@
       "expected_count": 4,
       "canary_date": "2026-11-26",
       "age_days": 18,
+      "due_date": "2027-03-06",
+      "days_overdue": 0,
       "schedule": "No interval stated"
     }
   ]
