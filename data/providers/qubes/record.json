@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-14T15:25:36Z",
-    "date": "2026-12-14",
+    "checked_at": "2026-12-15T20:07:20Z",
+    "date": "2026-12-15",
     "status": "intact",
     "reason": "All 1 statements found word for word.",
     "source_url": "https://raw.githubusercontent.com/QubesOS/qubes-secpack/main/canaries/canary-049-2026.txt",
@@ -28,18 +28,27 @@
     "matched_count": 1,
     "expected_count": 1,
     "canary_date": "2026-12-03",
-    "age_days": 11,
+    "age_days": 12,
     "due_date": "2027-03-05",
     "days_overdue": 0,
     "signed": false,
     "text_sha256": "2c55262bbd03b77e879c00c834f700cd7e05ed3f7539508d6fe52f9d3d96da80"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 1,
+  "total_checks": 2,
   "history": [
     {
       "date": "2026-12-14",
       "checked_at": "2026-12-14T15:25:36Z",
+      "status": "intact",
+      "matched_count": 1,
+      "expected_count": 1,
+      "canary_date": "2026-12-03",
+      "missing": []
+    },
+    {
+      "date": "2026-12-15",
+      "checked_at": "2026-12-15T20:07:20Z",
       "status": "intact",
       "matched_count": 1,
       "expected_count": 1,
