@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-15T20:07:20Z",
-    "date": "2026-12-15",
+    "checked_at": "2026-12-16T12:10:11Z",
+    "date": "2026-12-16",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
     "source_url": "https://nerox.net/legal/canary",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Tue, 15 Dec 2026 20:07:21 GMT",
+    "last_modified": "Mon, 07 Dec 2026 18:31:29 GMT",
     "statements": [
       {
         "text": "has not received any warrant, subpoena or court order requiring us to hand over information about NeroxVPN users",
@@ -48,14 +48,14 @@
     "matched_count": 6,
     "expected_count": 6,
     "canary_date": "2026-09-30",
-    "age_days": 76,
+    "age_days": 77,
     "due_date": "2026-12-31",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "ab030225d9e2801329288c5332b22b689aeba9eaf10ec4af50d5355cb8f3ac5a"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 2,
+  "total_checks": 3,
   "history": [
     {
       "date": "2026-12-14",
@@ -69,6 +69,15 @@
     {
       "date": "2026-12-15",
       "checked_at": "2026-12-15T20:07:20Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-09-30",
+      "missing": []
+    },
+    {
+      "date": "2026-12-16",
+      "checked_at": "2026-12-16T12:10:11Z",
       "status": "intact",
       "matched_count": 6,
       "expected_count": 6,

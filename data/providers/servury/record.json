@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-15T20:07:20Z",
-    "date": "2026-12-15",
+    "checked_at": "2026-12-16T12:10:11Z",
+    "date": "2026-12-16",
     "status": "intact",
     "reason": "All 5 statements found word for word.",
     "source_url": "https://servury.com/canary.txt",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Sun, 15 Nov 2026 08:29:17 GMT",
+    "last_modified": "Wed, 16 Dec 2026 05:07:51 GMT",
     "statements": [
       {
         "text": "We have NOT received any National Security Letters or FISA court orders.",
@@ -43,15 +43,15 @@
     ],
     "matched_count": 5,
     "expected_count": 5,
-    "canary_date": "2026-11-15",
-    "age_days": 30,
-    "due_date": "2026-12-16",
+    "canary_date": "2026-12-16",
+    "age_days": 0,
+    "due_date": "2027-01-16",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "f899c48ed51572919ba0e335cd4ee16c8aacbe0873d0eca45f036841a38ef513"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 2,
+  "total_checks": 3,
   "history": [
     {
       "date": "2026-12-14",
@@ -69,6 +69,15 @@
       "matched_count": 5,
       "expected_count": 5,
       "canary_date": "2026-11-15",
+      "missing": []
+    },
+    {
+      "date": "2026-12-16",
+      "checked_at": "2026-12-16T12:10:11Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-12-16",
       "missing": []
     }
   ]

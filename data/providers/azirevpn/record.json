@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-15T20:07:20Z",
-    "date": "2026-12-15",
+    "checked_at": "2026-12-16T12:10:11Z",
+    "date": "2026-12-16",
     "status": "intact",
     "reason": "All 2 statements found word for word.",
     "source_url": "https://api.azirevpn.com/v3/warrantcanary",
@@ -32,14 +32,14 @@
     "matched_count": 2,
     "expected_count": 2,
     "canary_date": "2026-11-30",
-    "age_days": 15,
+    "age_days": 16,
     "due_date": "2027-01-14",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "96c4b364b8e64c8d495e9cf883fec3cf4b4094a7741fc3c3a72fdfee85e22187"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 2,
+  "total_checks": 3,
   "history": [
     {
       "date": "2026-12-14",
@@ -53,6 +53,15 @@
     {
       "date": "2026-12-15",
       "checked_at": "2026-12-15T20:07:20Z",
+      "status": "intact",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-11-30",
+      "missing": []
+    },
+    {
+      "date": "2026-12-16",
+      "checked_at": "2026-12-16T12:10:11Z",
       "status": "intact",
       "matched_count": 2,
       "expected_count": 2,

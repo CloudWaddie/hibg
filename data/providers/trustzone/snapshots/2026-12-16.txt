@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 16th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+First look: A fairy-tale comedy about a troll, a ghost and a witch
+25 December 2026, 3:36 pm
+https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&amp;at_campaign=BBC_Trailer_The_Baddies&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033nbk&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=BBC_Trailer_The_Baddies&amp;at_bbc_team=BBC
+Tommy Robinson given suspended jail sentence for harassing journalists
+16 December 2026, 12:09 pm
+https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&amp;at_campaign=rss
+The Range, Wilko and Homebase warn customer data accessed in latest cyber breach
+16 December 2026, 12:01 pm
+https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&amp;at_campaign=rss
+Newcastle United announce plan to build new stadium
+16 December 2026, 12:00 pm
+https://www.bbc.co.uk/sport/football/articles/cjqlqnxe06xlo?at_medium=RSS&amp;at_campaign=rss
+'Agonising wait' for families of miners trapped in India's West Bengal
+16 December 2026, 11:44 am
+https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&amp;at_campaign=rss
+How a welfare check by benefits officer uncovered woman's murder
+16 December 2026, 11:37 am
+https://www.bbc.co.uk/news/articles/c6n4kejj4kkko?at_medium=RSS&amp;at_campaign=rss
+US envoys Kushner and Witkoff attend Russia-Ukraine prisoner swap
+16 December 2026, 11:36 am
+https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&amp;at_campaign=rss
+'Nonsense' - clubs frustrated by potential Man City January transfers
+16 December 2026, 11:31 am
+https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&amp;at_campaign=rss
+Burnham warns AI-led cyber attacks could target bank accounts
+16 December 2026, 10:58 am
+https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&amp;at_campaign=rss
+What does the &pound;150 'household fee' mean for the BBC?
+16 December 2026, 10:34 am
+https://www.bbc.co.uk/news/videos/cq99ez2g5g03o?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrIn+kAAoJEKWo6XgIFUpvd1IH/3qZ5bD9u1TKp6dOYESzRV2U
+NG83H6HGvpsgnycDbckzPRNcB4X6OLvlCE1s5vfNKWoZAGBjZAqNs/3rHAaz8pur
+nfGlGl7lq0VjiHDbB8diCLGkIQVpKi+51CbPLs9dtASpzLim1uVfl3u/dXeNbvP9
+zZmPLoNMJbrSQmiU+JVSZZ8uSKfemfPnm/LlRwp6qHXa2GeNRNNYu8ccb3Vw6BQt
+gMZw22Lebbf3+Dwp3Bp1l7dleNcA+RM7y+vqJOJZySUUajupm4AflV3ZtKP29n84
+OplOw3FLrcv43js05Ib8rlejXSSWmyZb4xMAwSyzqVl4qYNvbPl+Ut7zRs5Az4s=
+=9jp3
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
