@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-16T12:10:11Z",
-    "date": "2026-12-16",
+    "checked_at": "2026-12-17T06:58:28Z",
+    "date": "2026-12-17",
     "status": "overdue",
     "reason": "All statements are present, but the canary is older than its stated update interval.",
     "source_url": "https://cock.li/canary.asc.txt",
@@ -56,14 +56,14 @@
     "matched_count": 7,
     "expected_count": 7,
     "canary_date": "2026-12-04",
-    "age_days": 12,
+    "age_days": 13,
     "due_date": "2026-12-08",
-    "days_overdue": 8,
+    "days_overdue": 9,
     "signed": true,
     "text_sha256": "90accf15c12e7f732c42d6130cff7241b78b01dbd7c81e4e041ae6bf5444b074"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 3,
+  "total_checks": 4,
   "history": [
     {
       "date": "2026-12-14",
@@ -86,6 +86,15 @@
     {
       "date": "2026-12-16",
       "checked_at": "2026-12-16T12:10:11Z",
+      "status": "overdue",
+      "matched_count": 7,
+      "expected_count": 7,
+      "canary_date": "2026-12-04",
+      "missing": []
+    },
+    {
+      "date": "2026-12-17",
+      "checked_at": "2026-12-17T06:58:28Z",
       "status": "overdue",
       "matched_count": 7,
       "expected_count": 7,

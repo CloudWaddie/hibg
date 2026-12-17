@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-16T12:10:11Z",
-    "date": "2026-12-16",
+    "checked_at": "2026-12-17T06:58:28Z",
+    "date": "2026-12-17",
     "status": "overdue",
     "reason": "All statements are present, but the canary is older than its stated update interval.",
     "source_url": "https://write.as/canary.txt",
@@ -32,14 +32,14 @@
     "matched_count": 2,
     "expected_count": 2,
     "canary_date": "2026-06-04",
-    "age_days": 195,
+    "age_days": 196,
     "due_date": "2026-09-04",
-    "days_overdue": 103,
+    "days_overdue": 104,
     "signed": true,
     "text_sha256": "db5331b7372e83c758ede5cfb27fc04f446d3ccea1e174a9d0a0f0cad386751d"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 3,
+  "total_checks": 4,
   "history": [
     {
       "date": "2026-12-14",
@@ -62,6 +62,15 @@
     {
       "date": "2026-12-16",
       "checked_at": "2026-12-16T12:10:11Z",
+      "status": "overdue",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-06-04",
+      "missing": []
+    },
+    {
+      "date": "2026-12-17",
+      "checked_at": "2026-12-17T06:58:28Z",
       "status": "overdue",
       "matched_count": 2,
       "expected_count": 2,

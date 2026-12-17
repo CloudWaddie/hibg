@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-16T12:10:11Z",
-    "date": "2026-12-16",
+    "checked_at": "2026-12-17T06:58:28Z",
+    "date": "2026-12-17",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://download.whonix.org/developer-meta-files/canary/canary.txt",
@@ -40,14 +40,14 @@
     "matched_count": 4,
     "expected_count": 4,
     "canary_date": "2026-11-28",
-    "age_days": 18,
+    "age_days": 19,
     "due_date": "2026-12-26",
     "days_overdue": 0,
     "signed": false,
     "text_sha256": "5e4ec0230441505ebbffbc23f72ecbb44cf700eb403a4ab6775ce261230a8d01"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 3,
+  "total_checks": 4,
   "history": [
     {
       "date": "2026-12-14",
@@ -70,6 +70,15 @@
     {
       "date": "2026-12-16",
       "checked_at": "2026-12-16T12:10:11Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-11-28",
+      "missing": []
+    },
+    {
+      "date": "2026-12-17",
+      "checked_at": "2026-12-17T06:58:28Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

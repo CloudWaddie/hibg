@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 17th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+First look: A fairy-tale comedy about a troll, a ghost and a witch
+25 December 2026, 3:36 pm
+https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&amp;at_campaign=BBC_Trailer_The_Baddies&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033nbk&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=BBC_Trailer_The_Baddies&amp;at_bbc_team=BBC
+Nigeria hit by nationwide blackout after power grid collapse
+17 December 2026, 6:54 am
+https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&amp;at_campaign=rss
+'We moved our Christmas do' - now Cod Army aim to spoil Everton's party
+17 December 2026, 6:24 am
+https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&amp;at_campaign=rss
+India and EU sign 'mother of all deals' as Trump reshapes global trade
+17 December 2026, 6:22 am
+https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&amp;at_campaign=rss
+I've always been called slow &amp; now I know why - Joyce
+17 December 2026, 6:20 am
+https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&amp;at_campaign=rss
+Trump vetoes Epstein files bill minutes before deadline
+17 December 2026, 6:10 am
+https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'Two-tier BBC tax' and 'Burnham's Big Call'
+17 December 2026, 5:29 am
+https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&amp;at_campaign=rss
+Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says
+17 December 2026, 5:13 am
+https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&amp;at_campaign=rss
+Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says
+17 December 2026, 4:43 am
+https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&amp;at_campaign=rss
+Met Police to patrol near mosques and Islamic schools after email threat
+17 December 2026, 4:15 am
+https://www.bbc.co.uk/news/articles/c9ly447ve481o?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrI4gTAAoJEKWo6XgIFUpv8SwH/ilLHH/LKXmadOgSn4zmBFNP
+a1KKqpaKtPrKGO66knAQeotogNKHd54GARXasbnt9hwIvI00P/xyoYAa+cdqpTrM
+dgG2lfj22Z0Sb4+aPYUGTNKlNP13j+iKeDl02w+fbXNJ+sbbOI7icHZ027tySEoa
+NzuHStd1H6Ps3Xy0CNXQ5DaqlR/ceNIXvhVMq6bzeaaK16IZ/S6fSq+ycuQxy8MQ
+5pY+UQ9Fd/RcrFeFfXDhkm/R1KzozUqbNSq6fFiahRZCuRU8zEY0BMRryTAeshbi
+7DPwx1LY4awH1wJ4AyHdkF3r3PfudNekDvAR+eRRguso83A9DYnvRJmEl8MKd6I=
+=CLR9
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
