@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-17T06:58:28Z",
-    "date": "2026-12-17",
+    "checked_at": "2026-12-18T06:22:19Z",
+    "date": "2026-12-18",
     "status": "intact",
     "reason": "All 3 statements found word for word.",
     "source_url": "https://tuta.com/blog/transparency-report",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Wed, 16 Dec 2026 07:58:50 GMT",
+    "last_modified": "Thu, 17 Dec 2026 09:18:47 GMT",
     "statements": [
       {
         "text": "has never received any National Security Letters or FISA court orders",
@@ -36,14 +36,14 @@
     "matched_count": 3,
     "expected_count": 3,
     "canary_date": "2026-07-01",
-    "age_days": 169,
+    "age_days": 170,
     "due_date": "2026-12-31",
     "days_overdue": 0,
     "signed": false,
     "text_sha256": "31bfa3fed1e508621535804471ce86fd2c002a6508fb19160ea88d3456ff855e"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 4,
+  "total_checks": 5,
   "history": [
     {
       "date": "2026-12-14",
@@ -75,6 +75,15 @@
     {
       "date": "2026-12-17",
       "checked_at": "2026-12-17T06:58:28Z",
+      "status": "intact",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-07-01",
+      "missing": []
+    },
+    {
+      "date": "2026-12-18",
+      "checked_at": "2026-12-18T06:22:19Z",
       "status": "intact",
       "matched_count": 3,
       "expected_count": 3,

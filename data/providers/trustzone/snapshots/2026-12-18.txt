@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 18th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+A fairy-tale comedy about a troll, a ghost and a witch
+25 December 2026, 3:36 pm
+https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&amp;at_campaign=BBC_Trailer_The_Baddies&amp;at_medium=display_ad&amp;at_campaign_type=owned&amp;at_nation=NET&amp;at_audience_id=SS&amp;at_product=iplayer&amp;at_brand=m0033nbk&amp;at_ptr_name=bbc&amp;at_ptr_type=media&amp;at_format=image&amp;at_objective=consumption&amp;at_link_title=BBC_Trailer_The_Baddies&amp;at_bbc_team=BBC
+Drivers risking lives for online views at illegal street races and car meets, police warn
+18 December 2026, 6:04 am
+https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&amp;at_campaign=rss
+'Judge me on the cost of living' says Burnham
+18 December 2026, 6:00 am
+https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&amp;at_campaign=rss
+'Consensual' path to reforming House of Lords exists, PM tells BBC
+18 December 2026, 6:00 am
+https://www.bbc.co.uk/news/articles/c9p8334mr34mo?at_medium=RSS&amp;at_campaign=rss
+Trump says he has 'nothing to hide' after Congress overrides Epstein files veto
+18 December 2026, 5:44 am
+https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'End of the peer show' and 'The King Lords it over PM'
+18 December 2026, 5:31 am
+https://www.bbc.co.uk/news/articles/cq9vww0y23lwo?at_medium=RSS&amp;at_campaign=rss
+Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says
+18 December 2026, 5:18 am
+https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&amp;at_campaign=rss
+Anthropic unveils hundreds of potential biological AI discoveries
+18 December 2026, 3:17 am
+https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&amp;at_campaign=rss
+Luigi Mangione faces up to life in prison at Friday sentencing
+18 December 2026, 3:13 am
+https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&amp;at_campaign=rss
+Analysis: Trump faces onslaught from Congress in preview of what's to come
+18 December 2026, 2:38 am
+https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrJNEdAAoJEKWo6XgIFUpvYEgH/j5ycOkCclqgzgvFK694Uw16
+aUZZzGYzKYdO8bsnhEuY0NMEayvtQ1+ZTWvoBaadupjjAF3uHXjJMVNGkej8eG7l
+JQhOcQJS34O/cd6GDs456XYzbweGvwWV1LushR6dmEHKEDMAAApm3MKeC/PsA5X9
+hmy4Y8uZZXIfo2+ZREvHKaVfWDH+seCEj3CSxtoNYviVW3SzV1VQqSjWM7YbFlga
+PAbb5XxcxmYBlH/eGXgWXmIKh+x1IrwXqB8zeFeZPLxcU2CMKTgcJO2BYza8lrPE
+m0qDwSMIEUOKWE9tu7x6MjXoKA6PcheWbitjycFcKzZriq7hBZWcTn8OnaFsnBo=
+=/F0Y
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt

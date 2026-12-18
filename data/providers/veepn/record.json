@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-17T06:58:28Z",
-    "date": "2026-12-17",
+    "checked_at": "2026-12-18T06:22:19Z",
+    "date": "2026-12-18",
     "status": "intact",
     "reason": "All 3 statements found word for word.",
     "source_url": "https://veepn.com/warrant-canary/",
@@ -43,7 +43,7 @@
     "text_sha256": "edee200b624ab4f807443897706d7a533b99de02e2897d2f54b1b8d397ce3814"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 4,
+  "total_checks": 5,
   "history": [
     {
       "date": "2026-12-14",
@@ -75,6 +75,15 @@
     {
       "date": "2026-12-17",
       "checked_at": "2026-12-17T06:58:28Z",
+      "status": "intact",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026",
+      "missing": []
+    },
+    {
+      "date": "2026-12-18",
+      "checked_at": "2026-12-18T06:22:19Z",
       "status": "intact",
       "matched_count": 3,
       "expected_count": 3,
