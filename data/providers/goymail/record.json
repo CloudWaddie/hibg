@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-18T06:22:19Z",
-    "date": "2026-12-18",
+    "checked_at": "2026-12-19T06:00:03Z",
+    "date": "2026-12-19",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
     "source_url": "https://intrude.rs/canary.txt",
@@ -48,14 +48,14 @@
     "matched_count": 6,
     "expected_count": 6,
     "canary_date": "2026-06-05",
-    "age_days": 196,
+    "age_days": 197,
     "due_date": "2027-01-05",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "881c0d4255c09e6085d6753fbbc968452f2aa584694fb7598b04e86d411aab3f"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 5,
+  "total_checks": 6,
   "history": [
     {
       "date": "2026-12-14",
@@ -96,6 +96,15 @@
     {
       "date": "2026-12-18",
       "checked_at": "2026-12-18T06:22:19Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-06-05",
+      "missing": []
+    },
+    {
+      "date": "2026-12-19",
+      "checked_at": "2026-12-19T06:00:03Z",
       "status": "intact",
       "matched_count": 6,
       "expected_count": 6,

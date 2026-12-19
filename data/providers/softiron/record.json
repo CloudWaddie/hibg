@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-18T06:22:19Z",
-    "date": "2026-12-18",
+    "checked_at": "2026-12-19T06:00:03Z",
+    "date": "2026-12-19",
     "status": "intact",
     "reason": "All 2 statements found word for word.",
     "source_url": "https://softiron.com/warrant-canary/",
@@ -32,14 +32,14 @@
     "matched_count": 2,
     "expected_count": 2,
     "canary_date": "2026-12-01",
-    "age_days": 17,
+    "age_days": 18,
     "due_date": "2027-03-03",
     "days_overdue": 0,
     "signed": false,
     "text_sha256": "e7b3dc297471176a45a6954680540c41f01448711dde0be0a028469e98ea0775"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 5,
+  "total_checks": 6,
   "history": [
     {
       "date": "2026-12-14",
@@ -80,6 +80,15 @@
     {
       "date": "2026-12-18",
       "checked_at": "2026-12-18T06:22:19Z",
+      "status": "intact",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-12-01",
+      "missing": []
+    },
+    {
+      "date": "2026-12-19",
+      "checked_at": "2026-12-19T06:00:03Z",
       "status": "intact",
       "matched_count": 2,
       "expected_count": 2,

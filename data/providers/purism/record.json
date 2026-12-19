@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-18T06:22:19Z",
-    "date": "2026-12-18",
+    "checked_at": "2026-12-19T06:00:03Z",
+    "date": "2026-12-19",
     "status": "intact",
     "reason": "All 1 statements found word for word.",
     "source_url": "https://puri.sm/warrant-canary/",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Thu, 17 Dec 2026 06:53:21 GMT",
+    "last_modified": "Fri, 18 Dec 2026 20:08:17 GMT",
     "statements": [
       {
         "text": "Purism has not been served with a secret government subpoena in any of its hardware, its software, or its services",
@@ -28,14 +28,14 @@
     "matched_count": 1,
     "expected_count": 1,
     "canary_date": "2026-10-01",
-    "age_days": 78,
+    "age_days": 79,
     "due_date": "2027-01-01",
     "days_overdue": 0,
     "signed": false,
     "text_sha256": "903624c10f181a017c92bb7c890a21d549ac5c847f9d5c57e635030f7b7b0d13"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 5,
+  "total_checks": 6,
   "history": [
     {
       "date": "2026-12-14",
@@ -76,6 +76,15 @@
     {
       "date": "2026-12-18",
       "checked_at": "2026-12-18T06:22:19Z",
+      "status": "intact",
+      "matched_count": 1,
+      "expected_count": 1,
+      "canary_date": "2026-10-01",
+      "missing": []
+    },
+    {
+      "date": "2026-12-19",
+      "checked_at": "2026-12-19T06:00:03Z",
       "status": "intact",
       "matched_count": 1,
       "expected_count": 1,

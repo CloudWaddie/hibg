@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-18T06:22:19Z",
-    "date": "2026-12-18",
+    "checked_at": "2026-12-19T06:00:03Z",
+    "date": "2026-12-19",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://www.ivpn.net/resources/canary.txt",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Fri, 04 Dec 2026 13:06:41 GMT",
+    "last_modified": "Fri, 18 Dec 2026 19:06:05 GMT",
     "statements": [
       {
         "text": "no warrants have ever been served to IVPN or IVPN employees",
@@ -40,14 +40,14 @@
     "matched_count": 4,
     "expected_count": 4,
     "canary_date": "2026-12-01",
-    "age_days": 17,
+    "age_days": 18,
     "due_date": "2027-01-01",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "464301e342acb6041ea21b62a094c60d4405bceed7edcfdaf4fe744897e1de19"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 5,
+  "total_checks": 6,
   "history": [
     {
       "date": "2026-12-14",
@@ -88,6 +88,15 @@
     {
       "date": "2026-12-18",
       "checked_at": "2026-12-18T06:22:19Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-12-01",
+      "missing": []
+    },
+    {
+      "date": "2026-12-19",
+      "checked_at": "2026-12-19T06:00:03Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

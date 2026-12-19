@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-18T06:22:19Z",
-    "date": "2026-12-18",
+    "checked_at": "2026-12-19T06:00:03Z",
+    "date": "2026-12-19",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://www.rsync.net/resources/notices/canary.txt",
@@ -44,14 +44,14 @@
     "matched_count": 4,
     "expected_count": 4,
     "canary_date": "2026-12-14",
-    "age_days": 4,
+    "age_days": 5,
     "due_date": "2026-12-21",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "a8567d1ee190e9f3cffd45b5c760974caac57981496ae6d792adfbca14008dfc"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 5,
+  "total_checks": 6,
   "history": [
     {
       "date": "2026-12-14",
@@ -92,6 +92,15 @@
     {
       "date": "2026-12-18",
       "checked_at": "2026-12-18T06:22:19Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-12-14",
+      "missing": []
+    },
+    {
+      "date": "2026-12-19",
+      "checked_at": "2026-12-19T06:00:03Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

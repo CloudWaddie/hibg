@@ -11,8 +11,8 @@
     "date_source": "pgp_signature"
   },
   "latest": {
-    "checked_at": "2026-12-18T06:22:19Z",
-    "date": "2026-12-18",
+    "checked_at": "2026-12-19T06:00:03Z",
+    "date": "2026-12-19",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://riseup.net/en/canary",
@@ -40,14 +40,14 @@
     "matched_count": 4,
     "expected_count": 4,
     "canary_date": "2026-11-03",
-    "age_days": 45,
+    "age_days": 46,
     "due_date": "2027-02-03",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "e7f3c4a1162550e86e1dff48ab9b78776b60ea14e6f0b47befee0bcd7760d2db"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 5,
+  "total_checks": 6,
   "history": [
     {
       "date": "2026-12-14",
@@ -88,6 +88,15 @@
     {
       "date": "2026-12-18",
       "checked_at": "2026-12-18T06:22:19Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-11-03",
+      "missing": []
+    },
+    {
+      "date": "2026-12-19",
+      "checked_at": "2026-12-19T06:00:03Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 19th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Churchill's last surviving female spy tells how she smuggled secrets past the Nazis
+19 December 2026, 5:57 am
+https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'Museum state' and 'In the bleak Mid-Windsor'
+19 December 2026, 5:20 am
+https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&amp;at_campaign=rss
+Ukraine strikes Russian bridge to Crimea, Russia says
+19 December 2026, 5:13 am
+https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss
+Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'
+19 December 2026, 4:28 am
+https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&amp;at_campaign=rss
+Release of new Epstein files face uncertain path even with new law, legal experts say
+19 December 2026, 3:33 am
+https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&amp;at_campaign=rss
+Japan approves major defence spending boost in response to 'strong sense of crisis'
+19 December 2026, 3:10 am
+https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&amp;at_campaign=rss
+Cambridge chancellor denies misconduct towards students after university investigation
+19 December 2026, 3:02 am
+https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&amp;at_campaign=rss
+How Tulum's 'barefoot-luxury' tourism boom went bust
+19 December 2026, 1:58 am
+https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&amp;at_campaign=rss
+'Check on your mates' - the parents calling for change after their son died on a night out
+19 December 2026, 1:46 am
+https://www.bbc.co.uk/news/articles/cm702pred2k3o?at_medium=RSS&amp;at_campaign=rss
+I make unsettling, spiky outfits out of the tools I used as a child labourer
+19 December 2026, 1:13 am
+https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrJh1jAAoJEKWo6XgIFUpvpNAIALigc0U3JwTCOgzSQ21jJM0D
+AZ/oev4v4CRDb9OP/mAY3fGa9tXxcn4HgZtTvzC/M1QKsaf+2xZJFVCJyNGGm9jn
+ZpIg6eG1iwL0wMaDESLpIGSWOwh2PgMOyD+YkyaPMDsldTxYTis1Fqg7Lmf9JNxI
+HRmgzLeHlagEPR7st7WQ2Y7dmD8LhRndT0UiXkyMJ4rbzMA11mff/ccYgmFDCipo
+NVWYBE36ZeZWkzCj0KabBma3R1nV0l//eiH7J3Thl3LO1/jIxBliw5f8a50UfHGD
+ykd6PRIphXPkuEY88im66aqw1P0C5dZvEfr2QJwVGiRLLQGCgNCUw0AZqlimMnM=
+=AWK5
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
