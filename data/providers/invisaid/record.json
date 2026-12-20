@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-19T06:00:03Z",
-    "date": "2026-12-19",
+    "checked_at": "2026-12-20T05:58:22Z",
+    "date": "2026-12-20",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://invisaid.com/canary.txt",
@@ -40,14 +40,14 @@
     "matched_count": 4,
     "expected_count": 4,
     "canary_date": "2026-11-26",
-    "age_days": 23,
+    "age_days": 24,
     "due_date": "2027-03-06",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "473444616dfc8865de1284f245b5f756374d4c4da6a3bcd48a4db7669822a0a9"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 6,
+  "total_checks": 7,
   "history": [
     {
       "date": "2026-12-14",
@@ -97,6 +97,15 @@
     {
       "date": "2026-12-19",
       "checked_at": "2026-12-19T06:00:03Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-11-26",
+      "missing": []
+    },
+    {
+      "date": "2026-12-20",
+      "checked_at": "2026-12-20T05:58:22Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

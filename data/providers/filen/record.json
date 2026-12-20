@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-19T06:00:03Z",
-    "date": "2026-12-19",
+    "checked_at": "2026-12-20T05:58:22Z",
+    "date": "2026-12-20",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
     "source_url": "https://filen.io/warrant-canary",
@@ -54,14 +54,14 @@
     "matched_count": 6,
     "expected_count": 6,
     "canary_date": "2026-12-17",
-    "age_days": 2,
+    "age_days": 3,
     "due_date": "2026-12-24",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "95013555355197a99766bc99dee938d6aa5c751374f23e548c26e0a978dffcb6"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 6,
+  "total_checks": 7,
   "history": [
     {
       "date": "2026-12-14",
@@ -111,6 +111,15 @@
     {
       "date": "2026-12-19",
       "checked_at": "2026-12-19T06:00:03Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-12-17",
+      "missing": []
+    },
+    {
+      "date": "2026-12-20",
+      "checked_at": "2026-12-20T05:58:22Z",
       "status": "intact",
       "matched_count": 6,
       "expected_count": 6,

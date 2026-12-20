@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 20th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Dozens injured as Israel anti-government protests turn violent
+20 December 2026, 5:48 am
+https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'Labour's civil war over King' and 'The greatest gift of all'
+20 December 2026, 5:37 am
+https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&amp;at_campaign=rss
+Vance calls out hecklers as he's booed at conservative conference
+20 December 2026, 4:15 am
+https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&amp;at_campaign=rss
+When is the 2026 winter solstice, and what does it mean?
+20 December 2026, 3:20 am
+https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&amp;at_campaign=rss
+Serbia seeks international help to investigate factory explosion
+20 December 2026, 2:00 am
+https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss
+Hiking boom draws more Kenyans to the mountains despite safety concerns
+20 December 2026, 1:15 am
+https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&amp;at_campaign=rss
+Jack Lowden would have made a tremendous Bond, says Slow Horses author
+20 December 2026, 1:06 am
+https://www.bbc.co.uk/news/articles/c623j3r4g120o?at_medium=RSS&amp;at_campaign=rss
+Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'
+20 December 2026, 12:51 am
+https://www.bbc.co.uk/news/articles/cq702dgxz9wdo?at_medium=RSS&amp;at_campaign=rss
+This family share a home with young offenders - and say it's tougher than regular prison
+20 December 2026, 12:49 am
+https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&amp;at_campaign=rss
+I asked an AI bot to make my phone calls. Here's what happened
+20 December 2026, 12:40 am
+https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrJ25/AAoJEKWo6XgIFUpvFnEH/RqLShYoOYCJ44Y0nOkhTfcE
+QnFDjl4QJgmAKDCpYufffHN/Nrz5aaqs+j1LaMZoqSs7vHnFhiEeAXT54iw+5mti
+rrgZmDXP4U1E/a0yKbSzyOYJb2iQILyeIwyEhubpaRoTYj/xAmPH5n17OcI67bLt
+E7wI56BvzsXv2UUdoYcTEA5wgoPgJyLi4RZHvItRFudhL/jMRndMPp69yWI5+RRG
+MWLV2Ikva3ICVinT2kOSGeiFEPgn35h+9s7qc7Ab62oPvmnDq+mCSwz2IgDwaMil
+G1+1fO4xy4w/Rxz+dHRnjrHQwiXFr6IKsHp6xJIW5SwGDwAqccUmnOR32vRsNlk=
+=5fOr
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
