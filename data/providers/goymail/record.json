@@ -11,51 +11,51 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-20T05:58:22Z",
-    "date": "2026-12-20",
-    "status": "intact",
-    "reason": "All 6 statements found word for word.",
+    "checked_at": "2026-12-21T07:00:24Z",
+    "date": "2026-12-21",
+    "status": "unreachable",
+    "reason": "[Errno -3] Temporary failure in name resolution",
     "source_url": "https://intrude.rs/canary.txt",
-    "http_status": 200,
+    "http_status": 0,
     "fetch_method": "direct",
-    "last_modified": "Tue, 05 May 2026 17:04:54 GMT",
+    "last_modified": null,
     "statements": [
       {
         "text": "We have NOT received any National Security Letters, FISA orders, or equivalent secret intelligence or surveillance orders from any jurisdiction.",
-        "state": "present"
+        "state": "unknown"
       },
       {
         "text": "We have NOT been required to place any backdoors, weaknesses, or covert access mechanisms into our systems by any government or authority.",
-        "state": "present"
+        "state": "unknown"
       },
       {
         "text": "We have NOT been subject to any gag orders, secrecy notices, or non-disclosure obligations that prevent us from informing users of legal demands.",
-        "state": "present"
+        "state": "unknown"
       },
       {
         "text": "We have NOT handed over user data, metadata, encryption keys, or access credentials to any government, intelligence agency, or third party.",
-        "state": "present"
+        "state": "unknown"
       },
       {
         "text": "We have NOT been compelled to modify, sabotage, or undermine the security or privacy of our service by any authority, court, or law enforcement body.",
-        "state": "present"
+        "state": "unknown"
       },
       {
         "text": "No sealed, secret, or classified court orders - from any country - have been served to GoyMail or its operators.",
-        "state": "present"
+        "state": "unknown"
       }
     ],
-    "matched_count": 6,
+    "matched_count": 0,
     "expected_count": 6,
-    "canary_date": "2026-06-05",
-    "age_days": 198,
-    "due_date": "2027-01-05",
-    "days_overdue": 0,
-    "signed": true,
-    "text_sha256": "881c0d4255c09e6085d6753fbbc968452f2aa584694fb7598b04e86d411aab3f"
+    "canary_date": null,
+    "age_days": null,
+    "due_date": null,
+    "days_overdue": null,
+    "signed": null,
+    "text_sha256": null
   },
   "first_checked": "2026-12-14",
-  "total_checks": 7,
+  "total_checks": 8,
   "history": [
     {
       "date": "2026-12-14",
@@ -118,6 +118,15 @@
       "matched_count": 6,
       "expected_count": 6,
       "canary_date": "2026-06-05",
+      "missing": []
+    },
+    {
+      "date": "2026-12-21",
+      "checked_at": "2026-12-21T07:00:24Z",
+      "status": "unreachable",
+      "matched_count": 0,
+      "expected_count": 6,
+      "canary_date": null,
       "missing": []
     }
   ]

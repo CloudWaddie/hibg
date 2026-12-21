@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 21st December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says
+21 December 2026, 6:32 am
+https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&amp;at_campaign=rss
+Professional &amp; disciplined England is just what was needed - Agnew
+21 December 2026, 6:23 am
+https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&amp;at_campaign=rss
+Joanne Young says she will look ex-husband in the eye at sentencing over abuse
+21 December 2026, 6:16 am
+https://www.bbc.co.uk/news/articles/c6g7l7g5vgm7o?at_medium=RSS&amp;at_campaign=rss
+Watch: A look back at Frankie Valli's life and biggest hits
+21 December 2026, 5:41 am
+https://www.bbc.co.uk/news/videos/c9144zv6ej3xo?at_medium=RSS&amp;at_campaign=rss
+Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92
+21 December 2026, 5:35 am
+https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss
+European investigators to arrive in Serbia to help establish cause of deadly explosion
+21 December 2026, 5:14 am
+https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&amp;at_campaign=rss
+China detains 60 people in diseased pork scandal
+21 December 2026, 5:06 am
+https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&amp;at_campaign=rss
+Frankie Valli: The Four Seasons falsetto star who rose to the top
+21 December 2026, 4:50 am
+https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&amp;at_campaign=rss
+Former Australian councillor acquitted of stepfather's murder
+21 December 2026, 4:30 am
+https://www.bbc.co.uk/news/articles/ckpqqj1857j3o?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'
+21 December 2026, 4:01 am
+https://www.bbc.co.uk/news/articles/c699904zmj8vo?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrKM6JAAoJEKWo6XgIFUpvRrEH/2wWMAR0s5lnTJvhZbJIshuJ
+zhilO1UfIv3UNZ5cWMqqWteefeBNSjUEEh2RdCingQZ5V2qpy/NvmQ/9fUVW3qv/
+oSxjcSJZ4+OdzYa0dj7BiTUlCbgowXkY4Niz8VtWrGAF5BSiqnLrXoxKDY0Xt5JF
+M3TCiddu+xYcjOT0CGYsdL/nn5lwO3n4o7NKbZuyRNMkFTJDyIErdyDmVXOzeP0N
+OIZeBBmbxxSpztvKdX4REjxfNWn4ya0Zq7DBVsOS1hqbne/EvRcnf9u0GpiONqqF
+MI45WyQhxhiKI0DSBu8lBgh2kR/BROXZ5DABhN39h4Lv7BQdEZuBJwitXFGY6oY=
+=iAbp
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
