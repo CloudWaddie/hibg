@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-21T07:00:24Z",
-    "date": "2026-12-21",
+    "checked_at": "2026-12-22T07:25:16Z",
+    "date": "2026-12-22",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://download.whonix.org/developer-meta-files/canary/canary.txt",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Sat, 28 Nov 2026 15:07:25 GMT",
+    "last_modified": "Mon, 21 Dec 2026 18:51:08 GMT",
     "statements": [
       {
         "text": "has never added any backdoor to any artifact",
@@ -39,15 +39,15 @@
     ],
     "matched_count": 4,
     "expected_count": 4,
-    "canary_date": "2026-11-28",
-    "age_days": 23,
-    "due_date": "2026-12-26",
+    "canary_date": "2026-12-21",
+    "age_days": 1,
+    "due_date": "2027-01-18",
     "days_overdue": 0,
     "signed": false,
     "text_sha256": "5e4ec0230441505ebbffbc23f72ecbb44cf700eb403a4ab6775ce261230a8d01"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 8,
+  "total_checks": 9,
   "history": [
     {
       "date": "2026-12-14",
@@ -119,6 +119,15 @@
       "matched_count": 4,
       "expected_count": 4,
       "canary_date": "2026-11-28",
+      "missing": []
+    },
+    {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T07:25:16Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-12-21",
       "missing": []
     }
   ]

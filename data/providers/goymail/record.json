@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-21T07:00:24Z",
-    "date": "2026-12-21",
+    "checked_at": "2026-12-22T07:25:16Z",
+    "date": "2026-12-22",
     "status": "unreachable",
     "reason": "[Errno -3] Temporary failure in name resolution",
     "source_url": "https://intrude.rs/canary.txt",
@@ -55,7 +55,7 @@
     "text_sha256": null
   },
   "first_checked": "2026-12-14",
-  "total_checks": 8,
+  "total_checks": 9,
   "history": [
     {
       "date": "2026-12-14",
@@ -123,6 +123,15 @@
     {
       "date": "2026-12-21",
       "checked_at": "2026-12-21T07:00:24Z",
+      "status": "unreachable",
+      "matched_count": 0,
+      "expected_count": 6,
+      "canary_date": null,
+      "missing": []
+    },
+    {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T07:25:16Z",
       "status": "unreachable",
       "matched_count": 0,
       "expected_count": 6,

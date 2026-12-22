@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-21T07:00:24Z",
-    "date": "2026-12-21",
+    "checked_at": "2026-12-22T07:25:16Z",
+    "date": "2026-12-22",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://www.rsync.net/resources/notices/canary.txt",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Mon, 14 Dec 2026 20:59:07 GMT",
+    "last_modified": "Mon, 21 Dec 2026 17:33:43 GMT",
     "statements": [
       {
         "text": "Silicon Valley: (none)",
@@ -43,15 +43,15 @@
     ],
     "matched_count": 4,
     "expected_count": 4,
-    "canary_date": "2026-12-14",
-    "age_days": 7,
-    "due_date": "2026-12-21",
+    "canary_date": "2026-12-21",
+    "age_days": 1,
+    "due_date": "2026-12-28",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "a8567d1ee190e9f3cffd45b5c760974caac57981496ae6d792adfbca14008dfc"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 8,
+  "total_checks": 9,
   "history": [
     {
       "date": "2026-12-14",
@@ -123,6 +123,15 @@
       "matched_count": 4,
       "expected_count": 4,
       "canary_date": "2026-12-14",
+      "missing": []
+    },
+    {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T07:25:16Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-12-21",
       "missing": []
     }
   ]

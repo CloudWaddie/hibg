@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-21T07:00:24Z",
-    "date": "2026-12-21",
+    "checked_at": "2026-12-22T07:25:16Z",
+    "date": "2026-12-22",
     "status": "intact",
     "reason": "All 5 statements found word for word.",
     "source_url": "https://cryptostorm.is/canary.txt",
@@ -44,14 +44,14 @@
     "matched_count": 5,
     "expected_count": 5,
     "canary_date": "2026-10-01",
-    "age_days": 81,
+    "age_days": 82,
     "due_date": "2027-01-01",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "58bd4cb2810fd6d3683f2c5faea72bb2261cd72e1a22f00ba5e442234c15e274"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 8,
+  "total_checks": 9,
   "history": [
     {
       "date": "2026-12-14",
@@ -119,6 +119,15 @@
     {
       "date": "2026-12-21",
       "checked_at": "2026-12-21T07:00:24Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-10-01",
+      "missing": []
+    },
+    {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T07:25:16Z",
       "status": "intact",
       "matched_count": 5,
       "expected_count": 5,

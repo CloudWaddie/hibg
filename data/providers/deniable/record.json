@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-21T07:00:24Z",
-    "date": "2026-12-21",
+    "checked_at": "2026-12-22T07:25:16Z",
+    "date": "2026-12-22",
     "status": "intact",
     "reason": "All 5 statements found word for word.",
     "source_url": "https://www.deniable.io/warrant-canary",
@@ -49,14 +49,14 @@
     "matched_count": 5,
     "expected_count": 5,
     "canary_date": "2026-12-01",
-    "age_days": 20,
+    "age_days": 21,
     "due_date": "2027-01-01",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "48866bd13a2946c902ee0f98de02ab91ae9052690a3baeac0bc68f1b30a2a129"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 8,
+  "total_checks": 9,
   "history": [
     {
       "date": "2026-12-14",
@@ -124,6 +124,15 @@
     {
       "date": "2026-12-21",
       "checked_at": "2026-12-21T07:00:24Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-12-01",
+      "missing": []
+    },
+    {
+      "date": "2026-12-22",
+      "checked_at": "2026-12-22T07:25:16Z",
       "status": "intact",
       "matched_count": 5,
       "expected_count": 5,
