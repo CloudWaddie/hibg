@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 23rd December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'
+23 December 2026, 6:49 am
+https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&amp;at_campaign=rss
+No immediate plan for further military action in Iran, says Trump after Eisenkot meeting
+23 December 2026, 6:15 am
+https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss
+Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting
+23 December 2026, 6:08 am
+https://www.bbc.co.uk/news/articles/cq1j6j01yn0po?at_medium=RSS&amp;at_campaign=rss
+Mistletoe claims world record for its super-sized genome
+23 December 2026, 6:00 am
+https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&amp;at_campaign=rss
+Dirty Harry to Million Dollar Baby: Watch the highlights of Clint Eastwood's Hollywood career
+23 December 2026, 5:21 am
+https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&amp;at_campaign=rss
+'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96
+23 December 2026, 4:51 am
+https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss
+Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out
+23 December 2026, 4:11 am
+https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&amp;at_campaign=rss
+Lily Collins hints Emily in Paris could return after final series
+23 December 2026, 4:06 am
+https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&amp;at_campaign=rss
+Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire
+23 December 2026, 3:54 am
+https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss
+Severe weather threatens busy US holiday travel
+23 December 2026, 3:45 am
+https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrK3DtAAoJEKWo6XgIFUpvv14IAIDobE+erqHF7e0qAjzvClBJ
+2nEYQ196R+iTTJaAtaW2CseHvc05N6RqWNJOLSnLWTGaqYzNxmODnhcx5CWiyUzj
+uBN8uRwor8kUNXiMA+LNtmPHRvAJIzFZGKW66g4V8JN+kv7UWHZyVnCPk08q4Sdp
+RHhX29v4wIvyxkFRN4bjs2EruFrMaROLSC0zTsyurPcbzEG2hVZlXQa5P3FWS333
+SLifuA0kTg8L8REgPwbhIzePIXmXcOHOTDWtUsORfW/DO5LV1pdMVLr6w2sK6dSR
+XxQ9qhuFzhkVNlFYTIdQR6DnY41plscF0n7iwq23uGASW5uY3X0nHcTR8SqSjFM=
+=Kh3Y
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt

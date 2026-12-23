@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-22T07:25:16Z",
-    "date": "2026-12-22",
+    "checked_at": "2026-12-23T06:57:49Z",
+    "date": "2026-12-23",
     "status": "lapsed",
     "reason": "All statements are present, but the canary is more than a year past its stated update interval.",
     "source_url": "https://www.slickvpn.com/warrant-canary/",
@@ -44,14 +44,14 @@
     "matched_count": 5,
     "expected_count": 5,
     "canary_date": "2016-05-06",
-    "age_days": 3882,
+    "age_days": 3883,
     "due_date": "2016-05-20",
-    "days_overdue": 3868,
+    "days_overdue": 3869,
     "signed": true,
     "text_sha256": "9624619422cf7fc832e79bd2c227d140d262031461a0321f9d9383dc0f5e7c74"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 9,
+  "total_checks": 10,
   "history": [
     {
       "date": "2026-12-14",
@@ -128,6 +128,15 @@
     {
       "date": "2026-12-22",
       "checked_at": "2026-12-22T07:25:16Z",
+      "status": "lapsed",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2016-05-06",
+      "missing": []
+    },
+    {
+      "date": "2026-12-23",
+      "checked_at": "2026-12-23T06:57:49Z",
       "status": "lapsed",
       "matched_count": 5,
       "expected_count": 5,
