@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 24th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment
+24 December 2026, 7:09 am
+https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss
+Premier League cult heroes - tell us your stories
+24 December 2026, 6:20 am
+https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&amp;at_campaign=rss
+Are female athletes being left behind in battle for brand power?
+24 December 2026, 6:15 am
+https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&amp;at_campaign=rss
+Are female athletes being left behind in battle for brand power?
+24 December 2026, 6:15 am
+https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&amp;at_campaign=rss
+&pound;50k reward offered in hunt for ex-minister's stolen medals
+24 December 2026, 6:08 am
+https://www.bbc.co.uk/news/articles/cv5yy3y80l40o?at_medium=RSS&amp;at_campaign=rss
+Grotto believed to be birthplace of Jesus gets first makeover for 600 years
+24 December 2026, 6:01 am
+https://www.bbc.co.uk/news/articles/c5744lpv293jo?at_medium=RSS&amp;at_campaign=rss
+One in four Church of England senior bishop posts vacant at Christmas
+24 December 2026, 6:00 am
+https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&amp;at_campaign=rss
+US and China agree to extend trade truce by six months
+24 December 2026, 4:50 am
+https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss
+The Papers:  'A fistful of memories and 'Have more babies'
+24 December 2026, 4:18 am
+https://www.bbc.co.uk/news/articles/cm1jjr0825w9o?at_medium=RSS&amp;at_campaign=rss
+Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase
+24 December 2026, 4:06 am
+https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrLMXUAAoJEKWo6XgIFUpvOdYH/j4uifg18FOXI8CkOKtTeVSs
+IYbtRUxWOE85Hs3QknZmC4uPaa9BXm0srCpdOSBG/VihqDDx+GP2MSInrcnL+IgF
+h4GW77JjhYR/LglAMirOowFUgUygqRBvzkJSGGFL0OtlmIRzz9gzAPaRbdMPsf7T
+/EQbW7H+aW3Rh4D59guGCUf/Hjhr/3KZkGuu/wBTwvKWLxkQSYqzyoaFdRad1u0B
+cfRoFj/61gDxA0/YVf6TsnfA6ciYsR607UGs9GILGEqwiEAiq5/+4IzDkizuJjBC
+hun9oQ6skG1NLdKwSn5E5aZUSGckeOes7NqG/lAsRpWTni0sbrEfrF3tBtwPIcU=
+=Xlia
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt

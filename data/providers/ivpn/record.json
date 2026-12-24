@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-23T06:57:49Z",
-    "date": "2026-12-23",
+    "checked_at": "2026-12-24T07:12:20Z",
+    "date": "2026-12-24",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://www.ivpn.net/resources/canary.txt",
@@ -40,14 +40,14 @@
     "matched_count": 4,
     "expected_count": 4,
     "canary_date": "2026-12-01",
-    "age_days": 22,
+    "age_days": 23,
     "due_date": "2027-01-01",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "464301e342acb6041ea21b62a094c60d4405bceed7edcfdaf4fe744897e1de19"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 10,
+  "total_checks": 11,
   "history": [
     {
       "date": "2026-12-14",
@@ -133,6 +133,15 @@
     {
       "date": "2026-12-23",
       "checked_at": "2026-12-23T06:57:49Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": "2026-12-01",
+      "missing": []
+    },
+    {
+      "date": "2026-12-24",
+      "checked_at": "2026-12-24T07:12:20Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,
