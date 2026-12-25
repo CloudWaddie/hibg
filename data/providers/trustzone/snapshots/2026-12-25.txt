@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 25th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins
+25 December 2026, 6:03 am
+https://www.bbc.co.uk/news/videos/cq077n740p29o?at_medium=RSS&amp;at_campaign=rss
+Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds
+25 December 2026, 5:56 am
+https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss
+A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica
+25 December 2026, 2:05 am
+https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&amp;at_campaign=rss
+Royal Family to attend traditional service at Sandringham
+25 December 2026, 1:59 am
+https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&amp;at_campaign=rss
+Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?
+25 December 2026, 1:25 am
+https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&amp;at_campaign=rss
+Storms bring flight chaos and flood warnings to US
+25 December 2026, 1:21 am
+https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss
+How do I see a doctor at Christmas and which shops are open Boxing Day? Your guide to Christmas
+25 December 2026, 12:27 am
+https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&amp;at_campaign=rss
+As Bangladesh's ousted leader says she'll return any minute, people fear violence
+25 December 2026, 12:22 am
+https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&amp;at_campaign=rss
+What it's like to work the Christmas shift - by those on the NHS front line
+25 December 2026, 12:06 am
+https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&amp;at_campaign=rss
+Why the world's seemingly unshakeable powers may be more fragile than they look
+25 December 2026, 12:02 am
+https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrLhubAAoJEKWo6XgIFUpv8NsIAKrK3dXtliZqBthO/P1wuZJj
+HJ5MDchssPaXFzs+yxS88hD2g+3Z3rB4uKx3zNs1hxOMd7kiCrtW0IUPtZdOv+TH
+MB7cqsFjF/hhFiYErkJol7vkzJLlTdu9DbC+m9LMPnpJLdAVYTcze7BrFmw3QYIF
+PV66IvTXoUOYUNL2MUwIu4pGsUWQt24htcC7PfY0b0h39VRAwm+j1ipfuiwxB5m4
+q9HAeNjHcJVUTJuHJwCtjOZhK/4Fi+audogAS3B33/i9CO+eI8NtMbK+2WvvV4rj
+D5Tz8s+a/MJ2VgsJtOoKhpZJ/3wK4GnuCTAz4eUoJwmcYw4bzhv/BUmPAzbzLOA=
+=fdKa
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
