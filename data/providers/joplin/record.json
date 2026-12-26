@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-25T07:30:34Z",
-    "date": "2026-12-25",
+    "checked_at": "2026-12-26T07:04:07Z",
+    "date": "2026-12-26",
     "status": "intact",
     "reason": "All 5 statements found word for word.",
     "source_url": "https://raw.githubusercontent.com/laurent22/joplin/dev/readme/canary.txt",
@@ -44,14 +44,14 @@
     "matched_count": 5,
     "expected_count": 5,
     "canary_date": "2026-10-19",
-    "age_days": 67,
+    "age_days": 68,
     "due_date": "2026-12-19",
-    "days_overdue": 6,
+    "days_overdue": 7,
     "signed": true,
     "text_sha256": "0e47193020c114f9848d21824399153f663802b65b3ca7b691c7d6c4efb0112b"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 12,
+  "total_checks": 13,
   "history": [
     {
       "date": "2026-12-14",
@@ -155,6 +155,15 @@
     {
       "date": "2026-12-25",
       "checked_at": "2026-12-25T07:30:34Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-10-19",
+      "missing": []
+    },
+    {
+      "date": "2026-12-26",
+      "checked_at": "2026-12-26T07:04:07Z",
       "status": "intact",
       "matched_count": 5,
       "expected_count": 5,

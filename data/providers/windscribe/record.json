@@ -11,8 +11,8 @@
     "date_source": null
   },
   "latest": {
-    "checked_at": "2026-12-25T07:30:34Z",
-    "date": "2026-12-25",
+    "checked_at": "2026-12-26T07:04:07Z",
+    "date": "2026-12-26",
     "status": "intact",
     "reason": "All 4 statements found word for word.",
     "source_url": "https://windscribe.com/canary",
@@ -51,7 +51,7 @@
     "text_sha256": "a9aa14c4a20f0396cb23ba144fef5ca31de1bca36cdeca295958f38ff64ecf13"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 12,
+  "total_checks": 13,
   "history": [
     {
       "date": "2026-12-14",
@@ -155,6 +155,15 @@
     {
       "date": "2026-12-25",
       "checked_at": "2026-12-25T07:30:34Z",
+      "status": "intact",
+      "matched_count": 4,
+      "expected_count": 4,
+      "canary_date": null,
+      "missing": []
+    },
+    {
+      "date": "2026-12-26",
+      "checked_at": "2026-12-26T07:04:07Z",
       "status": "intact",
       "matched_count": 4,
       "expected_count": 4,

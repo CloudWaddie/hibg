@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 26th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Who am I? Plus today's other quizzes
+26 December 2026, 6:27 am
+https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&amp;at_campaign=rss
+The reasons behind Liverpool's curious running stats
+26 December 2026, 6:25 am
+https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&amp;at_campaign=rss
+Unlicensed betting sponsors to be banned from Premier League
+26 December 2026, 6:07 am
+https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&amp;at_campaign=rss
+Unlicensed betting sponsors to be banned from Premier League
+26 December 2026, 6:07 am
+https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&amp;at_campaign=rss
+At least 14 elderly killed in retirement home fire in southern Brazil
+26 December 2026, 5:23 am
+https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&amp;at_campaign=rss
+Japan's defence minister admits communication failures in soldier's death
+26 December 2026, 5:10 am
+https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss
+Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor
+26 December 2026, 4:59 am
+https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'The King and AI' and 'Cancer waiting time target missed'
+26 December 2026, 4:52 am
+https://www.bbc.co.uk/news/articles/cqe88n01xpn5o?at_medium=RSS&amp;at_campaign=rss
+Rescuers search for survivors after deadly Ecuador landslides
+26 December 2026, 3:50 am
+https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&amp;at_campaign=rss
+German voice actors fear being dubbed out of existence by AI
+26 December 2026, 12:15 am
+https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrL2boAAoJEKWo6XgIFUpv+JYIAKBIsTvPrur3dIfAr1Z2NNhZ
+m5e9dUmPM5pWX+dB2X8EQp6sVPbti/VHWl9UDUVyR1cjT83VzrLz/DPBn3SdHteB
+mLNCWQQRzdnqF9rRmnKvfGblYIaXph6QASUet0dIFHk008/ddfkX3eMxDFBcHps+
+Arbw62HjtNTvBamFPTQZ4or6H/A/JFajRpF2e+0Ye1UfikSQ2NDdVyCq847pkBIr
+9KEgw40YUwcP6xjxSC7n8IeYNox9ln5op8sIFlocc+Um3D3MilQV4EexhB5vSp6D
+96zB6qZyE/MAXs+Frr/EG9HvvoF1z4hJpp9TZC+BLB0xs6uJdN1LK2LU9fvSQGo=
+=mZaY
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
