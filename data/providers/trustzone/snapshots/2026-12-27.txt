@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 27th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Hezbollah's top military commander killed in Israeli air strike
+27 December 2026, 6:48 am
+https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss
+'She's world class' - Greaves' stock continues to rise
+27 December 2026, 6:23 am
+https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&amp;at_campaign=rss
+The basketball player who has a whole tribe watching him
+27 December 2026, 6:16 am
+https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&amp;at_campaign=rss
+England faces more water restrictions this summer unless heavy rain falls
+27 December 2026, 5:08 am
+https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&amp;at_campaign=rss
+US ambassador says Cuba's regime is 'shaky' as military activity draws attention
+27 December 2026, 2:07 am
+https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss
+Scores injured as Pro-Netanyahu protesters clash with Israeli police
+27 December 2026, 12:40 am
+https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'
+27 December 2026, 12:30 am
+https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&amp;at_campaign=rss
+Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes
+27 December 2026, 12:03 am
+https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&amp;at_campaign=rss
+Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?
+26 December 2026, 11:51 pm
+https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&amp;at_campaign=rss
+Another 'huge mistake' - even Maresca says Donnarumma may need rest
+26 December 2026, 11:41 pm
+https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrMLapAAoJEKWo6XgIFUpv/uIIAJILIzOeZK59op2AYQT6T4mw
+3suC+vhXkSMCCOfCepX/i1K8tEcWItFBU9/x6ZB7wcTyjCs2+EDrG4TywblD3PQ5
+PVo2D0q9auXABvKsiD3CBv1/IZhcIHydnciZJUCef/QtAVqjR0FRkytEScCqQo1M
+bnVtS3RpevucNicr/rDn+ZWM7mbv2u84rJ6Svct9Disf3miUJIA++4SGCrO/yoSd
+AWPJ21zD7jX4eF8X8fyc6eewEescc/KFRBRWFDKL/i7Xho8+PPLnzw9TBB9Faqtm
+pYaMR0/l5dg40qMV+SSSCVPx08K12IJtIJoGKZY+5CpJ9+eI4NB9e2rCODcm8qY=
+=scfX
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
