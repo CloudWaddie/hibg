@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 28th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Don't miss vaccine deadline, say parents of uni student who died from meningitis
+28 December 2026, 7:20 am
+https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&amp;at_campaign=rss
+Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16
+28 December 2026, 7:15 am
+https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&amp;at_campaign=rss
+Trump says he will not sign bill that puts tight limits on AI chip exports
+28 December 2026, 7:07 am
+https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'
+28 December 2026, 6:26 am
+https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&amp;at_campaign=rss
+Alcohol-related liver disease surges in over-60s in England, requiring more hospital care
+28 December 2026, 5:25 am
+https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&amp;at_campaign=rss
+Public sector workers can't afford pay cuts, TUC leader warns
+28 December 2026, 4:29 am
+https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&amp;at_campaign=rss
+Why the pressure on Burnham to deliver will ratchet up in 2027
+28 December 2026, 3:49 am
+https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&amp;at_campaign=rss
+Singapore becomes first country to charge Megaspeed in Nvidia chip scandal
+28 December 2026, 3:37 am
+https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss
+Colder air to return to UK this week with chances for snow
+28 December 2026, 3:12 am
+https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&amp;at_campaign=rss
+Serbia's student-led movement declares victory in presidential election
+28 December 2026, 3:10 am
+https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrMhU9AAoJEKWo6XgIFUpvnDkH+gM4H/akStGm3jQRnZC/hUH9
+oHWbS6u2O1tGmvk7AklzAgBu+4sTb/bF7MRV1cb3UqLkzKQTzYl6yfeq4gHDW/WL
+0TLunkJtI9qqFiFKYXj/zNQ8R9Y2AEgzJLFhNLO//Jt2Y0dc9VwuFOiZ1I8j/Ant
+ZKd7SeTWLvQ+qesDe0WbD6SSznm47jpUpHaxcOe+8yoWlO/xT5O9hoSJ7ImUNIpx
+i+6Lzj3JHQa5/cWa/+vFoKYn2iGxcHpXM+n4BCtdOjeNn/BFHLI2zYLQaDP3w7Eo
+hLN2Wqu2170HQJo06NXNvz6VuhWTrmmvO/doiFCCRbxGHRSg+w7VSWYqXiQiiM4=
+=S/Cr
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
