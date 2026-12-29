@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-28T07:52:28Z",
-    "date": "2026-12-28",
-    "status": "overdue",
-    "reason": "All statements are present, but the canary is older than its stated update interval.",
+    "checked_at": "2026-12-29T07:58:09Z",
+    "date": "2026-12-29",
+    "status": "intact",
+    "reason": "All 2 statements found word for word.",
     "source_url": "https://write.as/canary.txt",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Thu, 04 Jun 2026 23:07:01 GMT",
+    "last_modified": "Tue, 29 Dec 2026 04:37:48 GMT",
     "statements": [
       {
         "text": "No warrants have ever been served to Write.as, or Write.as principals or employees.",
@@ -31,15 +31,15 @@
     ],
     "matched_count": 2,
     "expected_count": 2,
-    "canary_date": "2026-06-04",
-    "age_days": 207,
-    "due_date": "2026-09-04",
-    "days_overdue": 115,
+    "canary_date": "2026-12-29",
+    "age_days": 0,
+    "due_date": "2027-03-31",
+    "days_overdue": 0,
     "signed": true,
     "text_sha256": "db5331b7372e83c758ede5cfb27fc04f446d3ccea1e174a9d0a0f0cad386751d"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 15,
+  "total_checks": 16,
   "history": [
     {
       "date": "2026-12-14",
@@ -174,6 +174,15 @@
       "matched_count": 2,
       "expected_count": 2,
       "canary_date": "2026-06-04",
+      "missing": []
+    },
+    {
+      "date": "2026-12-29",
+      "checked_at": "2026-12-29T07:58:09Z",
+      "status": "intact",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-12-29",
       "missing": []
     }
   ]

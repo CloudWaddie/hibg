@@ -1,0 +1,54 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+Write.as Warrant Canary
+Existing and proposed laws, both in the USA and around the world, allow for
+secret warrants, searches, and seizures of data.
+Some such laws allow for criminal penalties if the warrant, search, or seizure
+is revealed to the public.
+They disallow the disclosure of events that would directly affect the users of
+services such as Write.as.
+Write.as and its principals and employees will, in fact, comply with such
+warrants and their provisions for secrecy to the extent required by law.
+In addition, Write.as will make available, updated quarterly, a "warrant canary" in
+the form of a cryptographically signed message containing:
+1. A declaration regarding warrants, searches, seizures, and legal compulsion.
+2. Three (3) headlines from a major news source to establish and verify the
+date.
+Note: This scheme is not infallible. Although cryptographically signing the
+declaration makes it impossible for a third party to produce arbitrary
+declarations, it does not prevent a third party from using force to coerce an
+individual to produce false declarations. The news headlines in the message
+serve to demonstrate that that update could not have been created prior to
+that date. It also shows that a series of these updates were not created in
+advance.
+It should be noted with significance if this message fails to be updated on a
+quarterly basis.
+2026-12-29 04:37:42 UTC
+No warrants have ever been served to Write.as, or Write.as principals or
+employees.
+No searches or seizures of any kind have ever been performed on Write.as assets.
+(from https://www.washingtonpost.com/)
+Trump warns that more attacks on Cuba are possible
+Emboldened congressional Democrats are eager to reshape the Supreme Court
+Inside NYC court, chief urged deportation, called migrants 'liars,' staffers say
+https://keybase.io/writeas/key.asc
+Verify this statement with:
+gpg --verify canary.txt
+Ensure you get this output:
+gpg: Good signature from "Write.as (Write.as Team) <hello@write.as>"
+gpg:                 aka "keybase.io/writeas <writeas@keybase.io>"
+-----BEGIN PGP SIGNATURE-----
+iQIzBAEBCgAdFiEE4bwIdTbSNHym1sYKIF1He7vQlPEFAmszORYACgkQIF1He7vQ
+lPH8OA//bNNjyFN9bKNCWRZJWrsFkyr9aLS0Ncm6HRceOG1gQs6rsdompwIP+GB2
+6jkIM8L4GRWxI6LO81G5v+iRtVRvouANmkGGnBXVDdDXAGVx4PsiiDjMBQEIkkWp
+pmKpek7RIwTz4vlj2J2Wdw15MLLDxKhdyH7FRkytQM+WLRgLg4YncOvy0nfTJg+9
+foULIVMZAFHHpWuKY3EAL0O7s6Ap/0oa2K4aJcYKB/M2ts4ZCO2+ILIyTpunIYzK
+OygesAWketLOfXBCkzGLJ6LFXJRdjEpuIiNykASeNf2BrDwxNkcsef067nCV/vfc
+yDo51WrgXIwLTsy7/cFSTbwGwC5qfrGMpn4u92xkYJXv4ZW3it47Ip6eBPAjd7aI
+OuPohRxmkUlvB02rZMuHg9S2PjIXuIuHZTco01SrXX0XmBkjPVRhdIL3VDh/+C9U
+YB1qM1H19uYbZop5UnWJx3GSiKDtq2D/AFScK2xqrJKiOh5qr1yqLIbrb2lW/zzX
+C99C5ySrmEjvu8EY+bHqYZ7d89lod1gN0Z7HF1MC+jDeyDy7aOuFND7/0E/5OR8C
+Rlyssq+NDyEy8sHV8LkopOh3AgT1nhOsPZ+nynyJApl+UJu2IA+PF/d2uKVSNb9+
+5Ls/UWPAPaMjpXqSfg8KU35JGe43nUcLikwPuZUqvqURJZtYJsA=
+=7FBn
+-----END PGP SIGNATURE-----

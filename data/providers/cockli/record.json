@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-28T07:52:28Z",
-    "date": "2026-12-28",
-    "status": "overdue",
-    "reason": "All statements are present, but the canary is older than its stated update interval.",
+    "checked_at": "2026-12-29T07:58:09Z",
+    "date": "2026-12-29",
+    "status": "intact",
+    "reason": "All 7 statements found word for word.",
     "source_url": "https://cock.li/canary.asc.txt",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Fri, 04 Dec 2026 20:57:17 GMT",
+    "last_modified": "Mon, 28 Dec 2026 18:17:54 GMT",
     "statements": [
       {
         "text": "Cock.li is not under duress of any government or organization.",
@@ -55,15 +55,15 @@
     ],
     "matched_count": 7,
     "expected_count": 7,
-    "canary_date": "2026-12-04",
-    "age_days": 24,
-    "due_date": "2026-12-08",
-    "days_overdue": 20,
+    "canary_date": "2026-12-28",
+    "age_days": 1,
+    "due_date": "2027-01-01",
+    "days_overdue": 0,
     "signed": true,
     "text_sha256": "90accf15c12e7f732c42d6130cff7241b78b01dbd7c81e4e041ae6bf5444b074"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 15,
+  "total_checks": 16,
   "history": [
     {
       "date": "2026-12-14",
@@ -198,6 +198,15 @@
       "matched_count": 7,
       "expected_count": 7,
       "canary_date": "2026-12-04",
+      "missing": []
+    },
+    {
+      "date": "2026-12-29",
+      "checked_at": "2026-12-29T07:58:09Z",
+      "status": "intact",
+      "matched_count": 7,
+      "expected_count": 7,
+      "canary_date": "2026-12-28",
       "missing": []
     }
   ]

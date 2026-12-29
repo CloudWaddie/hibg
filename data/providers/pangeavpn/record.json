@@ -11,14 +11,14 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-28T07:52:28Z",
-    "date": "2026-12-28",
+    "checked_at": "2026-12-29T07:58:09Z",
+    "date": "2026-12-29",
     "status": "intact",
     "reason": "All 5 statements found word for word.",
     "source_url": "https://pangeavpn.org/canary",
     "http_status": 200,
     "fetch_method": "direct",
-    "last_modified": "Sun, 27 Dec 2026 14:48:02 GMT",
+    "last_modified": "Mon, 28 Dec 2026 12:11:32 GMT",
     "statements": [
       {
         "text": "has received no warrants, subpoenas, court orders, or other legal demands for user data",
@@ -44,14 +44,14 @@
     "matched_count": 5,
     "expected_count": 5,
     "canary_date": "2026-12-03",
-    "age_days": 25,
+    "age_days": 26,
     "due_date": "2027-01-03",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "916e6b15436a9316a5183253408faaaf65437b816a8cd0be2fb2adcf27975bf9"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 15,
+  "total_checks": 16,
   "history": [
     {
       "date": "2026-12-14",
@@ -182,6 +182,15 @@
     {
       "date": "2026-12-28",
       "checked_at": "2026-12-28T07:52:28Z",
+      "status": "intact",
+      "matched_count": 5,
+      "expected_count": 5,
+      "canary_date": "2026-12-03",
+      "missing": []
+    },
+    {
+      "date": "2026-12-29",
+      "checked_at": "2026-12-29T07:58:09Z",
       "status": "intact",
       "matched_count": 5,
       "expected_count": 5,

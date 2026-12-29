@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 29th December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+One of the few dogs in the world to wear contact lenses qualifies for Crufts
+29 December 2026, 7:13 am
+https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&amp;at_campaign=rss
+I travelled six hours a day by bus to watch my husband die
+29 December 2026, 7:10 am
+https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&amp;at_campaign=rss
+Youth, exits and a left-side issue - Arsenal's transfer dilemmas
+29 December 2026, 6:53 am
+https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&amp;at_campaign=rss
+The Papers:  Trump's 'Cuban missile crisis' condemned
+29 December 2026, 6:13 am
+https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&amp;at_campaign=rss
+Small boat arrivals fell in 2026 - what might be behind the drop?
+29 December 2026, 5:48 am
+https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&amp;at_campaign=rss
+Why has the US struck Cuba and what do we know so far?
+29 December 2026, 5:18 am
+https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&amp;at_campaign=rss
+UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict
+29 December 2026, 5:11 am
+https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&amp;at_campaign=rss
+Samantha Morton says being in The Odyssey 'has changed my life'
+29 December 2026, 4:56 am
+https://www.bbc.co.uk/news/articles/cm3ww8xqgqjlo?at_medium=RSS&amp;at_campaign=rss
+The Welshman trying to improve world's second-worst team
+29 December 2026, 4:45 am
+https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&amp;at_campaign=rss
+Be vigilant for end-of-year heart attack spike, NHS warns
+29 December 2026, 3:21 am
+https://www.bbc.co.uk/news/articles/c6kgg9vv94jgo?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrM2gRAAoJEKWo6XgIFUpvN1wH/0mOPJD1xo97hjVZHHQTKm/E
+uipPD0Xm3muB82IFAy2vFlI+71Kh0ZGA6RV5vgABVlchTAxSIBuG4xcoA68H1u+S
+SRo2jPkBV/Sz6Bt2m5zHUlInCErdQPDo9QsY0yiCfn3tKIboPcWqme1QoquR36DD
+wZ+dqu7grRQ0gMjk44XglbvDOHZfJUgyM4thNYVUaZKTHuQSUi5nV9UMqmpTGLdi
+g/9vrfOwzXybB2Wi84ayNofncrJwer4tbBd9i+dTlF6D7T2u3vCB0BCLB8oQaNtO
+gF9snsXl7Ev9po3+AenVXtNE1l0AWI55DKOHQ7FkDCUK2zUuA8g+Aprszxp+XGA=
+=Ob/O
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt

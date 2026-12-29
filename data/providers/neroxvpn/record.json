@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-28T07:52:28Z",
-    "date": "2026-12-28",
+    "checked_at": "2026-12-29T07:58:09Z",
+    "date": "2026-12-29",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
     "source_url": "https://nerox.net/legal/canary",
@@ -48,14 +48,14 @@
     "matched_count": 6,
     "expected_count": 6,
     "canary_date": "2026-09-30",
-    "age_days": 89,
+    "age_days": 90,
     "due_date": "2026-12-31",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "ab030225d9e2801329288c5332b22b689aeba9eaf10ec4af50d5355cb8f3ac5a"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 15,
+  "total_checks": 16,
   "history": [
     {
       "date": "2026-12-14",
@@ -186,6 +186,15 @@
     {
       "date": "2026-12-28",
       "checked_at": "2026-12-28T07:52:28Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2026-09-30",
+      "missing": []
+    },
+    {
+      "date": "2026-12-29",
+      "checked_at": "2026-12-29T07:58:09Z",
       "status": "intact",
       "matched_count": 6,
       "expected_count": 6,
