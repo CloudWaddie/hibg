@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-29T07:58:09Z",
-    "date": "2026-12-29",
+    "checked_at": "2026-12-31T07:47:24Z",
+    "date": "2026-12-31",
     "status": "intact",
     "reason": "All 3 statements found word for word.",
     "source_url": "https://trust.zone/canary",
@@ -35,15 +35,15 @@
     ],
     "matched_count": 3,
     "expected_count": 3,
-    "canary_date": "2026-12-29",
+    "canary_date": "2026-12-31",
     "age_days": 0,
-    "due_date": "2026-12-30",
+    "due_date": "2027-01-01",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "b98b344538ffe6d2c7b7c1edc56dfdba67ed429daf0e907f4a7b1109e0630d08"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 16,
+  "total_checks": 17,
   "history": [
     {
       "date": "2026-12-14",
@@ -187,6 +187,15 @@
       "matched_count": 3,
       "expected_count": 3,
       "canary_date": "2026-12-29",
+      "missing": []
+    },
+    {
+      "date": "2026-12-31",
+      "checked_at": "2026-12-31T07:47:24Z",
+      "status": "intact",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-12-31",
       "missing": []
     }
   ]

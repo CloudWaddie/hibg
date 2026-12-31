@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-29T07:58:09Z",
-    "date": "2026-12-29",
+    "checked_at": "2026-12-31T07:47:24Z",
+    "date": "2026-12-31",
     "status": "intact",
     "reason": "All 2 statements found word for word.",
     "source_url": "https://write.as/canary.txt",
@@ -32,14 +32,14 @@
     "matched_count": 2,
     "expected_count": 2,
     "canary_date": "2026-12-29",
-    "age_days": 0,
+    "age_days": 2,
     "due_date": "2027-03-31",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "db5331b7372e83c758ede5cfb27fc04f446d3ccea1e174a9d0a0f0cad386751d"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 16,
+  "total_checks": 17,
   "history": [
     {
       "date": "2026-12-14",
@@ -179,6 +179,15 @@
     {
       "date": "2026-12-29",
       "checked_at": "2026-12-29T07:58:09Z",
+      "status": "intact",
+      "matched_count": 2,
+      "expected_count": 2,
+      "canary_date": "2026-12-29",
+      "missing": []
+    },
+    {
+      "date": "2026-12-31",
+      "checked_at": "2026-12-31T07:47:24Z",
       "status": "intact",
       "matched_count": 2,
       "expected_count": 2,

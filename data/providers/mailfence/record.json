@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-29T07:58:09Z",
-    "date": "2026-12-29",
+    "checked_at": "2026-12-31T07:47:24Z",
+    "date": "2026-12-31",
     "status": "overdue",
     "reason": "All statements are present, but the canary is older than its stated update interval.",
     "source_url": "https://blog.mailfence.com/transparency-report-and-warrant-canary/",
@@ -36,14 +36,14 @@
     "matched_count": 3,
     "expected_count": 3,
     "canary_date": "2026-04-09",
-    "age_days": 264,
+    "age_days": 266,
     "due_date": "2026-10-09",
-    "days_overdue": 81,
+    "days_overdue": 83,
     "signed": false,
     "text_sha256": "c44d0e309909265e8400c0fc6a81ea5bf62006decf38c987b186927252252044"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 16,
+  "total_checks": 17,
   "history": [
     {
       "date": "2026-12-14",
@@ -183,6 +183,15 @@
     {
       "date": "2026-12-29",
       "checked_at": "2026-12-29T07:58:09Z",
+      "status": "overdue",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-04-09",
+      "missing": []
+    },
+    {
+      "date": "2026-12-31",
+      "checked_at": "2026-12-31T07:47:24Z",
       "status": "overdue",
       "matched_count": 3,
       "expected_count": 3,

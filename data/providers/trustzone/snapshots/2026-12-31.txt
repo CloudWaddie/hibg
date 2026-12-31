@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 31st December 2026
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Trump signs legislation to ban Chinese cars from US market
+31 December 2026, 7:20 am
+https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&amp;at_campaign=rss
+New year ceasefire between Russia and Ukraine appears to be holding
+31 December 2026, 6:49 am
+https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss
+Former Liberia vice-president ordered back to prison over drug charges
+31 December 2026, 6:48 am
+https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&amp;at_campaign=rss
+Al Jazeera cameraman killed in drone strike on hotel in Sudan
+31 December 2026, 6:32 am
+https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&amp;at_campaign=rss
+Tribe could have lost some sight in right eye without Christmas operation
+31 December 2026, 6:23 am
+https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&amp;at_campaign=rss
+Tour bus crashes in Turkey, killing 23 and injuring 25
+31 December 2026, 6:09 am
+https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&amp;at_campaign=rss
+Susan Boyle: 'There's more to come - I want to sing the James Bond theme'
+31 December 2026, 6:03 am
+https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&amp;at_campaign=rss
+Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day
+31 December 2026, 4:15 am
+https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'
+31 December 2026, 3:00 am
+https://www.bbc.co.uk/news/articles/c60mm917zvlxo?at_medium=RSS&amp;at_campaign=rss
+California's Rose Parade postponed for first time ever over relentless storm
+31 December 2026, 2:19 am
+https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrNgiNAAoJEKWo6XgIFUpvOpEH/Ri05HkR0nazJU/8gAXdE7WY
+S1uQ89Mh8i1yrPowrmw+dpx1hZxbMICWeGhh2fQR7amOKj6Z1l3TmIo/J2hiaeSx
+Kjj7a8pZ3Yg6nwk2adt9dnwINSYBRpQuz5vxjuu3afqkuNVggtAb8mhUXmFzUcUD
+mYxvuJnaZx88+cFj0Vaw3XWpr8CQOM9PzfGDzjjdSlvEtEp8+8EtfSLjYwHkLknZ
+h7e051/tNCEdnBg90mTZHyhEeGCApqu4hWmwXwXfz2Dheza3ASUWPmDnBrU0bohA
+4AR6dKT/O4ERqxd/TQblV8JJBfb581A3Ae0woN1KET/mrTDAr42yDhwzELryd6Q=
+=/uqG
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt
