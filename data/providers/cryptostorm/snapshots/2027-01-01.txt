@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+As of January 01 2027, cryptostorm has not received any National Security Letters or FISA court orders, and we have not been subject to any gag order(s) by a FISA court, or any other similar court(s) of
+any government. cryptostorm has never placed any backdoors in our hardware or software and has not received any requests to do so. cryptostorm has never disclosed any user communications to any third party.
+No searches or seizures of any kind have ever been performed on cryptostorm assets.
+This canary will be updated quarterly, and since it will be done manually, it might be off by a day or two.
+Recent headlines:
+CNN reporters share their most unforgettable stories of 2026 CNN - https://www.cnn.com/2026/12/30/us/video/cnn-reporters-unforgettable-stories-2026-vrtc
+Organizers postpone New Years Day Rose Parade due to storm - https://apnews.com/article/rose-parade-2027-postponed-storm-a74049a406aa3464f0a234ccc2b1fb34
+To verify this message, on the terminal import our public key from keyserver.ubuntu.com or any of the other popular keyservers:
+$ gpg --keyserver keyserver.ubuntu.com --recv-key E9C7C942
+gpg: requesting key E9C7C942 from hkp server keyserver.ubuntu.com
+gpg: key E9C7C942: public key "cryptostorm support (keybase.io/cryptostorm) <support@cryptostorm.is>" imported
+gpg: no ultimately trusted keys found
+gpg: Total number processed: 1
+gpg:               imported: 1  (RSA: 1)
+$ gpg2 --fingerprint E9C7C942
+pub   4096R/E9C7C942 2015-01-22
+Key fingerprint = 4D87 F984 A222 8392 57FE  36A5 BBDB 991A E9C7 C942
+uid                  cryptostorm support (keybase.io/cryptostorm) <support@cryptostorm.is>
+uid                  [jpeg image of size 14369]
+uid                  [jpeg image of size 20640]
+sub   4096R/E9F7009A 2015-01-22
+$ gpg --verify canary.txt
+gpg: Good signature from "cryptostorm support (keybase.io/cryptostorm) <support@cryptostorm.is>"
+There will most likely be other lines in the output from that last command, but as long as it says "Good signature", the verification worked correctly.
+Our PGP public key is also available at:
+https://keybase.io/cryptostorm
+and
+https://keys.mailvelope.com/pks/lookup?op=get&search=0xBBDB991AE9C7C942
+and
+https://keys.openpgp.org/vks/v1/by-fingerprint/4D87F984A222839257FE36A5BBDB991AE9C7C942
+-----BEGIN PGP SIGNATURE-----
+iQIzBAEBCgAdFiEETYf5hKIig5JX/jalu9uZGunHyUIFAms3CnsACgkQu9uZGunH
+yUI/JBAArN1buktBIbbLR+TXP21RNx/QAdZuP5Dni8VzvZKcHJ+s4jQlmfcaRhpq
+URv+3QYqBDZsdP32mqf1teq4OW1YpquSsBXUs11W6bjLF8QCkBpKbF+dD5tgvv/G
+X9aNHM7oHCoWn1YmFa7kTwqjHsS/+3s4X47nKkoWVMrem5tv9ollBf8UgCubjVSI
+/snW1OjmzV7DTWQnXtzXeyuFIbkbojYlS52SEWVWLCRbdSxrgBsDnwc/2EXS6Gdw
+/kBT6v5kIYRsIK1MweiR2lpzBPowFKrFzLNd5u1gU3XvTMLccNT+ILecQoCGxx8K
+hXjkPB4jZXGCrqM0RQqIWL7CunFGi1lD1YLKFuXbOKXDxTvgrZbHPGgaICWhromV
+7FnCrwC/5iJFgh2RszJvOhbzYAzO44BKmjtDC+AU86NPq6ngejQ0wPZd1EbK8gi5
+TK05t/GpIbz2uZh00hEICWdAab883SCHCSwIPAoMWBvoZNRL4LRWyZsG8kODrtHf
+nHNBmZbmi3G4wOA5fSiHGmx7MSHFLvH60XDzuwqhzS+OypMu7ETIQjzNb2zkL6/j
+6LuOOfQpnhcXO0nis7IYhv3G8s5Lhd6oG6iBlUbNIQpT3KR13f6RhUffx0wREtuF
+7lOiXPN3/6cX1/YLO7IG9pAoEQmc733YSKt+xDF1MsoDxvt1Nk4=
+=Kqpx
+-----END PGP SIGNATURE-----

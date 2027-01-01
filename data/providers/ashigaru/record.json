@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-31T07:47:24Z",
-    "date": "2026-12-31",
+    "checked_at": "2027-01-01T07:58:03Z",
+    "date": "2027-01-01",
     "status": "intact",
     "reason": "All 1 statements found word for word.",
     "source_url": "https://ashigaru.rs/warrant-canary",
@@ -28,14 +28,14 @@
     "matched_count": 1,
     "expected_count": 1,
     "canary_date": "2026-11-12",
-    "age_days": 49,
+    "age_days": 50,
     "due_date": "2027-02-10",
     "days_overdue": 0,
     "signed": true,
     "text_sha256": "d75ce74d1910770e09b5980d5acc2d32f34f77185af6fa2b0056200713b174f0"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 17,
+  "total_checks": 18,
   "history": [
     {
       "date": "2026-12-14",
@@ -184,6 +184,15 @@
     {
       "date": "2026-12-31",
       "checked_at": "2026-12-31T07:47:24Z",
+      "status": "intact",
+      "matched_count": 1,
+      "expected_count": 1,
+      "canary_date": "2026-11-12",
+      "missing": []
+    },
+    {
+      "date": "2027-01-01",
+      "checked_at": "2027-01-01T07:58:03Z",
       "status": "intact",
       "matched_count": 1,
       "expected_count": 1,

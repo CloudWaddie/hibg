@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-31T07:47:24Z",
-    "date": "2026-12-31",
+    "checked_at": "2027-01-01T07:58:03Z",
+    "date": "2027-01-01",
     "status": "intact",
     "reason": "All 6 statements found word for word.",
     "source_url": "https://monavps.com/warrant-canary",
@@ -47,15 +47,15 @@
     ],
     "matched_count": 6,
     "expected_count": 6,
-    "canary_date": "2026-12-01",
-    "age_days": 30,
-    "due_date": "2027-01-01",
+    "canary_date": "2027-01-01",
+    "age_days": 0,
+    "due_date": "2027-02-01",
     "days_overdue": 0,
     "signed": false,
     "text_sha256": "c13a7f27803fc12538e4db5837b835d799ba36dd9b8c20ecf8b1a6da93243065"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 17,
+  "total_checks": 18,
   "history": [
     {
       "date": "2026-12-14",
@@ -208,6 +208,15 @@
       "matched_count": 6,
       "expected_count": 6,
       "canary_date": "2026-12-01",
+      "missing": []
+    },
+    {
+      "date": "2027-01-01",
+      "checked_at": "2027-01-01T07:58:03Z",
+      "status": "intact",
+      "matched_count": 6,
+      "expected_count": 6,
+      "canary_date": "2027-01-01",
       "missing": []
     }
   ]

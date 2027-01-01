@@ -11,47 +11,47 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2026-12-31T07:47:24Z",
-    "date": "2026-12-31",
-    "status": "intact",
-    "reason": "All 4 statements found word for word.",
+    "checked_at": "2027-01-01T07:58:03Z",
+    "date": "2027-01-01",
+    "status": "unreachable",
+    "reason": "[Errno 101] Network is unreachable",
     "source_url": "https://www.rsync.net/resources/notices/canary.txt",
-    "http_status": 200,
+    "http_status": 0,
     "fetch_method": "direct",
-    "last_modified": "Mon, 28 Dec 2026 20:04:38 GMT",
+    "last_modified": null,
     "statements": [
       {
         "text": "Silicon Valley: (none)",
-        "state": "present",
+        "state": "unknown",
         "under": "Warrants, subpoenas, searches and seizures at"
       },
       {
         "text": "Denver: (none)",
-        "state": "present",
+        "state": "unknown",
         "under": "Warrants, subpoenas, searches and seizures at"
       },
       {
         "text": "Zurich: (none)",
-        "state": "present",
+        "state": "unknown",
         "under": "Warrants, subpoenas, searches and seizures at"
       },
       {
         "text": "Hong Kong: (none)",
-        "state": "present",
+        "state": "unknown",
         "under": "Warrants, subpoenas, searches and seizures at"
       }
     ],
-    "matched_count": 4,
+    "matched_count": 0,
     "expected_count": 4,
-    "canary_date": "2026-12-28",
-    "age_days": 3,
-    "due_date": "2027-01-04",
-    "days_overdue": 0,
-    "signed": true,
-    "text_sha256": "a8567d1ee190e9f3cffd45b5c760974caac57981496ae6d792adfbca14008dfc"
+    "canary_date": null,
+    "age_days": null,
+    "due_date": null,
+    "days_overdue": null,
+    "signed": null,
+    "text_sha256": null
   },
   "first_checked": "2026-12-14",
-  "total_checks": 17,
+  "total_checks": 18,
   "history": [
     {
       "date": "2026-12-14",
@@ -204,6 +204,15 @@
       "matched_count": 4,
       "expected_count": 4,
       "canary_date": "2026-12-28",
+      "missing": []
+    },
+    {
+      "date": "2027-01-01",
+      "checked_at": "2027-01-01T07:58:03Z",
+      "status": "unreachable",
+      "matched_count": 0,
+      "expected_count": 4,
+      "canary_date": null,
       "missing": []
     }
   ]
