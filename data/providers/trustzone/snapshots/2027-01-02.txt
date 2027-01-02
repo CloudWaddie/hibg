@@ -1,0 +1,52 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA1
+Trust.Zone Warrant Canary
+Although Trust.Zone VPN is subject to Seychelles law and not subject to laws such as Uniting and Strengthening America by Providing Appropriate Tools Required to Intercept and Obstruct Terrorism Act of 2001 (the US Patriot Act), in the interests of transparency and accountability, we will be issuing a daily "warrant canary". This will protect Trust.Zone customers in the event we are required by law to be silent about any searches, seizures of data or requirements to log any actions of our customers.
+Special note should be taken if this messages ceased to be updated or are removed from this page.
+Current date: 2nd January 2027
+As of the date above Trust.Zone has not received or have been subject to any searches, seizures of data or requirements to log any actions of our customers.
+No searches or seizures of any kind have ever been performed on Trust.Zone assets and servers.
+No warrants have ever been served to Trust.Zone, Trust.Zone's principals or its employees.
+The below content is an excerpt from http://bbc.co.uk to verify today's date.
+Burnham urged alternative to Iran strikes in Trump call, No 10 says
+2 January 2027, 7:31 am
+https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&amp;at_campaign=rss
+What we know about US and Israel's latest strikes on Iran
+2 January 2027, 7:20 am
+https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&amp;at_campaign=rss
+Five-year-old boy dies in parents' arms after developing sepsis
+2 January 2027, 7:14 am
+https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&amp;at_campaign=rss
+Storm Eric brings snow and ice for parts of the UK
+2 January 2027, 7:05 am
+https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&amp;at_campaign=rss
+Raducanu helps GB win on her return from injury
+2 January 2027, 6:59 am
+https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&amp;at_campaign=rss
+The sidearm men - meet England's secret weapons
+2 January 2027, 6:41 am
+https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&amp;at_campaign=rss
+'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach
+2 January 2027, 6:33 am
+https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&amp;at_campaign=rss
+David Miliband says 2027 'shaping up to be year of living dangerously'
+2 January 2027, 6:01 am
+https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&amp;at_campaign=rss
+The Papers: 'Nigel weds in secret' and 'Power struggle over oil'
+2 January 2027, 5:49 am
+https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&amp;at_campaign=rss
+Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?
+2 January 2027, 5:27 am
+https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&amp;at_campaign=rss
+-----BEGIN PGP SIGNATURE-----
+Version: GnuPG v2.0.14 (GNU/Linux)
+iQEcBAEBAgAGBQJrOKk2AAoJEKWo6XgIFUpvE3UH/j+M72mEnUCRIsXiR+y8a5O7
+fvUZAQNQNDDbAsXLLqH27DeCQQh4QHkZSTY7W6c4IQVKvijWmmwCwMLuJu/jmSSy
+HQq6foeM5pJESOo6pXXPmFUVAiWXPg6hGHtnPxUH11rzdpXZzzPmbP6O4xed6VY9
+58MnYDnH9k1OCoSsn9g9wLp7GU4U/+wLqD+9XFePiIvUGd4LgcvxvoFrJa0vlJxw
+JvortuOYzqvsFNVUC0V6JMiNBt4AwbHvLO+B3aI7hR9MpsQuwbjZA8tn4+YV4oe4
+EwzRj8ANqH3O5QI45s85W9bhWMdFw3Ov4sR3Qdg4VjvHrieLzsrwd4CfaGLEi4g=
+=Huer
+-----END PGP SIGNATURE-----
+Trust.Zone public key:
+https://trust.zone/canary_pubkey.txt

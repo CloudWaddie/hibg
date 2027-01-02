@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2027-01-01T07:58:03Z",
-    "date": "2027-01-01",
+    "checked_at": "2027-01-02T07:37:25Z",
+    "date": "2027-01-02",
     "status": "intact",
     "reason": "All 3 statements found word for word.",
     "source_url": "https://tuta.com/blog/transparency-report",
@@ -36,14 +36,14 @@
     "matched_count": 3,
     "expected_count": 3,
     "canary_date": "2026-07-01",
-    "age_days": 184,
+    "age_days": 185,
     "due_date": "2026-12-31",
-    "days_overdue": 1,
+    "days_overdue": 2,
     "signed": false,
     "text_sha256": "31bfa3fed1e508621535804471ce86fd2c002a6508fb19160ea88d3456ff855e"
   },
   "first_checked": "2026-12-14",
-  "total_checks": 18,
+  "total_checks": 19,
   "history": [
     {
       "date": "2026-12-14",
@@ -201,6 +201,15 @@
     {
       "date": "2027-01-01",
       "checked_at": "2027-01-01T07:58:03Z",
+      "status": "intact",
+      "matched_count": 3,
+      "expected_count": 3,
+      "canary_date": "2026-07-01",
+      "missing": []
+    },
+    {
+      "date": "2027-01-02",
+      "checked_at": "2027-01-02T07:37:25Z",
       "status": "intact",
       "matched_count": 3,
       "expected_count": 3,

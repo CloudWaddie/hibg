@@ -1,0 +1,43 @@
+R4fo.com Warrant Canary
+=======================
+This warrant canary is updated at least once every quarter (Jan./Apr./Jul./Oct.) with:
+- A declaration that, up to that point:
+- No warrants have been served
+- No searches or seizures have taken place
+- No backdoors have been implemented or requested
+- No user data has been disclosed to any third party in response to a legal or government demand
+- No traffic logging has been secretly enabled or compelled (any logging that occurs is the limited, disclosed abuse/diagnostic logging described in the Privacy Policy)
+- I have never been forced to start logging traffic
+- The hash of the latest Monero block to prove that the update could not have been created prior to that date.
+While signing the declaration makes it impossible for a third party to produce arbitrary declarations, it does not prevent them from using force to coerce me into producing false declarations.
+Please take note if this message is modified, not updated or is removed from this page entirely.
+My public key can be found here: https://r4fo.com/pgp.txt
+You can view archived versions of this canary here: https://web.archive.org/web/*/https://r4fo.com/canary.txt
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+As of January 1st 2026,
+I have not been served any warrants.
+No searches or seizures of any kind have ever been performed on my assets.
+I have no direct or indirect knowledge of any backdoors, or potential backdoors in my servers or network, and I have not received any requests to implement a backdoor.
+I have never disclosed user data to any third party in response to a legal or government demand.
+No traffic logging has been secretly enabled or compelled; any logging that occurs is the limited, disclosed abuse/diagnostic logging described in my Privacy Policy.
+I have never been forced to start logging traffic.
+Proof of freshness:
+Source: https://xmrchain.net
+height: 3840943
+block hash: 64495d6566bf60c1429a7f09ff9c9ca5222add65e4ccfd7a5c1bd6fd4c9f4731
+-----BEGIN PGP SIGNATURE-----
+iQIzBAEBCAAdFiEESUMSrI0+i5vOJ+juyg4ERt69AqMFAms4BYQACgkQyg4ERt69
+AqP/qQ/6AweJlRCpt9nbgCdbqrAko0xMphdInXG3pqE+HdRYXEL8XHYDVcSL1iJR
+js4ZgjNjB7OUyX2Z4xJ5dsN6bACtU/PSvlzwwdcoyVvKSSzL/vCLn3Q3TAov1gXv
+hx9qxk/wecvhFG6urPFXp8WGDOjEemeFLwdBvs6xol+6sToaK1BQraKetHpxg5Ma
+W8GzTa6JU9iPLN1LVWq7CZuBDhbjlpwWF5d/4RSfmzHVMj6gaHtjCXQIfzcEr85f
+egCSnYlNeLIuuPxDfHW4A5TRzjUmTFFjQlqsZlBiMsaQq/QBQX0/rdyabXAFYTj3
+DOkjfXF3et83SQxBstQ8Enw2OqrTLay1aT4aiyrT0x5S2g0rI5XlBhZGNx316NZq
+18uDon6mb//HzL8DKYGI0lfC68EyJUXFl+xMw7BNKIP3dMm0AzJBsNvA8s9Yytnd
+/MzB+UKcVIBhuYoDLEBQjOsk93CCyu/aSAKSrw2OCoCH+BTv2/rqlQgoF6yk6O9E
+TSRRkHGNngmZwwOhNhviQrZCIj46cjWaAUARj2Xh1wcGRgiE1NsjoBIyDzQl8WSM
+I8f1zz1WTAC0lzxN+WTpXbagyD9tnTfGvD6lc13tu8GZGYfVQPgaJVKydXRoPpaq
+84pxaez5jiWMNrA9uSf79oC+fxi4uhIBRfnTe5r4El+p/cHix4I=
+=nsHl
+-----END PGP SIGNATURE-----

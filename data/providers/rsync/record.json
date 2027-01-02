@@ -11,8 +11,8 @@
     "date_source": "page_text"
   },
   "latest": {
-    "checked_at": "2027-01-01T07:58:03Z",
-    "date": "2027-01-01",
+    "checked_at": "2027-01-02T07:37:25Z",
+    "date": "2027-01-02",
     "status": "unreachable",
     "reason": "[Errno 101] Network is unreachable",
     "source_url": "https://www.rsync.net/resources/notices/canary.txt",
@@ -51,7 +51,7 @@
     "text_sha256": null
   },
   "first_checked": "2026-12-14",
-  "total_checks": 18,
+  "total_checks": 19,
   "history": [
     {
       "date": "2026-12-14",
@@ -209,6 +209,15 @@
     {
       "date": "2027-01-01",
       "checked_at": "2027-01-01T07:58:03Z",
+      "status": "unreachable",
+      "matched_count": 0,
+      "expected_count": 4,
+      "canary_date": null,
+      "missing": []
+    },
+    {
+      "date": "2027-01-02",
+      "checked_at": "2027-01-02T07:37:25Z",
       "status": "unreachable",
       "matched_count": 0,
       "expected_count": 4,
